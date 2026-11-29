@@ -275,6 +275,11 @@
     "category": "festival",
     "note": "合唱團週年音樂會，非百貨週年慶"
   },
+  "c-moc-27613d962f08": {
+    "note": "南海路47號為國立臺灣藝術教育館",
+    "town": "中正區",
+    "venue": "國立臺灣藝術教育館"
+  },
   "c-moc-296773b03f7e": {
     "note": "南海路47號（國立臺灣藝術教育館）位於中正區",
     "town": "中正區"
@@ -468,6 +473,11 @@
     "category": "festival",
     "note": "兒童劇場／親子演出，屬表演"
   },
+  "c-moc-a06d99512df5": {
+    "note": "南海路47號為國立臺灣藝術教育館第3展覽廳",
+    "town": "中正區",
+    "venue": "國立臺灣藝術教育館"
+  },
   "c-moc-a2a77b33d254": {
     "hidden": true,
     "note": "圖書館主題書展，非外出活動"
@@ -647,6 +657,10 @@
     "note": "原 venue 為活動名；活動分散大溪各地，以老街為主",
     "venue": "大溪老街"
   },
+  "c-tour-167d22e01688": {
+    "hidden": true,
+    "note": "與 events 人工查證資料重複（山谷燈光節）"
+  },
   "c-tour-18ce4e5d7e6e": {
     "hidden": true,
     "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
@@ -710,6 +724,10 @@
   "c-tour-34eb375cc54a": {
     "hidden": true,
     "note": "與 2026-2027茂林雙年賞蝶季 重複"
+  },
+  "c-tour-3822a744dd01": {
+    "note": "原標題為交通管制公告",
+    "title": "2026焢八焢焢-堡圳焢窯暨健行逍遙遊"
   },
   "c-tour-3b3dbb770442": {
     "hidden": true,
@@ -830,6 +848,10 @@
   "c-tour-7e44b323fc37": {
     "category": "festival",
     "note": "科學節系列活動"
+  },
+  "c-tour-830a2f05a6b0": {
+    "hidden": true,
+    "note": "與 events 人工查證資料重複（新北耶誕市集x電競）"
   },
   "c-tour-85a87734bdc8": {
     "hidden": true,
@@ -987,6 +1009,10 @@
   "c-tour-d65ac9ef0d3d": {
     "category": "festival",
     "note": "溫泉季"
+  },
+  "c-tour-d9d4e2826b01": {
+    "hidden": true,
+    "note": "與 events 人工查證資料重複（高雄聖誕生活節）"
   },
   "c-tour-daa9df0e3699": {
     "category": "festival",
