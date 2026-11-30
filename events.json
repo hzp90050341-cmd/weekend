@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-29",
+ "generated_at": "2026-11-30",
  "meta": {
-  "added": 2,
-  "last_checked_at": "2026-11-29T11:10:00+08:00",
-  "next_focus": "待公布：2026 新竹 FUN 聖誕、新竹縣東興圳光藝節與竹北聖誕點燈官方來源、基隆年終演唱會官方日期、頭份歲末聯歡、台茂聖誕煙火場次、台南好Young 2026 場次、宜蘭聖誕與跨年、馬祖跨年、澎湖跨年、衛武營聖誕月（胡桃鉗場次）、屏東聖誕市集日期、Garden City／漢神巨蛋／巨城／新光站前滿額禮、巨城 2026 週年慶官方日期、SOGO 天母官方檔期、員林聖誕點燈、雲林糖都嘉年華、雲林跨年、劍湖山跨年、日月潭與清境跨年、基隆冬季燈飾、嘉義市 2027 跨年、高雄跨年完整卡司與交管、青埔聖誕外星人市集仍查無新資料。爬蟲：桃園跨年與新北耶誕演唱會場館名稱不明。",
-  "removed": 0,
-  "summary": "倉庫 crawled.json 為 11/29 10:24 GitHub Actions 版（觀光署 100、文化部 69、Accupass 31，皆 ok）。新增修正 6 筆（藝教館 2 筆補鄉鎮與場館、山谷燈光節／高雄聖誕生活節／新北耶誕市集與 events 重複隱藏、焢窯健行改標題），離線重套後 165 筆，已上傳並刪除舊檔。無投稿、無過期活動。週日全台補漏：新增繽紛耶誕玩台北 12/4-2027/1/3、台茂聖誕市集 12/26-27（皆 aggregator）。複查坂本龍一、真鍋大度、小王子奇幻星旅展期無變動。11 月無颱風警報。",
+  "added": 1,
+  "last_checked_at": "2026-11-30T10:55:00+08:00",
+  "next_focus": "待公布：新北耶誕城 7 處響應燈區名單與 12/12-13 演唱會卡司、基隆港 2026-27 耶誕燈飾展期、新竹 FUN 聖誕、新竹縣東興圳光藝節與竹北聖誕點燈官方來源、頭份歲末聯歡、台茂聖誕煙火場次、宜蘭聖誕與跨年、馬祖跨年、澎湖跨年、衛武營聖誕月、屏東聖誕市集日期、Garden City／漢神／巨城／新光站前滿額禮、巨城與 SOGO 新竹官方檔期、員林聖誕點燈、雲林糖都嘉年華、雲林跨年、劍湖山跨年、日月潭與清境跨年、嘉義市 2027 跨年、高雄跨年完整卡司與交管、青埔外星人市集查無新資料（考慮下架）。",
+  "removed": 5,
+  "summary": "今日 GitHub Actions 爬蟲尚未產出，沿用倉庫 11/29 10:24 版（觀光署 100、文化部 69、Accupass 31，皆 ok）。新增修正 3 筆（新北耶誕演唱會改板橋區市民廣場、永續光環境創意展與桃園水彩藝術展改展覽），離線重套後 152 筆，已上傳並刪除舊檔。無投稿。刪除過期 5 筆（新光三越左營、台南西門、遠百板橋中山、遠百竹北週年慶與新北耶誕市集電競場）。週一北北基：新增台北歐洲冬季嘉年華 12/3-6（aggregator）。複查臺南雙年展、山谷燈光節梨山場、青草湖無變動；青埔外星人市集仍查無新資料。11 月無颱風警報。",
   "updated": 3
  },
  "events": [
@@ -589,44 +589,6 @@
    "id": "2026-market-hsinchu-county-christmas"
   },
   {
-   "booking_required": false,
-   "category": "market",
-   "end_date": "2026-11-29",
-   "highlights": [
-    "特色市集與聖誕老人見面會",
-    "11/28-11/29《特戰英豪》《英雄聯盟》總決賽",
-    "耶誕城燈飾每日 17:30-23:00 亮燈"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "新北市板橋區中山路一段161號前",
-     "county": "新北市",
-     "town": "板橋區",
-     "venue": "新北市市民廣場"
-    }
-   ],
-   "organizer": "新北市政府",
-   "source_name": "蕃薯藤旅遊",
-   "source_type": "aggregator",
-   "source_url": "https://travel.yam.com/article/141360",
-   "start_date": "2026-11-27",
-   "subtype": "節慶市集",
-   "summary": "新北歡樂耶誕城期間在市民廣場的三天特色市集，搭配聖誕老人見面會與電競總決賽。",
-   "tags": [
-    "親子",
-    "美食",
-    "拍照",
-    "夜景"
-   ],
-   "ticket": "unknown",
-   "time_text": "11:00-22:00",
-   "tips": "市民廣場周邊有交通管制，建議搭捷運板橋站；資料來自搜尋摘要，出發前請再確認。",
-   "title": "2026新北耶誕市集 x 亞洲電子競技公開賽",
-   "verified_on": "2026-11-21",
-   "id": "2026-market-newtaipei-christmas-esports"
-  },
-  {
    "category": "market",
    "end_date": "2026-12-27",
    "highlights": [
@@ -698,6 +660,55 @@
    "title": "台茂購物中心聖誕市集",
    "verified_on": "2026-11-29",
    "id": "2026-market-taimall-christmas"
+  },
+  {
+   "category": "market",
+   "end_date": "2026-12-06",
+   "highlights": [
+    "超過 80 個攤位，14 國歐洲美食、甜點與聖誕禮品",
+    "首度設置「熱紅酒花園」",
+    "香堤大道廣場設聖誕老人屋，慈善抽獎有歐洲來回機票"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "",
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "香堤大道廣場"
+    },
+    {
+     "address": "信義威秀前廣場",
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "信義威秀影城"
+    },
+    {
+     "address": "戶外一樓",
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "微風南山"
+    }
+   ],
+   "organizer": "台灣法國人協會",
+   "source_name": "食尚玩家（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://supertaste.tvbs.com.tw/travel/362523",
+   "start_date": "2026-12-03",
+   "subtype": "聖誕市集",
+   "summary": "信義區連 4 天的歐洲冬季市集，80 多攤、14 國歐洲美食甜點與聖誕禮品。",
+   "tags": [
+    "美食",
+    "聖誕",
+    "拍照",
+    "夜景"
+   ],
+   "ticket": "unknown",
+   "time_text": "週五、週六部分時段營業至午夜 12 點",
+   "tips": "資訊來自媒體整理，攤位配置與完整場地出發前請再確認。",
+   "title": "2026台北歐洲冬季嘉年華",
+   "verified_on": "2026-11-30",
+   "id": "2026-market-taipei-european-winter-festival"
   },
   {
    "category": "exhibit",
@@ -927,7 +938,7 @@
    "time_text": "每晚 18:00 點燈",
    "tips": "「光湖作用」為系列活動，部分展區已階段性結束；目前接續的「2026青草湖光影藝術節」至 11/22（每日 17:00-22:00，假日湖上水舞），12 月另有新裝置。各來源日期不一，假日 16:30-21:00 有免費接駁，出發前請再確認。",
    "title": "青草湖「光湖作用」",
-   "verified_on": "2026-11-21",
+   "verified_on": "2026-11-30",
    "id": "2026-qingcao-lake-light"
   },
   {
@@ -998,66 +1009,6 @@
    "title": "遠東巨城購物中心 週年慶",
    "verified_on": "2026-11-20",
    "id": "2026-sale-bigcity"
-  },
-  {
-   "category": "mall",
-   "end_date": "2026-11-29",
-   "highlights": [
-    "滿額禮、刷卡回饋以百貨官方 DM 為準"
-   ],
-   "indoor": true,
-   "locations": [
-    {
-     "county": "新北市",
-     "town": "板橋區",
-     "venue": "遠東百貨板橋中山店"
-    }
-   ],
-   "organizer": "遠東百貨",
-   "source_name": "NOWnews 遠百週年慶檔期表（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://www.nownews.com/news/6879425",
-   "start_date": "2026-11-12",
-   "subtype": "週年慶",
-   "summary": "遠百板橋中山店週年慶檔期，適合趁折扣採買化妝品、服飾。",
-   "tags": [
-    "週年慶"
-   ],
-   "ticket": "free",
-   "tips": "各來源日期不一（NOWnews 寫至 11/29，美麗佳人寫至 12/13），此處取較短區間；出發前請再確認",
-   "title": "遠百板橋中山 週年慶",
-   "verified_on": "2026-11-26",
-   "id": "2026-sale-feds-banqiao-zhongshan"
-  },
-  {
-   "category": "mall",
-   "end_date": "2026-11-29",
-   "highlights": [
-    "滿額禮、刷卡回饋以百貨官方 DM 為準"
-   ],
-   "indoor": true,
-   "locations": [
-    {
-     "county": "新竹縣",
-     "town": "竹北市",
-     "venue": "遠東百貨竹北店"
-    }
-   ],
-   "organizer": "遠東百貨",
-   "source_name": "NOWnews 遠百週年慶檔期表（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://www.nownews.com/news/6879425",
-   "start_date": "2026-11-12",
-   "subtype": "週年慶",
-   "summary": "遠百竹北店週年慶檔期，適合趁折扣採買化妝品、服飾。",
-   "tags": [
-    "週年慶"
-   ],
-   "ticket": "free",
-   "tips": "各來源日期不一（另有整理網站寫至 12/6），取較短的 11/29；日期取自整理網站搜尋摘要，出發前請再確認",
-   "title": "遠百竹北 週年慶",
-   "verified_on": "2026-11-26",
-   "id": "2026-sale-feds-zhubei"
   },
   {
    "category": "mall",
@@ -1155,39 +1106,6 @@
   },
   {
    "category": "mall",
-   "end_date": "2026-11-29",
-   "highlights": [
-    "週年慶檔期 11/5-11/29",
-    "線上 DM 尚未公布"
-   ],
-   "indoor": true,
-   "locations": [
-    {
-     "address": "臺南市中西區西門路一段658號",
-     "county": "臺南市",
-     "town": "中西區",
-     "venue": "新光三越 台南新天地"
-    }
-   ],
-   "organizer": "新光三越百貨",
-   "source_name": "美麗佳人 Marie Claire（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://www.marieclaire.com.tw/beauty/news/95804",
-   "start_date": "2026-11-05",
-   "subtype": "週年慶",
-   "summary": "新光三越台南西門新天地年度週年慶，檔期約三週半。",
-   "tags": [
-    "購物"
-   ],
-   "ticket": "free",
-   "time_text": "11/05（四）～11/29（日）",
-   "tips": "日期僅見媒體檔期表、DM 尚未開放；只看到搜尋摘要，出發前請再確認。11/21 複查未見變動。",
-   "title": "新光三越台南西門新天地 週年慶",
-   "verified_on": "2026-11-21",
-   "id": "2026-sale-skm-tainan-ximen"
-  },
-  {
-   "category": "mall",
    "end_date": "2026-12-13",
    "highlights": [
     "週年慶預購 11/18-11/23（依美妝網整理）",
@@ -1217,39 +1135,6 @@
    "title": "新光三越台北站前店 週年慶",
    "verified_on": "2026-11-27",
    "id": "2026-sale-skm-taipei-station"
-  },
-  {
-   "category": "mall",
-   "end_date": "2026-11-29",
-   "highlights": [
-    "美妝超過 80 萬組優惠組合（媒體報導）",
-    "寶可夢 30 週年 6 米高皮卡丘氣偶與快閃店",
-    "滿額禮、刷卡回饋以百貨官方 DM 為準"
-   ],
-   "indoor": true,
-   "locations": [
-    {
-     "address": "高雄市左營區高鐵路123號",
-     "county": "高雄市",
-     "town": "左營區",
-     "venue": "新光三越高雄左營店"
-    }
-   ],
-   "organizer": "新光三越百貨",
-   "source_name": "中時新聞網",
-   "source_type": "media",
-   "source_url": "https://wantrich.chinatimes.com/news/20261027900531-420501",
-   "start_date": "2026-11-05",
-   "subtype": "週年慶",
-   "summary": "新光三越高雄左營店週年慶 11/5 至 11/29，美妝、智慧家電與寶可夢 30 週年快閃。",
-   "tags": [
-    "週年慶"
-   ],
-   "ticket": "free",
-   "tips": "日期依中時新聞網 10/27 報導，查無官方公告；出發前請再確認。",
-   "title": "新光三越高雄左營店 週年慶",
-   "verified_on": "2026-11-19",
-   "id": "2026-sale-skm-zuoying"
   },
   {
    "category": "mall",
@@ -1465,7 +1350,7 @@
    "ticket": "paid",
    "tips": "各展區開放時間依官方公告；只看到搜尋摘要，出發前請再確認。",
    "title": "2026臺南藝術雙年展「迴圈.超展開」",
-   "verified_on": "2026-11-18",
+   "verified_on": "2026-11-30",
    "id": "2026-tainan-art-biennale"
   },
   {
@@ -1612,7 +1497,7 @@
    "time_text": "梨山場每晚 17:00-21:00 點燈",
    "tips": "谷關場已於 11/1 結束，梨山場 12/5-2027/1/3；山路夜間行車注意安全，出發前查台8線路況，出發前請再確認。",
    "title": "山谷燈光節",
-   "verified_on": "2026-11-21",
+   "verified_on": "2026-11-30",
    "id": "2026-valley-light-festival"
   },
   {

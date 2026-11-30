@@ -689,6 +689,11 @@
     "hidden": true,
     "note": "與 events 2026-hualien-hot-spring-festival 重複"
   },
+  "c-tour-2520844388ab": {
+    "note": "媒體報導演唱會在市民廣場（板橋）；原 venue 為活動名、鄉鎮誤為萬里區",
+    "town": "板橋區",
+    "venue": "新北市政府市民廣場"
+  },
   "c-tour-2589840c98b5": {
     "hidden": true,
     "note": "原文地點尚未確定，無法前往"
@@ -794,6 +799,10 @@
   "c-tour-5a2cabb94ba8": {
     "category": "outdoor",
     "note": "城市攝影活動"
+  },
+  "c-tour-5a72dfa662f3": {
+    "category": "exhibit",
+    "note": "光環境創意展為展覽"
   },
   "c-tour-5be2c107e223": {
     "category": "outdoor",
@@ -1021,6 +1030,10 @@
   "c-tour-db17e4c52af7": {
     "hidden": true,
     "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+  },
+  "c-tour-de9f99983a24": {
+    "category": "exhibit",
+    "note": "水彩藝術展為展覽"
   },
   "c-tour-dfd285829d8f": {
     "hidden": true,
