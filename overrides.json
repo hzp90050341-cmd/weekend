@@ -7,6 +7,10 @@
     "hidden": true,
     "note": "市集券預購，非活動本身"
   },
+  "c-acc-0aa75f076e89": {
+    "category": "market",
+    "note": "寫春聯搭配手作選物市集"
+  },
   "c-acc-0deadf96ec0e": {
     "hidden": true,
     "note": "繪本美學課程"
@@ -644,6 +648,10 @@
     "category": "outdoor",
     "note": "健走活動"
   },
+  "c-tour-13b09392a91f": {
+    "category": "outdoor",
+    "note": "在地達人帶路小旅行，非市集"
+  },
   "c-tour-13e4af86180f": {
     "hidden": true,
     "note": "與 c-tour-e251cd21266e 同一活動（日月潭 Bikeday）重複"
@@ -955,6 +963,10 @@
     "hidden": true,
     "note": "已於 2026-10-06 結束；來源連不上，沿用舊資料中的過期活動"
   },
+  "c-tour-a25fd95ca3a0": {
+    "hidden": true,
+    "note": "與 c-tour-d210ecc63431 臺灣國際觀鳥馬拉松重複"
+  },
   "c-tour-a375fe2d36d7": {
     "category": "festival",
     "note": "音樂祭"
@@ -986,6 +998,10 @@
   "c-tour-bb74d709a421": {
     "note": "原標題為交通管制公告，改用活動名稱",
     "title": "彰化驛站童學會"
+  },
+  "c-tour-bc6de4d21e61": {
+    "category": "outdoor",
+    "note": "沙灘音樂野餐與運動活動為主"
   },
   "c-tour-c39a8a5aa121": {
     "category": "exhibit",
