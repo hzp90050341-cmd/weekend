@@ -348,6 +348,10 @@
     "hidden": true,
     "note": "開放彩排教育活動，屬教育推廣場次，非一般民眾參觀活動"
   },
+  "c-moc-61a6dfa55cbc": {
+    "hidden": true,
+    "note": "座談會，非逛玩活動"
+  },
   "c-moc-62dfdb05dd88": {
     "hidden": true,
     "note": "VIP 升級加購，非活動"
@@ -541,6 +545,10 @@
     "hidden": true,
     "note": "兒童音樂課程，非逛玩活動"
   },
+  "c-moc-c24baf2dbd13": {
+    "category": "festival",
+    "note": "音樂會，非百貨檔期"
+  },
   "c-moc-c24e5d789f70": {
     "category": "festival",
     "note": "室內兒童動畫放映，非戶外"
@@ -647,6 +655,10 @@
   "c-tour-106adfa7c124": {
     "category": "outdoor",
     "note": "健走活動"
+  },
+  "c-tour-1269c024d6be": {
+    "hidden": true,
+    "note": "住宿抽獎促銷，非活動"
   },
   "c-tour-13b09392a91f": {
     "category": "outdoor",
@@ -1034,6 +1046,10 @@
   "c-tour-d65ac9ef0d3d": {
     "category": "festival",
     "note": "溫泉季"
+  },
+  "c-tour-d99e0df3885f": {
+    "hidden": true,
+    "note": "租稅宣導活動"
   },
   "c-tour-d9d4e2826b01": {
     "hidden": true,
