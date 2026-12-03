@@ -203,6 +203,10 @@
     "hidden": true,
     "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
   },
+  "c-acc-e7de423cf578": {
+    "category": "festival",
+    "note": "聖誕慶典活動，非市集"
+  },
   "c-acc-f5025ff30cf3": {
     "hidden": true,
     "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
@@ -210,6 +214,10 @@
   "c-acc-f7bc275f5cf4": {
     "hidden": true,
     "note": "聖誕手作課程，非逛遊活動"
+  },
+  "c-acc-fcbef96b19f0": {
+    "category": "exhibit",
+    "note": "南港展覽館展會，屬展覽"
   },
   "c-acc-fdb4ce22622c": {
     "note": "Wakey Wakey 咖啡店聖誕快閃，免費入場",
@@ -308,6 +316,10 @@
     "category": "festival",
     "note": "兒童劇場／親子演出，屬表演"
   },
+  "c-moc-33a6f39095b0": {
+    "category": "festival",
+    "note": "室內音樂會，非戶外親子"
+  },
   "c-moc-34bc32a4878f": {
     "hidden": true,
     "note": "兒童音樂課程，非逛玩活動"
@@ -323,6 +335,10 @@
   "c-moc-3d27cd5de050": {
     "category": "festival",
     "note": "音樂劇演出"
+  },
+  "c-moc-4802d88347fc": {
+    "category": "exhibit",
+    "note": "演藝廳室內導覽，非戶外"
   },
   "c-moc-48a3650b133c": {
     "hidden": true,
@@ -443,7 +459,19 @@
     "hidden": true,
     "note": "圖書館主題書展，非外出活動"
   },
+  "c-moc-8cbc2ca41cde": {
+    "category": "festival",
+    "note": "室內音樂會，非戶外親子"
+  },
   "c-moc-8ccf87017261": {
+    "category": "festival",
+    "note": "兒童劇場／親子演出，屬表演"
+  },
+  "c-moc-8f5289ad7583": {
+    "category": "festival",
+    "note": "兒童劇場／親子演出，屬表演"
+  },
+  "c-moc-8f8326381e2f": {
     "category": "festival",
     "note": "兒童劇場／親子演出，屬表演"
   },
@@ -525,6 +553,10 @@
     "note": "新竹市大學路1001號屬東區",
     "town": "東區"
   },
+  "c-moc-b479e92ea1f0": {
+    "category": "festival",
+    "note": "兒童劇場／親子演出，屬表演"
+  },
   "c-moc-b9bb75398f77": {
     "hidden": true,
     "note": "節目取消"
@@ -553,6 +585,10 @@
     "category": "festival",
     "note": "室內兒童動畫放映，非戶外"
   },
+  "c-moc-c25ce8db3297": {
+    "category": "festival",
+    "note": "兒童劇場／親子演出，屬表演"
+  },
   "c-moc-c3c1dde2787d": {
     "address": "南投縣埔里鎮中台路2號",
     "note": "中台世界博物館建館十週年特展",
@@ -561,6 +597,10 @@
   "c-moc-c53d171a31bb": {
     "note": "新竹市大學路1001號屬東區",
     "town": "東區"
+  },
+  "c-moc-c8a6f7aed26c": {
+    "category": "festival",
+    "note": "兒童劇場／親子演出，屬表演"
   },
   "c-moc-d0ae217d446b": {
     "note": "場地依標題補正",
@@ -573,6 +613,10 @@
   "c-moc-d446f60d8610": {
     "category": "festival",
     "note": "兒童劇場演出"
+  },
+  "c-moc-d6c846ae4566": {
+    "category": "festival",
+    "note": "兒童劇場／親子演出，屬表演"
   },
   "c-moc-d71076d2f41d": {
     "note": "大學路1001號，陽明交大光復校區",
