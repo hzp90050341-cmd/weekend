@@ -68,6 +68,10 @@
     "town": "中正區",
     "venue": "八德路一段43巷"
   },
+  "c-acc-513205e879ec": {
+    "note": "場地欄位是交通說明，改用地址",
+    "venue": "青田街4-1號"
+  },
   "c-acc-55bf1d15203f": {
     "hidden": true,
     "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
@@ -137,6 +141,10 @@
   "c-acc-96905689a3b9": {
     "hidden": true,
     "note": "植物手作課程，非逛玩活動"
+  },
+  "c-acc-98fb6e29ce4f": {
+    "note": "場地欄位是說明文字，改用地址",
+    "venue": "承德路二段1巷29號2樓"
   },
   "c-acc-992bfc9b8303": {
     "hidden": true,
@@ -447,6 +455,10 @@
     "note": "大學路1001號，陽明交大光復校區",
     "town": "東區"
   },
+  "c-moc-8769f9c5ba5a": {
+    "note": "場地名稱原文斷字，改正式名稱",
+    "venue": "臺北松山機場第一航廈"
+  },
   "c-moc-8aeeb495b8f5": {
     "hidden": true,
     "note": "新北場取消"
@@ -618,6 +630,10 @@
     "category": "festival",
     "note": "兒童劇場／親子演出，屬表演"
   },
+  "c-moc-d6d553f1071d": {
+    "category": "festival",
+    "note": "演藝廳劇場演出"
+  },
   "c-moc-d71076d2f41d": {
     "note": "大學路1001號，陽明交大光復校區",
     "town": "東區"
@@ -690,6 +706,10 @@
   "c-tour-0ea8df1cb720": {
     "hidden": true,
     "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+  },
+  "c-tour-0fe00380f671": {
+    "category": "festival",
+    "note": "跨年晚會屬節慶表演"
   },
   "c-tour-102fa01b3030": {
     "address": "臺南市中西區河樂廣場",
@@ -913,6 +933,11 @@
     "hidden": true,
     "note": "全民運動會為運動競賽，非一般休閒活動"
   },
+  "c-tour-7ab38db97d36": {
+    "category": "exhibit",
+    "note": "書展屬展覽",
+    "subtype": "書展"
+  },
   "c-tour-7c205c478e70": {
     "category": "outdoor",
     "hidden": true,
@@ -1090,6 +1115,10 @@
   "c-tour-d65ac9ef0d3d": {
     "category": "festival",
     "note": "溫泉季"
+  },
+  "c-tour-d976016a6bc0": {
+    "note": "補全場地名稱",
+    "venue": "臺東國際地標"
   },
   "c-tour-d99e0df3885f": {
     "hidden": true,
