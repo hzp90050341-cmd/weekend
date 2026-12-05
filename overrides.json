@@ -134,6 +134,10 @@
     "category": "outdoor",
     "note": "微醺路跑活動，非市集"
   },
+  "c-acc-95261fbcca01": {
+    "category": "exhibit",
+    "note": "影像展"
+  },
   "c-acc-96224b030c64": {
     "hidden": true,
     "note": "講座課程（展覽企劃、AI 工作流）"
@@ -312,6 +316,10 @@
     "category": "festival",
     "note": "兒童交響音樂會，屬表演非戶外"
   },
+  "c-moc-2e18f201406f": {
+    "category": "festival",
+    "note": "音樂演出，非戶外"
+  },
   "c-moc-2eade69652f2": {
     "hidden": true,
     "note": "繪本手作工作坊（課程）"
@@ -479,6 +487,10 @@
     "category": "festival",
     "note": "兒童劇場／親子演出，屬表演"
   },
+  "c-moc-8ef5b61492d6": {
+    "note": "臺北市政大樓（市府路1號）位於信義區",
+    "town": "信義區"
+  },
   "c-moc-8f5289ad7583": {
     "category": "festival",
     "note": "兒童劇場／親子演出，屬表演"
@@ -569,6 +581,10 @@
     "category": "festival",
     "note": "兒童劇場／親子演出，屬表演"
   },
+  "c-moc-b8b41cd63f52": {
+    "category": "festival",
+    "note": "演藝廳音樂演出，非戶外"
+  },
   "c-moc-b9bb75398f77": {
     "hidden": true,
     "note": "節目取消"
@@ -584,6 +600,10 @@
   "c-moc-bfb421eb9e19": {
     "hidden": true,
     "note": "小提琴大師班（課程），非逛玩活動"
+  },
+  "c-moc-bfbe77b7acc2": {
+    "hidden": true,
+    "note": "龍崎光節票券商品，活動本身另有一筆"
   },
   "c-moc-c223ff75fe77": {
     "hidden": true,
@@ -682,6 +702,10 @@
   "c-moc-ff2612a37724": {
     "category": "festival",
     "note": "親子音樂會，屬表演非戶外"
+  },
+  "c-moc-ff3fafe70375": {
+    "category": "festival",
+    "note": "親子音樂劇，室內演出"
   },
   "c-tour-00d7ef46f797": {
     "hidden": true,
