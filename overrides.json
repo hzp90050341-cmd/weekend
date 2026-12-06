@@ -43,6 +43,10 @@
     "hidden": true,
     "note": "兒童理財課程"
   },
+  "c-acc-2afdb0b88d01": {
+    "hidden": true,
+    "note": "小編交換禮物聚會，非公眾活動"
+  },
   "c-acc-2b7201690263": {
     "hidden": true,
     "note": "藝廊經營講座，非展覽"
@@ -359,6 +363,10 @@
   "c-moc-48a3650b133c": {
     "hidden": true,
     "note": "圖書館主題書展，非外出活動"
+  },
+  "c-moc-4b7aa0716f60": {
+    "category": "festival",
+    "note": "國家音樂廳室內音樂會，非戶外"
   },
   "c-moc-4bbfc9861a79": {
     "hidden": true,
@@ -970,6 +978,10 @@
   "c-tour-7e44b323fc37": {
     "category": "festival",
     "note": "科學節系列活動"
+  },
+  "c-tour-81b6952f0768": {
+    "category": "outdoor",
+    "note": "馬拉松賽事，戶外運動"
   },
   "c-tour-830a2f05a6b0": {
     "hidden": true,

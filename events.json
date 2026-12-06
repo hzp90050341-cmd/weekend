@@ -1,46 +1,14 @@
 {
- "generated_at": "2026-12-05",
+ "generated_at": "2026-12-06",
  "meta": {
   "added": 3,
-  "last_checked_at": "2026-12-05T11:20:00+08:00",
-  "next_focus": "待公布：台中跨年（水湳）、日月潭與清境跨年、雲林跨年與劍湖山、員林聖誕點燈、基隆港耶誕燈飾、竹北聖誕點燈、台茂聖誕煙火、宜蘭聖誕跨年、花蓮跨年、馬祖與澎湖跨年、衛武營聖誕月、高雄聖誕黃金週卡司、台南河樂燈區點燈與台南跨年、嘉義市跨年、Garden City／漢神／新光站前滿額禮、宏匯廣場 2026 滿額禮條款（網路僅見 2025 年）、漢神／SOGO 新竹 2026 檔期官方確認、苗栗陶藝術節 2026 展期、青埔外星人市集仍查無（建議下架）、森之市台南場日期。",
+  "last_checked_at": "2026-12-06T11:20:00+08:00",
+  "next_focus": "待公布：日月潭與清境跨年、雲林跨年與劍湖山、嘉義市跨年、花蓮跨年、宜蘭聖誕跨年、馬祖與澎湖跨年、員林聖誕點燈、基隆港耶誕燈飾、竹北聖誕點燈、新竹FUN聖誕 2026（僅一篇整理稱 12/5-12/31 新竹火車站周邊，待市府公告）、台茂聖誕煙火、衛武營聖誕月、高雄聖誕黃金週卡司、台南河樂燈區點燈、台中與台南跨年完整卡司、Garden City 12/16 週年慶與滿額禮（仍查無）、漢神滿額禮、宏匯廣場 2026 滿額禮、SOGO 新竹 2026 檔期官方確認、苗栗陶藝術節 2026 展期、青埔外星人市集仍查無（建議下架）、森之市台南場日期、嘉義市管樂節 2026 開幕與踩街日期。",
   "removed": 0,
-  "summary": "倉庫爬蟲為 12/4 18:45 版，三來源皆 ok：觀光署 97、文化部 429（回升）、Accupass 35；離線重套修正檔後 519 筆，已上傳並刪除舊檔。新增修正 6 筆（龍崎光節無限卡隱藏、3 筆音樂演出由戶外改節慶表演、影像展改展覽、市府大樓補信義區）。無投稿、無過期。週六宜花東金馬：爬蟲已涵蓋金門跨年、金沙聖誕市集、台東跨年、綠島跨年、花蓮聖誕城、礁溪燈花季；宜蘭、花蓮、馬祖 2026 跨年仍查無今年公告。人工新增 3 筆：士林官邸菊展（至 12/13）、森之市聖誕市集（北藝中心 12/4-6）、2027彰化月影燈季（12/12 點燈，八卦山大佛）。複查 10 筆：奇美聖誕週末補亮點；漢神、SOGO 新竹、苗栗陶藝術節、青埔外星人市集仍查無官方資料。新北耶誕城演唱會已由爬蟲涵蓋（12/11-13）。無颱風警報。",
-  "updated": 10
+  "summary": "倉庫爬蟲為 12/6 10:31 版，三來源皆 ok：觀光署 104、文化部 414、Accupass 40；離線重套修正檔後 523 筆，已上傳並刪除舊檔。新增修正 3 筆（管風琴音樂會改節慶表演、小編聚會隱藏、金門馬拉松改戶外）。無投稿、無過期。週日全台補漏：新增台中最強跨年夜（水湳中央公園）、台南好Young跨年晚會（永華市政中心）、屏東歌舞昇屏跨年。複查 9 筆：新光三越站前週年慶媒體寫至 12/9（檔期表 12/13），取較短並補滿額禮；高雄雄嗨趴補主持人；Garden City、嘉義管樂節、南投花卉嘉年華等無新資訊。無颱風警報。",
+  "updated": 9
  },
  "events": [
-  {
-   "category": "outdoor",
-   "end_date": "2026-12-05",
-   "highlights": [
-    "報導指園區已有約 8 千隻候鳥，含約 300 隻黑面琵鷺"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "嘉義縣東石鄉鰲鼓村",
-     "county": "嘉義縣",
-     "town": "東石鄉",
-     "venue": "鰲鼓濕地森林園區"
-    }
-   ],
-   "source_name": "自由時報（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://news.ltn.com.tw/news/life/paper/1779533",
-   "start_date": "2026-12-05",
-   "subtype": "生態節慶",
-   "summary": "在鰲鼓濕地森林園區舉辦的生活節，邀民眾認識濕地生態與人文；目前園區已有大批候鳥度冬。",
-   "tags": [
-    "親子",
-    "賞鳥",
-    "戶外"
-   ],
-   "ticket": "unknown",
-   "tips": "只看到新聞搜尋摘要，活動時間、節目與是否收費未見公告；出發前請再確認。",
-   "title": "2026鰲鼓濕地生活節",
-   "verified_on": "2026-12-03",
-   "id": "2026-aogu-wetland-life-festival"
-  },
   {
    "booking_required": false,
    "category": "festival",
@@ -150,7 +118,7 @@
    "time_text": "管樂踩街 12/19(六) 14:00-17:00",
    "tips": "只看到嘉義市政府文化局公文與簡章的搜尋摘要，完整節目表、場地與票務尚未公布，出發前請再確認。",
    "title": "2026 第34屆嘉義市國際管樂節",
-   "verified_on": "2026-11-27",
+   "verified_on": "2026-12-06",
    "id": "2026-chiayi-band-festival"
   },
   {
@@ -309,6 +277,7 @@
    "end_date": "2026-12-31",
    "highlights": [
     "第一波卡司：孫淑媚、許富凱",
+    "主持：黃偉晉、木木",
     "主打「台灣最大戶外 KTV」",
     "更多卡司陸續公布"
    ],
@@ -337,7 +306,7 @@
    "time_text": "12/31 19:00 起",
    "tips": "只看到媒體與懶人包的搜尋摘要；完整卡司、交通管制與煙火資訊尚未公布，出發前請再確認。",
    "title": "2027「雄嗨趴」高雄跨年晚會",
-   "verified_on": "2026-11-27",
+   "verified_on": "2026-12-06",
    "id": "2026-kaohsiung-new-year-party"
   },
   {
@@ -408,7 +377,7 @@
    "time_text": "18:00-22:00",
    "tips": "資料來自整理網站搜尋摘要，完整卡司與交通管制未公布，出發前請再確認。",
    "title": "2026基隆年終演唱會－潮聲回港",
-   "verified_on": "2026-11-28",
+   "verified_on": "2026-12-06",
    "id": "2026-keelung-year-end-concert"
   },
   {
@@ -658,7 +627,7 @@
    "time_text": "12:00-19:00",
    "tips": "資訊僅見市集整理網站，主辦與內容未見官方公告，出發前請再確認。",
    "title": "新竹縣政府前廣場 聖誕點燈市集",
-   "verified_on": "2026-11-28",
+   "verified_on": "2026-12-06",
    "id": "2026-market-hsinchu-county-christmas"
   },
   {
@@ -977,7 +946,7 @@
    "ticket": "unknown",
    "tips": "各鄉鎮子活動日期不同；只看到搜尋摘要，出發前請再確認。",
    "title": "2026南投花卉嘉年華",
-   "verified_on": "2026-11-28",
+   "verified_on": "2026-12-06",
    "id": "2026-nantou-flower-carnival"
   },
   {
@@ -1095,6 +1064,41 @@
    "title": "2026屏東可可聖誕慶典 Merry Chocolate",
    "verified_on": "2026-12-04",
    "id": "2026-pingtung-cocoa-christmas"
+  },
+  {
+   "category": "festival",
+   "end_date": "2027-01-01",
+   "highlights": [
+    "卡司：李聖傑、高爾宣、FEniX、曹雅雯、閻奕格等",
+    "18:00 起仁愛路逾百攤市集"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "屏東縣屏東市勝利路9號",
+     "county": "屏東縣",
+     "town": "屏東市",
+     "venue": "屏東縣立體育館"
+    }
+   ],
+   "organizer": "屏東縣政府",
+   "source_name": "cpok.tw（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://cpok.tw/75678",
+   "start_date": "2026-12-31",
+   "subtype": "跨年晚會",
+   "summary": "屏東縣政府在縣立體育館前草地舉辦的跨年晚會，晚會前有百攤市集。",
+   "tags": [
+    "跨年",
+    "音樂",
+    "美食"
+   ],
+   "ticket": "unknown",
+   "time_text": "12/31 19:00-01/01 00:30；18:00 起仁愛路市集",
+   "tips": "只看到媒體整理的搜尋摘要；交通管制以縣府公告為準，出發前請再確認。",
+   "title": "2027 屏東跨年「歌舞昇屏 High歌之夜」",
+   "verified_on": "2026-12-06",
+   "id": "2026-pingtung-new-year-party"
   },
   {
    "category": "outdoor",
@@ -1226,7 +1230,7 @@
    "ticket": "free",
    "tips": "日期僅見 NOWnews 百貨週年慶懶人包搜尋摘要，查無官方公告與優惠細節；出發前請再確認。",
    "title": "遠東Garden City 週年慶",
-   "verified_on": "2026-11-28",
+   "verified_on": "2026-12-06",
    "id": "2026-sale-garden-city"
   },
   {
@@ -1294,10 +1298,12 @@
   },
   {
    "category": "mall",
-   "end_date": "2026-12-13",
+   "end_date": "2026-12-09",
    "highlights": [
-    "週年慶預購 11/18-11/23（依美妝網整理）",
-    "滿額禮、刷卡回饋以百貨官方 DM 為準"
+    "全館累計滿5,000元送5,000點 skm points",
+    "化妝品單筆滿2,000元送2,000點",
+    "大家電、法雅客、[i]Store 單筆滿10,000元送5,000點",
+    "13米寶可夢耶誕樹、北車200坪室內耶誕森林"
    ],
    "indoor": true,
    "locations": [
@@ -1309,19 +1315,19 @@
     }
    ],
    "organizer": "新光三越",
-   "source_name": "@cosme 2026 週年慶攻略（搜尋摘要）",
+   "source_name": "三立新聞網（搜尋摘要）",
    "source_type": "aggregator",
-   "source_url": "https://www.cosme.net.tw/beautynews/30900",
+   "source_url": "https://setn.com/news/1942423",
    "start_date": "2026-11-26",
    "subtype": "週年慶",
-   "summary": "新光三越台北站前店週年慶檔期，11/18-11/23 另有預購。",
+   "summary": "新光三越台北站前店週年慶，滿額送 skm points，店內有寶可夢耶誕樹。",
    "tags": [
     "週年慶"
    ],
    "ticket": "free",
-   "tips": "日期取自 @cosme 與 Money101 檔期表搜尋摘要，查無官方公告；出發前請再確認。",
+   "tips": "媒體報導寫至 12/9，檔期表寫至 12/13，各來源日期不一，取較短日期；出發前請再確認。",
    "title": "新光三越台北站前店 週年慶",
-   "verified_on": "2026-11-27",
+   "verified_on": "2026-12-06",
    "id": "2026-sale-skm-taipei-station"
   },
   {
@@ -1382,7 +1388,7 @@
    "ticket": "free",
    "tips": "各來源日期不一（Money101 檔期表寫 12/2-12/13，TVBS 寫 11/26-12/7），查無官方公告；出發前請再確認。",
    "title": "遠東 SOGO 天母店 週年慶",
-   "verified_on": "2026-11-28",
+   "verified_on": "2026-12-06",
    "id": "2026-sale-sogo-tianmu"
   },
   {
@@ -1462,7 +1468,7 @@
    "ticket": "unknown",
    "tips": "目前僅單一媒體列出日期，官方尚未公告，出發前請再確認。",
    "title": "2026-2027 屏東四重溪溫泉季",
-   "verified_on": "2026-11-26",
+   "verified_on": "2026-12-06",
    "id": "2026-sizhongxi-hot-spring-festival"
   },
   {
@@ -1512,6 +1518,43 @@
    "id": "2026-taichung-christmas-carnival"
   },
   {
+   "booking_required": false,
+   "category": "festival",
+   "end_date": "2027-01-01",
+   "highlights": [
+    "首波卡司：理想混蛋開場、周湯豪倒數前壓軸",
+    "三立都會台、台視、TBC 台中資訊台同步轉播",
+    "更多卡司陸續公布"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "",
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "水湳中央公園"
+    }
+   ],
+   "organizer": "臺中市政府",
+   "source_name": "NOWnews（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://www.nownews.com/news/6894038",
+   "start_date": "2026-12-31",
+   "subtype": "跨年晚會",
+   "summary": "臺中市政府在水湳中央公園舉辦的跨年晚會，長達 6 小時。",
+   "tags": [
+    "跨年",
+    "音樂",
+    "夜景"
+   ],
+   "ticket": "unknown",
+   "time_text": "12/31 19:00-01:00",
+   "tips": "只看到媒體搜尋摘要；交通管制、接駁與完整卡司以市府公告為準，出發前請再確認。",
+   "title": "2027 台中最強跨年夜",
+   "verified_on": "2026-12-06",
+   "id": "2026-taichung-new-year-party"
+  },
+  {
    "category": "exhibit",
    "end_date": "2027-03-01",
    "highlights": [
@@ -1545,44 +1588,6 @@
    "title": "2026臺南藝術雙年展「迴圈.超展開」",
    "verified_on": "2026-11-30",
    "id": "2026-tainan-art-biennale"
-  },
-  {
-   "category": "outdoor",
-   "end_date": "2026-12-05",
-   "highlights": [
-    "闖關遊戲、泡泡派對、小丑互動",
-    "銀河音劇團、豆子劇團演出",
-    "限量手作體驗",
-    "超人力霸王傑特見面會",
-    "同系列 12/24 耶誕演唱會、12/31 跨年晚會卡司陸續公布"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "臺南市佳里區安北路192號",
-     "county": "臺南市",
-     "town": "佳里區",
-     "venue": "佳里體育公園"
-    }
-   ],
-   "organizer": "臺南市政府",
-   "source_name": "新頭殼（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://newtalk.tw/news/view/2026-11-16/1071474",
-   "start_date": "2026-12-05",
-   "subtype": "親子活動",
-   "summary": "台南好Young耶誕跨年系列的親子場，闖關遊戲、泡泡派對、小丑互動與兒童劇團演出。",
-   "tags": [
-    "親子",
-    "聖誕",
-    "免費"
-   ],
-   "ticket": "free",
-   "time_text": "13:00-16:30",
-   "tips": "網路有冒用活動名義的 LINE 詐騙，勿輕信；劇團名稱各來源寫法不一；資料來自搜尋摘要，出發前請再確認。",
-   "title": "2027台南好Young 佳里奇趣童樂會",
-   "verified_on": "2026-12-01",
-   "id": "2026-tainan-haoyoung-jiali-kids"
   },
   {
    "booking_required": false,
@@ -1623,6 +1628,41 @@
    "title": "跟朗萌綺盟一起來臺南",
    "verified_on": "2026-12-03",
    "id": "2026-tainan-langmeng-qimeng"
+  },
+  {
+   "category": "festival",
+   "end_date": "2026-12-31",
+   "highlights": [
+    "已確定男團 ARKis 登台",
+    "其餘卡司與煙火規劃陸續公布",
+    "好Young 系列活動 12/5-12/31"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "臺南市安平區永華路二段6號",
+     "county": "臺南市",
+     "town": "安平區",
+     "venue": "永華市政中心"
+    }
+   ],
+   "organizer": "臺南市政府",
+   "source_name": "商業週刊（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://www.businessweekly.com.tw/style/blog/3023694",
+   "start_date": "2026-12-31",
+   "subtype": "跨年晚會",
+   "summary": "臺南市政府在永華市政中心西側廣場舉辦的免費跨年晚會。",
+   "tags": [
+    "跨年",
+    "音樂",
+    "夜景"
+   ],
+   "ticket": "free",
+   "tips": "只看到媒體整理的搜尋摘要，演出時間尚未公布；以台南好Young官網為準，出發前請再確認。",
+   "title": "2027台南好Young跨年晚會",
+   "verified_on": "2026-12-06",
+   "id": "2026-tainan-new-year-party"
   },
   {
    "booking_required": false,
