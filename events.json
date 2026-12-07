@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06",
+ "generated_at": "2026-12-07",
  "meta": {
-  "added": 3,
-  "last_checked_at": "2026-12-06T11:20:00+08:00",
-  "next_focus": "待公布：日月潭與清境跨年、雲林跨年與劍湖山、嘉義市跨年、花蓮跨年、宜蘭聖誕跨年、馬祖與澎湖跨年、員林聖誕點燈、基隆港耶誕燈飾、竹北聖誕點燈、新竹FUN聖誕 2026（僅一篇整理稱 12/5-12/31 新竹火車站周邊，待市府公告）、台茂聖誕煙火、衛武營聖誕月、高雄聖誕黃金週卡司、台南河樂燈區點燈、台中與台南跨年完整卡司、Garden City 12/16 週年慶與滿額禮（仍查無）、漢神滿額禮、宏匯廣場 2026 滿額禮、SOGO 新竹 2026 檔期官方確認、苗栗陶藝術節 2026 展期、青埔外星人市集仍查無（建議下架）、森之市台南場日期、嘉義市管樂節 2026 開幕與踩街日期。",
-  "removed": 2,
-  "summary": "倉庫爬蟲為 12/6 10:31 版，三來源皆 ok：觀光署 104、文化部 414、Accupass 40；離線重套修正檔後 523 筆，已上傳並刪除舊檔。新增修正 3 筆（管風琴音樂會改節慶表演、小編聚會隱藏、金門馬拉松改戶外）。無投稿；刪除過期 2 筆（鰲鼓濕地生活節、佳里奇趣童樂會，12/5 結束）。週日全台補漏：新增台中最強跨年夜（水湳中央公園）、台南好Young跨年晚會（永華市政中心）、屏東歌舞昇屏跨年。複查 9 筆：新光三越站前週年慶媒體寫至 12/9（檔期表 12/13），取較短並補滿額禮；高雄雄嗨趴補主持人；Garden City、嘉義管樂節、南投花卉嘉年華等無新資訊。無颱風警報。",
-  "updated": 9
+  "added": 2,
+  "last_checked_at": "2026-12-07T11:10:00+08:00",
+  "next_focus": "複查未查到的舊資料：台中耶誕嘉年華、小王子奇幻星旅、真鍋大度、坂本龍一、山谷燈光節、臺南藝術雙年展、繽紛耶誕玩台北。待公布：台茂聖誕煙火日期、基隆跨年市集 2026、日月潭與清境跨年、雲林跨年與劍湖山、嘉義市跨年、花蓮跨年、宜蘭聖誕跨年、馬祖與澎湖跨年、員林聖誕點燈、竹北聖誕點燈、新竹FUN聖誕 2026、衛武營聖誕月、高雄聖誕黃金週卡司、台南河樂燈區點燈、台中與台南跨年完整卡司、Garden City 12/16 滿額禮、漢神滿額禮、宏匯廣場滿額禮、SOGO 新竹檔期官方確認、苗栗陶藝術節展期、青埔外星人市集（建議下架）、森之市台南場日期、嘉義市管樂節開幕與踩街日期。修正檔 id 對不上爬蟲新 id 的問題待確認。",
+  "removed": 6,
+  "summary": "倉庫爬蟲仍為 12/6 10:31 版（今日 Actions 尚未產出新檔），三來源皆 ok：觀光署 104、文化部 414、Accupass 40；離線重套修正檔、排除過期後 497 筆，已上傳並刪除舊檔。新增修正 1 筆（人權館新書發表會改節慶表演）；注意修正檔 301 筆中僅 61 筆對得上目前爬蟲 id。無投稿。刪除過期 6 筆（新北德國聖誕市集、森之市台北、歐洲冬季嘉年華、屏東可可聖誕、朗萌綺盟、防風少年展）。週一北北基：新增 2026臺北耶誕愛無限（大安森林公園 12/3-1/1）、台茂聖誕跨年慶（11/26-1/3）；新北歡樂耶誕城爬蟲已涵蓋。複查 7 筆無異動；台茂 2026 煙火日期仍未公布。無颱風警報。",
+  "updated": 7
  },
  "events": [
   {
@@ -160,7 +160,7 @@
    "time_text": "12/12、12/13、12/19、12/20 14:00-22:00",
    "tips": "非連續日期（12/14-18 無活動）；參觀法老特展須另購票。資料來自媒體報導搜尋摘要，出發前請再確認。",
    "title": "奇美博物館 聖誕週末",
-   "verified_on": "2026-12-05",
+   "verified_on": "2026-12-07",
    "id": "2026-chimei-christmas-weekend"
   },
   {
@@ -377,7 +377,7 @@
    "time_text": "18:00-22:00",
    "tips": "資料來自整理網站搜尋摘要，完整卡司與交通管制未公布，出發前請再確認。",
    "title": "2026基隆年終演唱會－潮聲回港",
-   "verified_on": "2026-12-06",
+   "verified_on": "2026-12-07",
    "id": "2026-keelung-year-end-concert"
   },
   {
@@ -493,41 +493,6 @@
   },
   {
    "category": "market",
-   "end_date": "2026-12-06",
-   "highlights": [
-    "約46個攤位",
-    "德式烤香腸、豬腳、史多倫、熱紅酒",
-    "可順遊新北歡樂耶誕城"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "新北市板橋區中山路一段161號前",
-     "county": "新北市",
-     "town": "板橋區",
-     "venue": "新北市市民廣場"
-    }
-   ],
-   "organizer": "德國經濟辦事處",
-   "source_name": "NOWnews",
-   "source_type": "aggregator",
-   "source_url": "https://www.nownews.com/news/6893463",
-   "start_date": "2026-12-04",
-   "subtype": "聖誕市集",
-   "summary": "德國經濟辦事處主辦的德國聖誕市集今年第一場，約46個攤位，有德式烤香腸、豬腳、史多倫與熱紅酒，就在新北歡樂耶誕城主場旁。",
-   "tags": [
-    "美食",
-    "聖誕",
-    "拍照"
-   ],
-   "ticket": "unknown",
-   "tips": "資料來自新聞搜尋摘要，開放時間與入場方式未載明，出發前請再確認。",
-   "title": "2026 德國聖誕市集（新北場）",
-   "verified_on": "2026-12-02",
-   "id": "2026-market-german-christmas-newtaipei"
-  },
-  {
-   "category": "market",
    "end_date": "2026-12-13",
    "highlights": [
     "約84個攤位",
@@ -559,7 +524,7 @@
    "time_text": "12/11-12/12 11:00-21:00；12/13 11:00-20:00",
    "tips": "資料來自新聞搜尋摘要，開放時間與入場方式未載明，出發前請再確認。",
    "title": "2026 德國聖誕市集（台北場）",
-   "verified_on": "2026-12-02",
+   "verified_on": "2026-12-07",
    "id": "2026-market-german-christmas-taipei"
   },
   {
@@ -629,46 +594,6 @@
    "title": "新竹縣政府前廣場 聖誕點燈市集",
    "verified_on": "2026-12-06",
    "id": "2026-market-hsinchu-county-christmas"
-  },
-  {
-   "booking_required": false,
-   "category": "market",
-   "end_date": "2026-12-06",
-   "highlights": [
-    "226 組品牌與創作者",
-    "交換禮物活動",
-    "疊印印章、限量徽章與紀念郵票"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "臺北市士林區劍潭路1號",
-     "county": "臺北市",
-     "town": "士林區",
-     "venue": "臺北表演藝術中心"
-    }
-   ],
-   "organizer": "森之市",
-   "price": "免費入場",
-   "source_name": "蕃薯藤旅遊（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://travel.yam.com/article/141779",
-   "start_date": "2026-12-04",
-   "subtype": "文創市集",
-   "summary": "森之市聖誕版市集在北藝中心戶外空間登場，226 組海內外品牌與創作者，設計選物、工藝、咖啡甜點。",
-   "tags": [
-    "免費",
-    "文創",
-    "手作",
-    "美食",
-    "拍照"
-   ],
-   "ticket": "free",
-   "time_text": "13:00-19:00",
-   "tips": "資料僅見媒體報導搜尋摘要，出發前請再確認。",
-   "title": "森之市 聖誕市集「森のクリスマス・森誕小村」",
-   "verified_on": "2026-12-05",
-   "id": "2026-market-mori-christmas-taipei"
   },
   {
    "category": "market",
@@ -775,57 +700,8 @@
    "ticket": "free",
    "tips": "資料來自搜尋摘要，煙火場次 2026 年尚未確認，出發前請再確認。",
    "title": "台茂購物中心聖誕市集",
-   "verified_on": "2026-11-29",
+   "verified_on": "2026-12-07",
    "id": "2026-market-taimall-christmas"
-  },
-  {
-   "category": "market",
-   "end_date": "2026-12-06",
-   "highlights": [
-    "超過 80 個攤位，14 國歐洲美食、甜點與聖誕禮品",
-    "首度設置「熱紅酒花園」",
-    "香堤大道廣場設聖誕老人屋，慈善抽獎有歐洲來回機票"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "",
-     "county": "臺北市",
-     "town": "信義區",
-     "venue": "香堤大道廣場"
-    },
-    {
-     "address": "信義威秀前廣場",
-     "county": "臺北市",
-     "town": "信義區",
-     "venue": "信義威秀影城"
-    },
-    {
-     "address": "戶外一樓",
-     "county": "臺北市",
-     "town": "信義區",
-     "venue": "微風南山"
-    }
-   ],
-   "organizer": "台灣法國人協會",
-   "source_name": "食尚玩家（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://supertaste.tvbs.com.tw/travel/362523",
-   "start_date": "2026-12-03",
-   "subtype": "聖誕市集",
-   "summary": "信義區連 4 天的歐洲冬季市集，80 多攤、14 國歐洲美食甜點與聖誕禮品。",
-   "tags": [
-    "美食",
-    "聖誕",
-    "拍照",
-    "夜景"
-   ],
-   "ticket": "unknown",
-   "time_text": "週五、週六部分時段營業至午夜 12 點",
-   "tips": "資訊來自媒體整理，攤位配置與完整場地出發前請再確認。",
-   "title": "2026台北歐洲冬季嘉年華",
-   "verified_on": "2026-11-30",
-   "id": "2026-market-taipei-european-winter-festival"
   },
   {
    "category": "exhibit",
@@ -1028,45 +904,6 @@
   },
   {
    "category": "festival",
-   "end_date": "2026-12-06",
-   "highlights": [
-    "超過 60 攤屏東可可市集",
-    "可可聖誕村與巧克力慶典",
-    "跨世代音樂劇場",
-    "南國可可聖誕手工坊",
-    "義法聖誕餐桌"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "屏東縣屏東市瑞光里（屏菸1936文化基地）",
-     "county": "屏東縣",
-     "town": "屏東市",
-     "venue": "屏菸1936文化基地"
-    }
-   ],
-   "organizer": "屏東縣政府客家事務處",
-   "source_name": "工商時報（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://wantrich.chinatimes.com/news/20261130900381-420501",
-   "start_date": "2026-12-05",
-   "subtype": "美食節慶",
-   "summary": "以屏東可可「從產地到餐桌」為主題的聖誕慶典，有可可市集、音樂劇場與手作工坊。",
-   "tags": [
-    "美食",
-    "手作",
-    "親子",
-    "拍照"
-   ],
-   "ticket": "unknown",
-   "time_text": "12/5（六）、12/6（日）14:00-19:00",
-   "tips": "資料來自新聞與部落格摘要，未讀到主辦原文；票價、地址未確認，出發前請再確認。",
-   "title": "2026屏東可可聖誕慶典 Merry Chocolate",
-   "verified_on": "2026-12-04",
-   "id": "2026-pingtung-cocoa-christmas"
-  },
-  {
-   "category": "festival",
    "end_date": "2027-01-01",
    "highlights": [
     "卡司：李聖傑、高爾宣、FEniX、曹雅雯、閻奕格等",
@@ -1130,7 +967,7 @@
    "time_text": "每晚 18:00 點燈",
    "tips": "「光湖作用」為系列活動，部分展區已階段性結束；目前接續的「2026青草湖光影藝術節」至 11/22（每日 17:00-22:00，假日湖上水舞），12 月另有新裝置。各來源日期不一，假日 16:30-21:00 有免費接駁，出發前請再確認。",
    "title": "青草湖「光湖作用」",
-   "verified_on": "2026-11-30",
+   "verified_on": "2026-12-07",
    "id": "2026-qingcao-lake-light"
   },
   {
@@ -1230,7 +1067,7 @@
    "ticket": "free",
    "tips": "日期僅見 NOWnews 百貨週年慶懶人包搜尋摘要，查無官方公告與優惠細節；出發前請再確認。",
    "title": "遠東Garden City 週年慶",
-   "verified_on": "2026-12-06",
+   "verified_on": "2026-12-07",
    "id": "2026-sale-garden-city"
   },
   {
@@ -1392,6 +1229,42 @@
    "id": "2026-sale-sogo-tianmu"
   },
   {
+   "category": "mall",
+   "end_date": "2027-01-03",
+   "highlights": [
+    "11米高糖果聖誕樹",
+    "整點燈光音樂秀",
+    "聖誕煙火與火舞（2026場次未公布）",
+    "戶外市集"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "",
+     "county": "桃園市",
+     "town": "蘆竹區",
+     "venue": "台茂購物中心"
+    }
+   ],
+   "organizer": "台茂購物中心",
+   "source_name": "蕃薯藤旅遊（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://travel.yam.com/article/141758",
+   "start_date": "2026-11-26",
+   "subtype": "節慶檔期",
+   "summary": "台茂聖誕跨年慶，有11米糖果聖誕樹、整點燈光音樂秀、聖誕煙火、火舞與戶外市集。",
+   "tags": [
+    "親子",
+    "拍照",
+    "夜景"
+   ],
+   "ticket": "free",
+   "tips": "煙火日期未公布，網路上「12/25 180秒」為2025年資訊；資料來自搜尋摘要，出發前請再確認",
+   "title": "台茂購物中心 聖誕跨年慶",
+   "verified_on": "2026-12-07",
+   "id": "2026-sale-taimall-christmas"
+  },
+  {
    "booking_required": false,
    "category": "exhibit",
    "end_date": "2026-12-13",
@@ -1427,7 +1300,7 @@
    "time_text": "08:00-19:00",
    "tips": "正館參觀需另購票；資料僅見媒體報導搜尋摘要，出發前請再確認。",
    "title": "2026士林官邸菊展「菊映方圓」",
-   "verified_on": "2026-12-05",
+   "verified_on": "2026-12-07",
    "id": "2026-shilin-chrysanthemum-show"
   },
   {
@@ -1590,46 +1463,6 @@
    "id": "2026-tainan-art-biennale"
   },
   {
-   "booking_required": false,
-   "category": "festival",
-   "end_date": "2026-12-06",
-   "highlights": [
-    "12 米高水上巨型氣偶「大山椒魚」與「小島」",
-    "陸上 5 米氣偶：手捧東山咖啡的狐狸、海獺與水獺",
-    "夜間燈光秀，每場約 3 分鐘",
-    "拍照打卡任務可兌換 IP 限定小提燈；安億公園限定快閃店",
-    "假日 15:00 起市集與街頭藝人"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "臺南市安平區安平漁人碼頭",
-     "county": "臺南市",
-     "town": "安平區",
-     "venue": "安平漁人碼頭"
-    }
-   ],
-   "organizer": "臺南市政府觀光旅遊局",
-   "source_name": "民報（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://www.peoplenews.tw/?p=64695",
-   "start_date": "2026-10-31",
-   "subtype": "巨型氣偶裝置",
-   "summary": "橫溝友里筆下的朗萌綺盟角色化身 12 米水上巨型氣偶，串聯安平漁人碼頭、安億公園等 4 區，有夜間燈光秀與假日市集。",
-   "tags": [
-    "親子",
-    "拍照",
-    "夜景",
-    "免費"
-   ],
-   "ticket": "unknown",
-   "time_text": "夜間燈光秀每日 18:00-20:00，假日延長至 21:00，每半小時 1 場；假日 15:00 起市集",
-   "tips": "只看到搜尋摘要（WebFetch 被環境擋下），票價未見明確說明；出發前請再確認。",
-   "title": "跟朗萌綺盟一起來臺南",
-   "verified_on": "2026-12-03",
-   "id": "2026-tainan-langmeng-qimeng"
-  },
-  {
    "category": "festival",
    "end_date": "2026-12-31",
    "highlights": [
@@ -1663,6 +1496,43 @@
    "title": "2027台南好Young跨年晚會",
    "verified_on": "2026-12-06",
    "id": "2026-tainan-new-year-party"
+  },
+  {
+   "category": "festival",
+   "end_date": "2027-01-01",
+   "highlights": [
+    "捷運站陽光大廳「時光之樹」",
+    "12/12 16:00-19:00 露天音樂台耶誕音樂會",
+    "12/12-12/13 11:00-19:00 國際耶誕文化嘉年華"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "",
+     "county": "臺北市",
+     "town": "大安區",
+     "venue": "大安森林公園"
+    }
+   ],
+   "organizer": "臺北市政府觀光傳播局",
+   "source_name": "臺北旅遊網（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://www.travel.taipei/zh-tw/event-calendar/details/66401",
+   "start_date": "2026-12-03",
+   "subtype": "聖誕燈節",
+   "summary": "臺北市觀傳局的耶誕燈飾活動，大安森林公園與捷運大安森林公園站陽光大廳點燈。",
+   "tags": [
+    "免費",
+    "拍照",
+    "夜景",
+    "親子"
+   ],
+   "ticket": "free",
+   "time_text": "每日17:00-22:00亮燈",
+   "tips": "資料來自搜尋摘要，出發前請再確認",
+   "title": "2026臺北耶誕愛無限",
+   "verified_on": "2026-12-07",
+   "id": "2026-taipei-christmas-love"
   },
   {
    "booking_required": false,
@@ -1735,43 +1605,6 @@
    "title": "山谷燈光節",
    "verified_on": "2026-11-30",
    "id": "2026-valley-light-festival"
-  },
-  {
-   "booking_required": true,
-   "category": "exhibit",
-   "end_date": "2026-12-06",
-   "highlights": [
-    "複製原畫展",
-    "場外 17 名角色等身立牌",
-    "限定周邊"
-   ],
-   "indoor": true,
-   "locations": [
-    {
-     "address": "臺北市中山區南京西路12號（一館 9 樓活動會館）",
-     "county": "臺北市",
-     "town": "中山區",
-     "venue": "新光三越台北南西店"
-    }
-   ],
-   "organizer": "台灣東販、movic",
-   "price": "350–400 元",
-   "source_name": "揪好玩展覽整理",
-   "source_type": "media",
-   "source_url": "https://jioujiou.tw/taipei-exhibition/",
-   "start_date": "2026-10-24",
-   "subtype": "動漫展",
-   "summary": "漫畫《WIND BREAKER》連載 5 週年紀念展。",
-   "tags": [
-    "動漫",
-    "室內"
-   ],
-   "ticket": "paid",
-   "time_text": "週日至週四 11:00-21:30；週五、週六 11:00-22:00",
-   "tips": "需選擇入場時段，當日票須於前一天 23:59 前購買；部分展出內容與日本版不同。",
-   "title": "WIND BREAKER 防風少年 5 週年展",
-   "verified_on": "2026-11-28",
-   "id": "2026-windbreaker-5th"
   },
   {
    "category": "exhibit",
