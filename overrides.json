@@ -420,6 +420,10 @@
     "note": "南海路47號（國立臺灣藝術教育館）位於中正區",
     "town": "中正區"
   },
+  "c-moc-749376008f47": {
+    "category": "festival",
+    "note": "室內親子劇（文化局演藝廳），屬表演非戶外"
+  },
   "c-moc-74b1c61501d7": {
     "category": "festival",
     "note": "音樂會（展覽會之畫為曲名），非展覽"
@@ -916,6 +920,10 @@
     "hidden": true,
     "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
   },
+  "c-tour-5779a496d9cf": {
+    "category": "festival",
+    "note": "溫泉燈花季為燈節，屬節慶"
+  },
   "c-tour-5906556846a4": {
     "category": "festival",
     "note": "文化節活動"
@@ -1072,6 +1080,10 @@
     "hidden": true,
     "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
   },
+  "c-tour-9d385f8f7e36": {
+    "note": "環島北路一段66號為金門縣文化局",
+    "venue": "金門縣文化局"
+  },
   "c-tour-9daaff69b645": {
     "hidden": true,
     "note": "與 events 人工查證資料重複（山谷燈光節）"
@@ -1131,6 +1143,10 @@
   "c-tour-bc6de4d21e61": {
     "category": "outdoor",
     "note": "沙灘音樂野餐與運動活動為主"
+  },
+  "c-tour-be6201764375": {
+    "note": "府中路15號即府中15",
+    "venue": "府中15新北市動畫故事館"
   },
   "c-tour-c39a8a5aa121": {
     "category": "exhibit",
