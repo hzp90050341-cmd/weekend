@@ -195,6 +195,10 @@
     "category": "market",
     "note": "百貨內的市集活動"
   },
+  "c-acc-cab185d32f9e": {
+    "note": "府中路15號位於新北市板橋區",
+    "town": "板橋區"
+  },
   "c-acc-d18d41a36274": {
     "hidden": true,
     "note": "親子引導課程"
@@ -356,9 +360,17 @@
     "hidden": true,
     "note": "圖書館主題書展，非外出活動"
   },
+  "c-moc-3c79dee530f8": {
+    "category": "festival",
+    "note": "親子劇場表演"
+  },
   "c-moc-3d27cd5de050": {
     "category": "festival",
     "note": "音樂劇演出"
+  },
+  "c-moc-416717df1357": {
+    "category": "festival",
+    "note": "室內親子音樂劇表演"
   },
   "c-moc-4802d88347fc": {
     "category": "exhibit",
@@ -391,6 +403,10 @@
   "c-moc-5e164eecbb87": {
     "hidden": true,
     "note": "開放彩排教育活動，屬教育推廣場次，非一般民眾參觀活動"
+  },
+  "c-moc-5f09699dd67b": {
+    "category": "festival",
+    "note": "室內親子音樂會表演"
   },
   "c-moc-61a6dfa55cbc": {
     "hidden": true,
@@ -518,6 +534,10 @@
   "c-moc-8f8326381e2f": {
     "category": "festival",
     "note": "兒童劇場／親子演出，屬表演"
+  },
+  "c-moc-90491c3c2b26": {
+    "category": "festival",
+    "note": "龍崎光節為戶外光節，屬節慶"
   },
   "c-moc-9712056d65c2": {
     "hidden": true,
@@ -731,6 +751,10 @@
     "hidden": true,
     "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
   },
+  "c-tour-05284b42e45c": {
+    "category": "outdoor",
+    "note": "賞櫻花季屬戶外"
+  },
   "c-tour-0ac69668e942": {
     "hidden": true,
     "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
@@ -935,6 +959,10 @@
   "c-tour-5a72dfa662f3": {
     "category": "exhibit",
     "note": "光環境創意展為展覽"
+  },
+  "c-tour-5abf30f62acc": {
+    "category": "festival",
+    "note": "燈節屬節慶"
   },
   "c-tour-5be2c107e223": {
     "category": "outdoor",
@@ -1223,6 +1251,10 @@
   "c-tour-e7f48d4ed9ee": {
     "category": "outdoor",
     "note": "花彩節為花田賞花，改戶外"
+  },
+  "c-tour-ebb0de79ecde": {
+    "category": "exhibit",
+    "note": "美展屬展覽"
   },
   "c-tour-ee5f45a1ce70": {
     "category": "outdoor",
