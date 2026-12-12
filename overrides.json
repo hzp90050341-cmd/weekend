@@ -96,6 +96,10 @@
     "hidden": true,
     "note": "年菜發表交流會，屬發表會非一般逛玩活動"
   },
+  "c-acc-7116c111f7bc": {
+    "hidden": true,
+    "note": "創業分享會，非逛市集活動（12/12）"
+  },
   "c-acc-71bd95441cb2": {
     "hidden": true,
     "note": "聖誕手作課程"
@@ -997,6 +1001,10 @@
     "note": "主展區為舊台中火車站、綠川、柳川",
     "venue": "舊臺中火車站"
   },
+  "c-tour-6fede253b7bd": {
+    "hidden": true,
+    "note": "名人書坊系列講座，屬講座非出遊活動（12/12）"
+  },
   "c-tour-70c068675528": {
     "category": "outdoor",
     "note": "馬拉松"
@@ -1094,6 +1102,10 @@
   "c-tour-98d956ab8cef": {
     "category": "outdoor",
     "note": "達人帶路導覽遊程，非市集"
+  },
+  "c-tour-9a111fbd8b21": {
+    "hidden": true,
+    "note": "駐縣藝術家成果分享會，屬講座型（12/12）"
   },
   "c-tour-9a69af045588": {
     "hidden": true,
