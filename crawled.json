@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-12T19:19:24+08:00",
+ "generated_at": "2026-12-13T17:14:01+08:00",
  "sources": {
   "tourism": {
    "ok": true,
-   "count": 103
+   "count": 95
   },
   "moc": {
    "ok": true,
-   "count": 382
+   "count": 370
   },
   "accupass": {
    "ok": true,
-   "count": 38
+   "count": 36
   }
  },
  "events": [
@@ -34,7 +34,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -56,7 +56,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -78,7 +78,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -100,7 +100,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -122,7 +122,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -144,7 +144,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -166,7 +166,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -188,29 +188,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-f86a6b6702fb",
-   "title": "2026 紙廠電影院－中興57影展",
-   "category": "festival",
-   "start_date": "2026-11-07",
-   "end_date": "2026-12-12",
-   "locations": [
-    {
-     "county": "宜蘭縣",
-     "town": "五結鄉",
-     "venue": "中興文化創意園區・57影視中心",
-     "address": "中興文化創意園區・57影視中心"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "青春不只有一種模樣－在光影故事中，遇見每個階段的自己",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -232,7 +210,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -254,7 +232,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -276,7 +254,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -298,7 +276,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -320,7 +298,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -342,7 +320,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -364,7 +342,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -386,7 +364,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -408,7 +386,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -430,7 +408,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -452,7 +430,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -474,7 +452,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -496,7 +474,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -518,7 +496,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -540,29 +518,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-0062aba0aeff",
-   "title": "115年關山鎮收冬戲-傳統戲劇藝文活動",
-   "category": "festival",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-12",
-   "locations": [
-    {
-     "county": "臺東縣",
-     "town": "關山鎮",
-     "venue": "關山國小",
-     "address": "關山國小"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "年底到明年初，安排一趟花東縱谷小旅行吧！關山鎮公所邀請全國民眾，先來欣賞國寶級明華園戲劇總團的精彩演出，再到田野間體驗千人拔蘿蔔的樂趣，一起感受關山的人情味與慢活魅力！",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -584,29 +540,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-baf6d36515a2",
-   "title": "2026台東香草生活節",
-   "category": "market",
-   "start_date": "2026-12-11",
-   "end_date": "2026-12-12",
-   "locations": [
-    {
-     "county": "臺東縣",
-     "town": "臺東市",
-     "venue": "鐵花步道旁草坪(近微光集與波浪屋)",
-     "address": "鐵花步道旁草坪(近微光集與波浪屋)"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "2026台東香草生活節以「在風裡，遇見香氣的生活」為主題， 邀集台東香草品牌、風格店家與在地小農齊聚台東，透過香氣、 植物、飲食與手作體驗，帶領旅人走進香草的日常， 感受植物與土地交織出的慢生活魅力。",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -628,7 +562,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -650,7 +584,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -672,7 +606,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -694,7 +628,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -716,7 +650,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -738,29 +672,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-3c1afc86ab98",
-   "title": "森坂藝術節－林間有戲",
-   "category": "festival",
-   "start_date": "2026-12-11",
-   "end_date": "2026-12-12",
-   "locations": [
-    {
-     "county": "花蓮縣",
-     "town": "鳳林鎮",
-     "venue": "林田山林業文化園區",
-     "address": "林田山林業文化園區"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "今年秋冬，森坂藝術節選在涼爽宜人的季節回到林田山林業文化園區，以全新主題「林間有戲」盛大登場！活動前一日特別規劃前導工作坊，以肢體開發與聲音體驗為藝術節暖身；主活動日則將聲音、肢體表演、偶劇與藝術創作帶進充滿檜木香氣的老聚落，讓森林成為舞台…",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -782,7 +694,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -804,7 +716,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -826,7 +738,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -848,7 +760,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -870,7 +782,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -892,29 +804,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-ac31603f2a3e",
-   "title": "2026草嶺古道芒花季",
-   "category": "outdoor",
-   "start_date": "2026-11-13",
-   "end_date": "2026-12-13",
-   "locations": [
-    {
-     "county": "新北市",
-     "town": "貢寮區",
-     "venue": "草嶺古道沿線、福隆遊客中心至大里遊客中心及其周邊景點",
-     "address": "草嶺古道沿線、福隆遊客中心至大里遊客中心及其周邊景點"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "每年秋季時節東北季風迎風吹拂，草嶺古道上漫山的白色芒花海有如點點飛絮，鋪上層疊巒山，為古道增色不少，每年吸引數萬遊客慕名前來。",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -936,7 +826,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -958,7 +848,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -980,7 +870,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1002,7 +892,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1024,7 +914,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1046,7 +936,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1068,7 +958,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1090,7 +980,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1112,7 +1002,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1134,29 +1024,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-46c9b57ff817",
-   "title": "舞鈴劇場《山海天光_光耀台中》",
-   "category": "festival",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-12",
-   "locations": [
-    {
-     "county": "臺中市",
-     "town": "南屯區",
-     "venue": "臺中市南屯區田心里文心路一段289號(臺中市圓滿戶外劇場)",
-     "address": "臺中市南屯區田心里文心路一段289號(臺中市圓滿戶外劇場)"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "舞鈴劇場《山海天光_光耀台中》12/12(六)圓滿戶外劇場登場本次演出《山海天光_光耀台中》將以2025年日本大阪世博會（EXPO HALL）室內劇場備受矚目的定目劇《山海天光》為基石，全面升級並轉化為圓滿戶外劇場星空限定版，特別針對劇場的…",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1178,7 +1046,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1200,7 +1068,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1222,29 +1090,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-095c1d49eee7",
-   "title": "2026台南萌市力",
-   "category": "festival",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-12",
-   "locations": [
-    {
-     "county": "臺南市",
-     "town": "麻豆區",
-     "venue": "曾文市政願景園區",
-     "address": "曾文市政願景園區"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "8大萌星組隊出擊！萌力爭霸戰等你來應援 1⃣超萌IP氣偶：ya!魚頭君、俏皮夜奇鴨、療癒卡比胖拉、可愛巷仔Niau2⃣ 海派萌力隊：魚頭君領軍，率領菜奇鴨、夜奇鴨、漁港所哈波君 森林萌星隊：灰熊熊領軍，攜手麻豆農會柚兒、鹽水農會番茄小王子、…",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1266,29 +1112,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-660305639970",
-   "title": "2026大海開吃",
-   "category": "festival",
-   "start_date": "2026-10-24",
-   "end_date": "2026-12-12",
-   "locations": [
-    {
-     "county": "高雄市",
-     "town": "彌陀區",
-     "venue": "漁會前廣場、林園中芸漁港整補場、前鎮夢時代、永安休閒公園、永安漁港、",
-     "address": "漁會前廣場、林園中芸漁港整補場、前鎮夢時代、永安休閒公園、永安漁港、"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "━━━━「高雄熊」限定大型藝術打卡裝置━━━━即日起－12/13（日） 限定登場⁣⁣彌陀漁港安檢所旁｜藍船長高雄熊⁣⁣中芸漁港觀景平台｜橘魚簍高雄熊⁣⁣蚵仔寮海洋教室｜青蛙裝高雄熊⁣⁣━━━━2026大海開吃 主題活動━━━━第一站：彌陀漁…",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1310,7 +1134,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1332,7 +1156,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1354,7 +1178,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1376,7 +1200,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1398,7 +1222,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1420,7 +1244,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1443,7 +1267,7 @@
    "source_url": "https://www.taipeicitymarathon.com/",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1466,7 +1290,7 @@
    "source_url": "https://www.swcoast-nsa.gov.tw/zh-tw/event-calendar/details/2490",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1489,7 +1313,7 @@
    "source_url": "https://www.travel.taipei/zh-tw/event-calendar/details/66403",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1512,7 +1336,7 @@
    "source_url": "https://www.facebook.com/lsf.arts?locale=zh_TW",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1535,7 +1359,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1558,7 +1382,7 @@
    "source_url": "https://www.tibe.org.tw/",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true,
    "subtype": "書展"
   },
@@ -1582,7 +1406,7 @@
    "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3691",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1605,7 +1429,7 @@
    "source_url": "https://www.twtainan.net/yanshuifireworks",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1628,7 +1452,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1651,7 +1475,7 @@
    "source_url": "https://www.trimt-nsa.gov.tw/zh-tw/event/7965/",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1674,7 +1498,7 @@
    "source_url": "https://b005.ncnu.edu.tw/p/404-1045-7616.php?Lang=zh-tw",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1697,7 +1521,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1720,7 +1544,7 @@
    "source_url": "https://www.facebook.com/KinmenMarathon/?locale=zh_TW",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1743,7 +1567,7 @@
    "source_url": "https://www.nine.com.tw/page/news/show.aspx?num=2712&lang=TW",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1766,7 +1590,7 @@
    "source_url": "https://khh.travel/zh-tw/event/news/8183/",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1789,7 +1613,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1812,7 +1636,7 @@
    "source_url": "https://www.wuling-farm.com.tw/tw/index.php",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1835,7 +1659,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1858,7 +1682,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1881,7 +1705,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1904,7 +1728,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1927,7 +1751,7 @@
    "source_url": "https://www.culture.taichung.gov.tw/3206093/post",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1950,7 +1774,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1973,7 +1797,7 @@
    "source_url": "https://www.facebook.com/culturematsu",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -1995,7 +1819,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2020,7 +1844,7 @@
    "source_url": "https://www.facebook.com/tipcp.tw",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2044,7 +1868,7 @@
    "source_url": "https://cloud.culture.tw/",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2068,7 +1892,7 @@
    "source_url": "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=50194",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2092,7 +1916,7 @@
    "source_url": "https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=1525402172794&control_type=page&ne",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2116,7 +1940,7 @@
    "source_url": "https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=1525402172794&control_type=page&ne",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2141,7 +1965,7 @@
    "source_url": "https://www.ctwm.org.tw/",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2165,7 +1989,7 @@
    "source_url": "https://www.eternal-group.com/Eternalmuseum/Guided",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2187,7 +2011,7 @@
    "source_url": "https://www.opentix.life/program/2105226400121249793",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2211,7 +2035,7 @@
    "source_url": "https://www.miaobeiac.org/mod/course/index.php?REQUEST_ID=SAJTHC1UVXxKWXA2XS9BWQ1TBUo",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2233,7 +2057,7 @@
    "source_url": "https://www.instagram.com/jmg.live/",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2257,7 +2081,7 @@
    "source_url": "https://cloud.culture.tw/",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2279,7 +2103,7 @@
    "source_url": "https://www.opentix.life/program/2107772014162726913",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2301,7 +2125,30 @@
    "source_url": "https://www.opentix.life/program/2112025648284856321",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-296773b03f7e",
+   "title": "藝教紀元-水墨藝術教育暨黃光男教授創作特展",
+   "category": "exhibit",
+   "start_date": "2026-11-28",
+   "end_date": "2026-12-27",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "第1、2展覽廳",
+     "address": "臺北市南海路四十七號"
+    }
+   ],
+   "ticket": "unknown",
+   "indoor": true,
+   "summary": "本展以臺灣水墨藝術教育的傳承與發展為核心，透過近代名家作品與黃光男教授的藝術創作，呈現水墨藝術在教學、創作與生命實踐中的多元面貌。",
+   "source_url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4606",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2323,7 +2170,7 @@
    "source_url": "https://www.opentix.life/program/2115274531652624385",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2345,7 +2192,7 @@
    "source_url": "https://www.opentix.life/program/2112542232877936641",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2369,7 +2216,7 @@
    "source_url": "https://www.moongallery.com.tw/gallery_detail.asp?st=2&cat=381",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2391,7 +2238,7 @@
    "source_url": "https://www.opentix.life/program/2117081547899428865",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2413,7 +2260,7 @@
    "source_url": "https://www.opentix.life/program/2114976362824007681",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2435,7 +2282,7 @@
    "source_url": "https://www.opentix.life/program/2118515615209103361",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2459,7 +2306,7 @@
    "source_url": "https://www.facebook.com/share/p/19j2Kb7B6u/",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2481,7 +2328,7 @@
    "source_url": "https://cloud.culture.tw/",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2503,28 +2350,53 @@
    "source_url": "https://www.opentix.life/program/2119633545334366208",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
-   "id": "c-moc-c8a6f7aed26c",
-   "title": "2026藝姿舞集【童顏舞記13】《鹽來有你》",
-   "category": "festival",
+   "id": "c-moc-27613d962f08",
+   "title": "2026《社區共享．歡樂無限》繪畫得獎作品定點展覽",
+   "category": "exhibit",
    "start_date": "2026-12-12",
-   "end_date": "2026-12-12",
+   "end_date": "2026-12-27",
    "locations": [
     {
-     "county": "臺南市",
-     "town": "歸仁區",
-     "venue": "臺南歸仁文化中心演藝廳",
-     "address": "臺南市歸仁區信義南路78號"
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國立臺灣藝術教育館",
+     "address": "臺北市南海路四十七號"
     }
    ],
    "ticket": "unknown",
-   "source_url": "https://www.opentix.life/program/2105134533009416192",
+   "indoor": true,
+   "summary": "民眾與社區關懷據點共享社區資源，並積極融入社區活動，創造各項歡樂無限的景象。本會鼓勵銀髮長者及學生透過畫筆創意揮灑，將社區舉辦歡樂藝文活動，化作藝術作品。本會將美術專家評選出100件得獎作品作定點展覽。",
+   "source_url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4614",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-a06d99512df5",
+   "title": "人間有味是清歡",
+   "category": "exhibit",
+   "start_date": "2026-12-16",
+   "end_date": "2026-12-27",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國立臺灣藝術教育館",
+     "address": "臺北市南海路四十七號"
+    }
+   ],
+   "ticket": "unknown",
+   "indoor": true,
+   "summary": "人間有味是清歡。是創作者累積30多年畫筆生涯，堅持利用工作餘暇寄情藝術，展出有台灣鄉土溫情的兒童插畫、畫室裡的靜物寫生、旅途中的色彩光影，期望透過作品，邀您在繁華步調中放慢腳步，尋回生命最純粹的日常美好滋味。",
+   "source_url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4613",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2545,7 +2417,7 @@
    "source_url": "https://www.opentix.life/program/2082732279325532161",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2566,7 +2438,7 @@
    "source_url": "https://www.opentix.life/program/2028634382323146752",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2587,7 +2459,7 @@
    "source_url": "https://www.opentix.life/program/1956171631240474625",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2615,7 +2487,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IL6U83",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2636,7 +2508,7 @@
    "source_url": "https://www.opentix.life/program/2076992921786507264",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2657,7 +2529,7 @@
    "source_url": "https://www.opentix.life/program/2064993947364380673",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2678,7 +2550,7 @@
    "source_url": "https://www.opentix.life/program/2117888168421023745",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2699,7 +2571,7 @@
    "source_url": "https://www.opentix.life/program/2099745935440596992",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2720,22 +2592,16 @@
    "source_url": "https://www.opentix.life/program/2032017897215483905",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
    "id": "c-moc-8cbc2ca41cde",
    "title": "《聲動漫:ACG音樂祭》",
    "category": "festival",
-   "start_date": "2026-12-12",
+   "start_date": "2026-12-26",
    "end_date": "2026-12-26",
    "locations": [
-    {
-     "county": "臺北市",
-     "town": "文山區",
-     "venue": "文山劇場",
-     "address": "臺北市文山區景文街32號，捷運景美站1號出口"
-    },
     {
      "county": "高雄市",
      "town": "苓雅區",
@@ -2753,7 +2619,7 @@
    "source_url": "https://www.opentix.life/program/2032303556119486465",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2786,7 +2652,7 @@
    "source_url": "https://www.opentix.life/program/2094994026796392449",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2807,7 +2673,7 @@
    "source_url": "https://www.opentix.life/program/2042154718167330817",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2828,7 +2694,7 @@
    "source_url": "https://www.opentix.life/program/2117856354799542273",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2861,7 +2727,7 @@
    "source_url": "https://www.opentix.life/program/2083124898860347393",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2882,7 +2748,7 @@
    "source_url": "https://www.opentix.life/program/2129817192099614720",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2909,7 +2775,7 @@
    "source_url": "https://www.opentix.life/program/2118628850600804353",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2930,22 +2796,16 @@
    "source_url": "https://www.opentix.life/program/2092172422094131201",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
    "id": "c-moc-ecea67f2a0d0",
    "title": "極致藝術《海象莫雷的漂流日誌》親子音樂劇",
    "category": "festival",
-   "start_date": "2026-12-12",
+   "start_date": "2027-01-16",
    "end_date": "2027-01-17",
    "locations": [
-    {
-     "county": "高雄市",
-     "town": "鳳山區",
-     "venue": "衛武營國家藝術文化中心戲劇院",
-     "address": "高雄市鳳山區三多一路1號"
-    },
     {
      "county": "臺中市",
      "town": "北區",
@@ -2957,7 +2817,7 @@
    "source_url": "https://www.opentix.life/program/2087017782302437377",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -2979,7 +2839,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IZW53R",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3000,7 +2860,7 @@
    "source_url": "https://www.opentix.life/program/2124097829039013889",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3021,7 +2881,7 @@
    "source_url": "https://www.opentix.life/program/2121084985763876864",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3042,7 +2902,7 @@
    "source_url": "https://www.opentix.life/program/2107720856465080321",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3063,22 +2923,16 @@
    "source_url": "https://www.opentix.life/program/2125501494958161921",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
    "id": "c-moc-d446f60d8610",
    "title": "銀河谷音劇團《屁屁偵探》南方島嶼的神秘遺跡",
    "category": "festival",
-   "start_date": "2026-12-12",
+   "start_date": "2026-12-13",
    "end_date": "2027-03-07",
    "locations": [
-    {
-     "county": "嘉義市",
-     "town": "東區",
-     "venue": "嘉義市政府文化局音樂廳",
-     "address": "嘉義市東區忠孝路275號"
-    },
     {
      "county": "高雄市",
      "town": "苓雅區",
@@ -3108,46 +2962,7 @@
    "source_url": "https://www.opentix.life/program/2086734015886159873",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-973895a66a89",
-   "title": "2026小青蛙劇團《綠野仙蹤~桃樂絲的魔幻冒險》",
-   "category": "festival",
-   "start_date": "2026-12-12",
-   "end_date": "2027-05-08",
-   "locations": [
-    {
-     "county": "臺中市",
-     "town": "豐原區",
-     "venue": "臺中市葫蘆墩文化中心演奏廳",
-     "address": "臺中市豐原區圓環東路782號"
-    },
-    {
-     "county": "桃園市",
-     "town": "中壢區",
-     "venue": "中壢藝術館音樂廳",
-     "address": "桃園市中壢區中美路16號"
-    },
-    {
-     "county": "臺中市",
-     "town": "北區",
-     "venue": "臺中市中山堂",
-     "address": "臺中市北區學士路98號"
-    },
-    {
-     "county": "嘉義縣",
-     "town": "民雄鄉",
-     "venue": "嘉義縣表演藝術中心演藝廳",
-     "address": "嘉義縣民雄鄉建國路二段265號"
-    }
-   ],
-   "ticket": "unknown",
-   "source_url": "https://www.opentix.life/program/2070323539426664449",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3168,7 +2983,7 @@
    "source_url": "https://www.opentix.life/program/2120402465031839745",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3190,7 +3005,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P19QK265",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3212,7 +3027,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1ATPSBQ",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3234,29 +3049,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GUY38Z",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-19b3c35b8577",
-   "title": "AKINO GENESIS 台北個人演唱會 “新時代開啟.”",
-   "category": "festival",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-12",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "中正區",
-     "venue": "CLAPPER STUDIO 展演廳(三創生活)",
-     "address": "臺北市中正區正守里市民大道三段2號5樓"
-    }
-   ],
-   "ticket": "paid",
-   "price": "3200、2600",
-   "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HK62YI",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3278,7 +3071,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I1K8F9",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3300,28 +3093,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1J0YDF5",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-d4f3bb1179f9",
-   "title": "2026風動室內樂團《無限》宮崎駿動畫音樂精選",
-   "category": "festival",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "士林區",
-     "venue": "臺北表演藝術中心 大劇院",
-     "address": "臺北市士林區劍潭路1號"
-    }
-   ],
-   "ticket": "unknown",
-   "source_url": "https://www.opentix.life/program/1955833404180180992",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3342,35 +3114,14 @@
    "source_url": "https://www.opentix.life/program/1955916913608867841",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-cde1f1920483",
-   "title": "巴洛克獨奏家樂團《倫敦巴赫》",
-   "category": "festival",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "信義區",
-     "venue": "誠品表演廳",
-     "address": "臺北市信義區菸廠路88號B1"
-    }
-   ],
-   "ticket": "unknown",
-   "source_url": "https://www.opentix.life/program/2010907685806804993",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
    "id": "c-moc-1a3480b3127e",
    "title": "屏東演藝廳《沙龍音樂會》",
    "category": "festival",
-   "start_date": "2026-12-13",
+   "start_date": "2026-12-20",
    "end_date": "2027-02-21",
    "locations": [
     {
@@ -3384,7 +3135,7 @@
    "source_url": "https://www.opentix.life/program/2013173153050226689",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3405,7 +3156,7 @@
    "source_url": "https://www.opentix.life/program/1998231506403491841",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3426,7 +3177,7 @@
    "source_url": "https://www.opentix.life/program/2013099814073860097",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3447,7 +3198,7 @@
    "source_url": "https://www.opentix.life/program/2030929112406941697",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3468,30 +3219,7 @@
    "source_url": "https://www.opentix.life/program/2030931388949524481",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-44a1426723ce",
-   "title": "2026卦山天空音樂會：彰化青年管樂團《彰青室內樂集-管樂呱呱來唱歌》",
-   "category": "festival",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "locations": [
-    {
-     "county": "彰化縣",
-     "town": "彰化市",
-     "venue": "國立彰化生活美學館",
-     "address": "彰化縣彰化市卦山路18號"
-    }
-   ],
-   "ticket": "free",
-   "summary": "2026卦山天空音樂會系列活動 本館與彰化青年管樂團合作，分別於本館地景廣場及實驗劇場免費演出，演出時間及地點請參閱活動內容介紹。",
-   "organizer": "(中華民國)彰化青年管樂團",
-   "source_url": "https://event.culture.tw/mocweb/reg/CHCSEC/Detail.init.ctr?actId=60309",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3514,7 +3242,7 @@
    "source_url": "https://event.culture.tw/mocweb/reg/CHCSEC/Detail.init.ctr?actId=60309",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3535,7 +3263,7 @@
    "source_url": "https://www.opentix.life/program/2037052180295278593",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3556,7 +3284,7 @@
    "source_url": "https://www.opentix.life/program/2043639453032493057",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3577,7 +3305,7 @@
    "source_url": "https://www.opentix.life/program/2060315517627953153",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3598,7 +3326,7 @@
    "source_url": "https://www.opentix.life/program/2060701239226236928",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3619,28 +3347,7 @@
    "source_url": "https://www.opentix.life/program/2063948663367925761",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-da24b6638835",
-   "title": "【2026聲浪藝術節】聖誕魔幻音符",
-   "category": "festival",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "locations": [
-    {
-     "county": "屏東縣",
-     "town": "恆春鎮",
-     "venue": "恆春文化中心劇場館表演廳",
-     "address": "屏東縣恆春鎮東門路1巷18號1樓"
-    }
-   ],
-   "ticket": "unknown",
-   "source_url": "https://www.opentix.life/program/2071876226227695617",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3661,7 +3368,7 @@
    "source_url": "https://www.opentix.life/program/2072980781115437057",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3682,7 +3389,7 @@
    "source_url": "https://www.opentix.life/program/2072579190350344193",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3703,7 +3410,7 @@
    "source_url": "https://www.opentix.life/program/2072648619043909632",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3724,7 +3431,7 @@
    "source_url": "https://www.opentix.life/program/2072957490703167489",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3745,7 +3452,7 @@
    "source_url": "https://www.opentix.life/program/2073781841937625089",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3766,7 +3473,7 @@
    "source_url": "https://www.opentix.life/program/2074096303502753793",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3787,7 +3494,7 @@
    "source_url": "https://www.opentix.life/program/2074101653195931649",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3808,7 +3515,7 @@
    "source_url": "https://www.opentix.life/program/2074384200694501377",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3829,28 +3536,7 @@
    "source_url": "https://www.opentix.life/program/2074385131019624448",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-0b672c331e9d",
-   "title": "《簡文彬、樫本大進與NTSO》2026苗北藝術節",
-   "category": "festival",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "locations": [
-    {
-     "county": "苗栗縣",
-     "town": "竹南鎮",
-     "venue": "苗北藝文中心演藝廳",
-     "address": "苗栗縣竹南鎮公園路206號"
-    }
-   ],
-   "ticket": "unknown",
-   "source_url": "https://www.opentix.life/program/2075112192493572097",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3871,7 +3557,28 @@
    "source_url": "https://www.opentix.life/program/2075469417135423489",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-efe76815a496",
+   "title": "饗樂三重奏《秋光．樂想》",
+   "category": "festival",
+   "start_date": "2027-03-13",
+   "end_date": "2027-03-13",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2076871515728048129",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3892,7 +3599,7 @@
    "source_url": "https://www.opentix.life/program/2067165222281093121",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3919,7 +3626,7 @@
    "source_url": "https://www.opentix.life/program/2078482062961602561",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3946,7 +3653,28 @@
    "source_url": "https://www.opentix.life/program/2079143354259632129",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-77771899328a",
+   "title": "NTSO大衛．胡斯與國臺交",
+   "category": "festival",
+   "start_date": "2027-03-13",
+   "end_date": "2027-03-13",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "北區",
+     "venue": "臺中市中山堂",
+     "address": "臺中市北區學士路98號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2079200061178986497",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3967,7 +3695,7 @@
    "source_url": "https://www.opentix.life/program/2080142462134394880",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -3988,28 +3716,7 @@
    "source_url": "https://www.opentix.life/program/2077295238766981121",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-ea392165bfd7",
-   "title": "高雄市管樂團《聲動不朽》－經典音樂劇選粹",
-   "category": "festival",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "locations": [
-    {
-     "county": "高雄市",
-     "town": "鳳山區",
-     "venue": "衛武營國家藝術文化中心音樂廳",
-     "address": "高雄市鳳山區三多一路1號"
-    }
-   ],
-   "ticket": "unknown",
-   "source_url": "https://www.opentix.life/program/2083161007938134017",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4031,7 +3738,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1E0CIOY",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4052,7 +3759,7 @@
    "source_url": "https://www.opentix.life/program/2077603220684337153",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4073,7 +3780,7 @@
    "source_url": "https://www.opentix.life/program/2077605060833861633",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4094,28 +3801,7 @@
    "source_url": "https://www.opentix.life/program/2077606379895627776",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-aca8becb3be4",
-   "title": "南美洲列車：來到台灣的節奏",
-   "category": "festival",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-13",
-   "locations": [
-    {
-     "county": "臺中市",
-     "town": "西屯區",
-     "venue": "臺中國家歌劇院小劇場",
-     "address": "臺中市西屯區惠來路二段101號"
-    }
-   ],
-   "ticket": "unknown",
-   "source_url": "https://www.opentix.life/program/2080669466082271233",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4148,7 +3834,7 @@
    "source_url": "https://www.opentix.life/program/2084162408299769857",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4169,7 +3855,7 @@
    "source_url": "https://www.opentix.life/program/2087065014067822593",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4190,7 +3876,7 @@
    "source_url": "https://www.opentix.life/program/2087486919881486337",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4211,7 +3897,7 @@
    "source_url": "https://www.opentix.life/program/2087506535193788417",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4232,7 +3918,7 @@
    "source_url": "https://www.opentix.life/program/2087113618239275009",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4253,7 +3939,7 @@
    "source_url": "https://www.opentix.life/program/2087478134856527873",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4274,7 +3960,7 @@
    "source_url": "https://www.opentix.life/program/2087479254200844289",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4295,7 +3981,7 @@
    "source_url": "https://www.opentix.life/program/2089635907721334784",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4316,7 +4002,7 @@
    "source_url": "https://www.opentix.life/program/2078394381216837633",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4337,7 +4023,7 @@
    "source_url": "https://www.opentix.life/program/2089266667219144705",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4370,7 +4056,7 @@
    "source_url": "https://www.opentix.life/program/2082346375042473985",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4397,7 +4083,7 @@
    "source_url": "https://www.opentix.life/program/2091786934656536577",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4418,7 +4104,7 @@
    "source_url": "https://www.opentix.life/program/2086740233625812992",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4439,7 +4125,7 @@
    "source_url": "https://www.opentix.life/program/2092907934253748225",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4472,55 +4158,7 @@
    "source_url": "https://www.opentix.life/program/2064954960502607873",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-d6c846ae4566",
-   "title": "狂美親子音樂劇場《聖誕危機》",
-   "category": "festival",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "信義區",
-     "venue": "臺北市政大樓親子劇場",
-     "address": "臺北市信義區市府路1號2樓"
-    }
-   ],
-   "ticket": "unknown",
-   "source_url": "https://www.opentix.life/program/2088199390794928129",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-4534fdc444d7",
-   "title": "納莫拉澤2026鋼琴獨奏會",
-   "category": "festival",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-13",
-   "locations": [
-    {
-     "county": "高雄市",
-     "town": "鳳山區",
-     "venue": "衛武營國家藝術文化中心表演廳",
-     "address": "高雄市鳳山區三多一路1號"
-    },
-    {
-     "county": "臺北市",
-     "town": "中正區",
-     "venue": "國家兩廳院演奏廳",
-     "address": "臺北市中正區中山南路21-1號"
-    }
-   ],
-   "ticket": "unknown",
-   "source_url": "https://www.opentix.life/program/2095048717894885376",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4541,7 +4179,7 @@
    "source_url": "https://www.opentix.life/program/2085334193336229889",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4562,7 +4200,7 @@
    "source_url": "https://www.opentix.life/program/2087529148804542465",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4589,7 +4227,7 @@
    "source_url": "https://www.opentix.life/program/2089992529550589953",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4610,7 +4248,7 @@
    "source_url": "https://www.opentix.life/program/2092545579254595585",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4631,7 +4269,7 @@
    "source_url": "https://www.opentix.life/program/2089559719403778048",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4652,7 +4290,7 @@
    "source_url": "https://www.opentix.life/program/2089644197911773184",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4673,7 +4311,7 @@
    "source_url": "https://www.opentix.life/program/2089674844780937217",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4694,7 +4332,7 @@
    "source_url": "https://www.opentix.life/program/2093894064069353473",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4715,7 +4353,7 @@
    "source_url": "https://www.opentix.life/program/2095692054400499713",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4748,7 +4386,7 @@
    "source_url": "https://www.opentix.life/program/2090271128120614912",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4769,7 +4407,7 @@
    "source_url": "https://www.opentix.life/program/2097849738568175617",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4790,7 +4428,7 @@
    "source_url": "https://www.opentix.life/program/2095047956513107969",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4817,7 +4455,7 @@
    "source_url": "https://www.opentix.life/program/2096906468333096960",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4839,14 +4477,14 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1FSW8QU",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
    "id": "c-moc-82779ae4442c",
    "title": "2026 VoxUnity International Choral Festival 沃！國際合唱音樂節",
    "category": "festival",
-   "start_date": "2026-12-12",
+   "start_date": "2026-12-13",
    "end_date": "2026-12-13",
    "locations": [
     {
@@ -4860,7 +4498,7 @@
    "source_url": "https://www.opentix.life/program/2096886851738198017",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4881,7 +4519,7 @@
    "source_url": "https://www.opentix.life/program/2100157616404054017",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4902,7 +4540,7 @@
    "source_url": "https://www.opentix.life/program/2099373541972262913",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4923,7 +4561,7 @@
    "source_url": "https://www.opentix.life/program/2097888985266294785",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4944,7 +4582,7 @@
    "source_url": "https://www.opentix.life/program/2097504190905114625",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4965,7 +4603,7 @@
    "source_url": "https://www.opentix.life/program/2087465758874710017",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -4986,7 +4624,7 @@
    "source_url": "https://www.opentix.life/program/2100491251944562689",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5007,7 +4645,7 @@
    "source_url": "https://www.opentix.life/program/2100525514221658113",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5028,7 +4666,7 @@
    "source_url": "https://www.opentix.life/program/2098262069682810881",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5061,7 +4699,7 @@
    "source_url": "https://www.opentix.life/program/2099675200914427904",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5082,7 +4720,7 @@
    "source_url": "https://www.opentix.life/program/2101878403670052865",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5103,7 +4741,7 @@
    "source_url": "https://www.opentix.life/program/2102298802570960896",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5124,7 +4762,7 @@
    "source_url": "https://www.opentix.life/program/2102937943479726081",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5145,7 +4783,7 @@
    "source_url": "https://www.opentix.life/program/2104825705148162048",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5166,7 +4804,7 @@
    "source_url": "https://www.opentix.life/program/2092559448512712705",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5187,7 +4825,7 @@
    "source_url": "https://www.opentix.life/program/2099744597423132673",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5208,7 +4846,7 @@
    "source_url": "https://www.opentix.life/program/2100799903336443905",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5229,7 +4867,7 @@
    "source_url": "https://www.opentix.life/program/2101865303470845952",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5262,7 +4900,7 @@
    "source_url": "https://www.opentix.life/program/2101892767593082880",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5283,7 +4921,7 @@
    "source_url": "https://www.opentix.life/program/2101925846912507905",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5304,7 +4942,7 @@
    "source_url": "https://www.opentix.life/program/2101997879263174657",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5325,7 +4963,7 @@
    "source_url": "https://www.opentix.life/program/2102280971281862657",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5346,7 +4984,7 @@
    "source_url": "https://www.opentix.life/program/2102320948069896193",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5367,7 +5005,7 @@
    "source_url": "https://www.opentix.life/program/2102682494419701761",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5394,7 +5032,7 @@
    "source_url": "https://www.opentix.life/program/2102965715002503169",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5415,7 +5053,7 @@
    "source_url": "https://www.opentix.life/program/2102976712891215872",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5437,7 +5075,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GIUBEO",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5458,7 +5096,7 @@
    "source_url": "https://www.opentix.life/program/2105592444607442945",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5479,28 +5117,7 @@
    "source_url": "https://www.opentix.life/program/2099410607302135808",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-443784a46fd7",
-   "title": "2026大觀國際表演藝術節-【星耀斯拉夫】",
-   "category": "festival",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "locations": [
-    {
-     "county": "新北市",
-     "town": "板橋區",
-     "venue": "臺藝表演廳",
-     "address": "新北市板橋區大觀路一段59號"
-    }
-   ],
-   "ticket": "unknown",
-   "source_url": "https://www.opentix.life/program/2100850675412557825",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5521,7 +5138,7 @@
    "source_url": "https://www.opentix.life/program/2097206708537823233",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5542,7 +5159,7 @@
    "source_url": "https://www.opentix.life/program/2100532931097804801",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5563,7 +5180,7 @@
    "source_url": "https://www.opentix.life/program/2102345121869377537",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5597,7 +5214,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GRIMGD",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5618,7 +5235,7 @@
    "source_url": "https://www.opentix.life/program/2099754790173212673",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5639,7 +5256,7 @@
    "source_url": "https://www.opentix.life/program/2100914658144260096",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5666,7 +5283,7 @@
    "source_url": "https://www.opentix.life/program/2105120900576104449",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5687,7 +5304,7 @@
    "source_url": "https://www.opentix.life/program/2105958106013474816",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5714,7 +5331,7 @@
    "source_url": "https://www.opentix.life/program/2108084077468188672",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5741,7 +5358,7 @@
    "source_url": "https://www.opentix.life/program/2105120623508770816",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5762,7 +5379,7 @@
    "source_url": "https://www.opentix.life/program/2102676808717668353",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5783,7 +5400,7 @@
    "source_url": "https://www.opentix.life/program/2104822363661111297",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5804,7 +5421,7 @@
    "source_url": "https://www.opentix.life/program/2105452507466604545",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5825,7 +5442,7 @@
    "source_url": "https://www.opentix.life/program/2107675617423958017",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5846,7 +5463,7 @@
    "source_url": "https://www.opentix.life/program/2107747027374047233",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5873,7 +5490,7 @@
    "source_url": "https://www.opentix.life/program/2105917797508464641",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5894,7 +5511,7 @@
    "source_url": "https://www.opentix.life/program/2106983587928621057",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5915,28 +5532,7 @@
    "source_url": "https://www.opentix.life/program/2108030035545325569",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-ec84eb1ea5f5",
-   "title": "【節目取消】鄞蔚婷2026鋼琴獨奏會",
-   "category": "festival",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "locations": [
-    {
-     "county": "高雄市",
-     "town": "鳳山區",
-     "venue": "衛武營國家藝術文化中心表演廳",
-     "address": "高雄市鳳山區三多一路1號"
-    }
-   ],
-   "ticket": "unknown",
-   "source_url": "https://www.opentix.life/program/2102234971316461569",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5957,7 +5553,7 @@
    "source_url": "https://www.opentix.life/program/2100846261949403137",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5978,7 +5574,7 @@
    "source_url": "https://www.opentix.life/program/2089260297614872577",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -5999,7 +5595,7 @@
    "source_url": "https://www.opentix.life/program/2089980031975464960",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6020,7 +5616,7 @@
    "source_url": "https://www.opentix.life/program/2104863939604979713",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6041,7 +5637,7 @@
    "source_url": "https://www.opentix.life/program/2105859541652054017",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6062,7 +5658,7 @@
    "source_url": "https://www.opentix.life/program/2105210272330326016",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6089,7 +5685,7 @@
    "source_url": "https://www.opentix.life/program/2105869345880174593",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6110,28 +5706,7 @@
    "source_url": "https://www.opentix.life/program/2109876462307307521",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-a9445c57ad1a",
-   "title": "維也納銅管樂團《LIVE》2026臺灣巡演",
-   "category": "festival",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "locations": [
-    {
-     "county": "新竹縣",
-     "town": "竹北市",
-     "venue": "新竹縣政府文化局演藝廳",
-     "address": "新竹縣竹北市縣政九路146號"
-    }
-   ],
-   "ticket": "unknown",
-   "source_url": "https://www.opentix.life/program/2106995701583536129",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6152,7 +5727,7 @@
    "source_url": "https://www.opentix.life/program/2107090102655930369",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6173,7 +5748,7 @@
    "source_url": "https://www.opentix.life/program/2107728173323550721",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6206,7 +5781,7 @@
    "source_url": "https://www.opentix.life/program/2108010089152028673",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6227,7 +5802,7 @@
    "source_url": "https://www.opentix.life/program/2108023234678923264",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6248,7 +5823,7 @@
    "source_url": "https://www.opentix.life/program/2108438341275090945",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6269,7 +5844,7 @@
    "source_url": "https://www.opentix.life/program/2105498807602659329",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6290,7 +5865,7 @@
    "source_url": "https://www.opentix.life/program/2108036054516785153",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6311,7 +5886,7 @@
    "source_url": "https://www.opentix.life/program/2109585817105657856",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6332,7 +5907,7 @@
    "source_url": "https://www.opentix.life/program/2109864523326427137",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6353,7 +5928,7 @@
    "source_url": "https://www.opentix.life/program/2109898501815463936",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6374,7 +5949,7 @@
    "source_url": "https://www.opentix.life/program/2110677919551815681",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6395,7 +5970,7 @@
    "source_url": "https://www.opentix.life/program/2100845313785040897",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6416,7 +5991,7 @@
    "source_url": "https://www.opentix.life/program/2105876911001059329",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6437,7 +6012,7 @@
    "source_url": "https://www.opentix.life/program/2110669182120378369",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6458,7 +6033,7 @@
    "source_url": "https://www.opentix.life/program/2110562283313065984",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6479,7 +6054,7 @@
    "source_url": "https://www.opentix.life/program/2110984824930779136",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6500,7 +6075,7 @@
    "source_url": "https://www.opentix.life/program/2109530438754242561",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6521,7 +6096,7 @@
    "source_url": "https://www.opentix.life/program/2109855009714139137",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6542,7 +6117,7 @@
    "source_url": "https://www.opentix.life/program/2112397802711756801",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6563,7 +6138,7 @@
    "source_url": "https://www.opentix.life/program/2104830405003649025",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6584,7 +6159,7 @@
    "source_url": "https://www.opentix.life/program/2112446898907934721",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6605,7 +6180,7 @@
    "source_url": "https://www.opentix.life/program/2109220205655908353",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6638,7 +6213,7 @@
    "source_url": "https://www.opentix.life/program/2112418844367187968",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6659,7 +6234,7 @@
    "source_url": "https://www.opentix.life/program/2112448938955415553",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6680,7 +6255,7 @@
    "source_url": "https://www.opentix.life/program/2115006078898479104",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6701,7 +6276,7 @@
    "source_url": "https://www.opentix.life/program/2112038520336478209",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6722,7 +6297,7 @@
    "source_url": "https://www.opentix.life/program/2114001967207419904",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6755,7 +6330,7 @@
    "source_url": "https://www.opentix.life/program/2114926880582537216",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6776,7 +6351,7 @@
    "source_url": "https://www.opentix.life/program/2110639893261393921",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6797,7 +6372,7 @@
    "source_url": "https://www.opentix.life/program/2111029306841710593",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6818,7 +6393,7 @@
    "source_url": "https://www.opentix.life/program/2112009007235543040",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6839,7 +6414,7 @@
    "source_url": "https://www.opentix.life/program/2113186316375109633",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6860,7 +6435,7 @@
    "source_url": "https://www.opentix.life/program/2115452157771276288",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6881,7 +6456,7 @@
    "source_url": "https://www.opentix.life/program/2087515566622605313",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6902,28 +6477,7 @@
    "source_url": "https://www.opentix.life/program/2098318032117485569",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-e42a1fb501a1",
-   "title": "十年之約・感恩的樂音",
-   "category": "festival",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "中正區",
-     "venue": "臺北市中山堂光復廳",
-     "address": "臺北市中正區延平南路98號-秀山門入場"
-    }
-   ],
-   "ticket": "unknown",
-   "source_url": "https://www.opentix.life/program/2105851377832992769",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6944,7 +6498,7 @@
    "source_url": "https://www.opentix.life/program/2110924648752168960",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6965,7 +6519,7 @@
    "source_url": "https://www.opentix.life/program/2112377334473117696",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -6986,7 +6540,7 @@
    "source_url": "https://www.opentix.life/program/2113923457436368897",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7007,7 +6561,7 @@
    "source_url": "https://www.opentix.life/program/2116094886586388481",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7028,7 +6582,7 @@
    "source_url": "https://www.opentix.life/program/2104818056804900865",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7049,7 +6603,7 @@
    "source_url": "https://www.opentix.life/program/2115013521218473985",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7070,7 +6624,7 @@
    "source_url": "https://www.opentix.life/program/2109500733699264513",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7091,7 +6645,7 @@
    "source_url": "https://www.opentix.life/program/2109856372308971521",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7112,7 +6666,7 @@
    "source_url": "https://www.opentix.life/program/2112102874435055617",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7133,7 +6687,7 @@
    "source_url": "https://www.opentix.life/program/2112364360358383617",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7154,7 +6708,7 @@
    "source_url": "https://www.opentix.life/program/2114896588664922112",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7175,7 +6729,7 @@
    "source_url": "https://www.opentix.life/program/2115665451293696001",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7196,7 +6750,7 @@
    "source_url": "https://www.opentix.life/program/2115683243310223361",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7217,7 +6771,7 @@
    "source_url": "https://www.opentix.life/program/2110268402502615041",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7238,7 +6792,7 @@
    "source_url": "https://www.opentix.life/program/2111448549882028032",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7259,7 +6813,7 @@
    "source_url": "https://www.opentix.life/program/2115251312489586689",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7280,7 +6834,7 @@
    "source_url": "https://www.opentix.life/program/2115708065185161216",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7301,7 +6855,7 @@
    "source_url": "https://www.opentix.life/program/2113570407894147073",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7322,7 +6876,7 @@
    "source_url": "https://www.opentix.life/program/2110650558829117441",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7343,7 +6897,7 @@
    "source_url": "https://www.opentix.life/program/2117510514034548737",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7364,7 +6918,7 @@
    "source_url": "https://www.opentix.life/program/2108044209413971969",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7385,7 +6939,7 @@
    "source_url": "https://www.opentix.life/program/2117135115734577153",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7406,7 +6960,7 @@
    "source_url": "https://www.opentix.life/program/2110697033891254273",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7428,7 +6982,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I5ROJP",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7449,7 +7003,7 @@
    "source_url": "https://www.opentix.life/program/2095784978943721473",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7470,7 +7024,7 @@
    "source_url": "https://www.opentix.life/program/2116103638126772225",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7491,7 +7045,7 @@
    "source_url": "https://www.opentix.life/program/2116108060006703105",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7512,7 +7066,7 @@
    "source_url": "https://www.opentix.life/program/2117101107033649153",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7533,7 +7087,7 @@
    "source_url": "https://www.opentix.life/program/2117445150397403136",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7560,7 +7114,7 @@
    "source_url": "https://www.opentix.life/program/2117517393538945025",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7581,7 +7135,7 @@
    "source_url": "https://www.opentix.life/program/2115984324553142273",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7603,7 +7157,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I73209",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7624,7 +7178,7 @@
    "source_url": "https://www.opentix.life/program/2094335257330524161",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7645,7 +7199,7 @@
    "source_url": "https://www.opentix.life/program/2114980087484833793",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7666,7 +7220,7 @@
    "source_url": "https://www.opentix.life/program/2117869085123653633",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7687,28 +7241,7 @@
    "source_url": "https://www.opentix.life/program/2118170040822145025",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-10b20253f701",
-   "title": "《晴雨風雪》－鄭光智作品音樂會",
-   "category": "festival",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-12",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "大安區",
-     "venue": "臺灣大學藝文中心雅頌坊",
-     "address": "臺北市大安區羅斯福路四段1號"
-    }
-   ],
-   "ticket": "unknown",
-   "source_url": "https://www.opentix.life/program/2119019432644521984",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7729,7 +7262,7 @@
    "source_url": "https://www.opentix.life/program/2115357988349140993",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7750,7 +7283,7 @@
    "source_url": "https://www.opentix.life/program/2114340307123310592",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7801,7 +7334,7 @@
    "source_url": "https://www.opentix.life/program/2112827249197789184",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7822,7 +7355,7 @@
    "source_url": "https://www.opentix.life/program/2117550974971092993",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7843,28 +7376,7 @@
    "source_url": "https://www.opentix.life/program/2118599006344454145",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-b28d91e82933",
-   "title": "《黎明之詩：愛與自由》方舟藝術2026樂季音樂會",
-   "category": "festival",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-12",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "中正區",
-     "venue": "中正紀念堂演藝廳",
-     "address": "臺北市中正區中山南路21號，藍白建築1樓"
-    }
-   ],
-   "ticket": "unknown",
-   "source_url": "https://www.opentix.life/program/2118635262817185792",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7886,7 +7398,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IEDPQ0",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7907,7 +7419,7 @@
    "source_url": "https://www.opentix.life/program/2119686746614915073",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7928,28 +7440,7 @@
    "source_url": "https://www.opentix.life/program/2116506394101301249",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-e99164f0b91a",
-   "title": "奏樂·節律 2026聲納年度音樂會宜蘭合唱寓教於樂系列4",
-   "category": "festival",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-12",
-   "locations": [
-    {
-     "county": "宜蘭縣",
-     "town": "宜蘭市",
-     "venue": "宜蘭演藝廳",
-     "address": "宜蘭縣宜蘭市中山路二段482號"
-    }
-   ],
-   "ticket": "unknown",
-   "source_url": "https://www.opentix.life/program/2105588417772429313",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7970,7 +7461,7 @@
    "source_url": "https://www.opentix.life/program/2107375075751231488",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -7991,7 +7482,7 @@
    "source_url": "https://www.opentix.life/program/2117080588855042049",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8012,7 +7503,7 @@
    "source_url": "https://www.opentix.life/program/2117508823277613056",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8033,7 +7524,7 @@
    "source_url": "https://www.opentix.life/program/2117526901913120769",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8054,7 +7545,7 @@
    "source_url": "https://www.opentix.life/program/2118198201363218433",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8075,7 +7566,7 @@
    "source_url": "https://www.opentix.life/program/2118601205040037889",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8096,7 +7587,7 @@
    "source_url": "https://www.opentix.life/program/2119370738373636096",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8117,7 +7608,7 @@
    "source_url": "https://www.opentix.life/program/2120153352416075777",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8138,7 +7629,7 @@
    "source_url": "https://www.opentix.life/program/2120785998384775169",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8159,7 +7650,7 @@
    "source_url": "https://www.opentix.life/program/2118227745058304001",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8204,7 +7695,7 @@
    "source_url": "https://www.opentix.life/program/2112449348419219457",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8249,7 +7740,7 @@
    "source_url": "https://www.opentix.life/program/2115286399485198336",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8270,7 +7761,7 @@
    "source_url": "https://www.opentix.life/program/2120039012702593025",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8291,7 +7782,7 @@
    "source_url": "https://www.opentix.life/program/2120799522899263489",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8312,7 +7803,7 @@
    "source_url": "https://www.opentix.life/program/2120804577930952705",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8333,7 +7824,7 @@
    "source_url": "https://www.opentix.life/program/2117090876064763905",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8360,7 +7851,7 @@
    "source_url": "https://www.opentix.life/program/2117913779421556737",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8393,7 +7884,7 @@
    "source_url": "https://www.opentix.life/program/2111026550069465089",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8414,7 +7905,7 @@
    "source_url": "https://www.opentix.life/program/2119436667967721473",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8435,7 +7926,7 @@
    "source_url": "https://www.opentix.life/program/2120062000470761473",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8456,7 +7947,7 @@
    "source_url": "https://www.opentix.life/program/2120425224452751361",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8477,7 +7968,7 @@
    "source_url": "https://www.opentix.life/program/2115613410584772608",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8499,7 +7990,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IL6U7T",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8520,7 +8011,7 @@
    "source_url": "https://www.opentix.life/program/2118597325016563712",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8541,7 +8032,7 @@
    "source_url": "https://www.opentix.life/program/2122569332918222849",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8563,7 +8054,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOFDIW",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8585,28 +8076,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOQV6P",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-4692504898fa",
-   "title": "維也納之聲-臺奧友誼慈善音樂會",
-   "category": "festival",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-12",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "中正區",
-     "venue": "國家音樂廳",
-     "address": "臺北市中正區中山南路21-1號，信義路側"
-    }
-   ],
-   "ticket": "unknown",
-   "source_url": "https://www.opentix.life/program/2118616720222826496",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8627,7 +8097,7 @@
    "source_url": "https://www.opentix.life/program/2121161903505502208",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8648,7 +8118,7 @@
    "source_url": "https://www.opentix.life/program/2117165466034515968",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8669,7 +8139,7 @@
    "source_url": "https://www.opentix.life/program/2118621728713228289",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8690,7 +8160,7 @@
    "source_url": "https://www.opentix.life/program/2120063569081012224",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8711,7 +8181,7 @@
    "source_url": "https://www.opentix.life/program/2109807557742845953",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8732,7 +8202,7 @@
    "source_url": "https://www.opentix.life/program/2110634685822369793",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8753,7 +8223,7 @@
    "source_url": "https://www.opentix.life/program/2116015245426507777",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8774,7 +8244,7 @@
    "source_url": "https://www.opentix.life/program/2117173703681126401",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8795,7 +8265,7 @@
    "source_url": "https://www.opentix.life/program/2120412865517821953",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8816,7 +8286,7 @@
    "source_url": "https://www.opentix.life/program/2122938463649124352",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8837,7 +8307,7 @@
    "source_url": "https://www.opentix.life/program/2118523906312118272",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8858,7 +8328,7 @@
    "source_url": "https://www.opentix.life/program/2118188860232974337",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8885,7 +8355,7 @@
    "source_url": "https://www.opentix.life/program/2122169001320763393",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8906,7 +8376,7 @@
    "source_url": "https://www.opentix.life/program/2122521925360144385",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8927,7 +8397,7 @@
    "source_url": "https://www.opentix.life/program/2102653253586096129",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8948,7 +8418,7 @@
    "source_url": "https://www.opentix.life/program/2109585753516732417",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8969,7 +8439,7 @@
    "source_url": "https://www.opentix.life/program/2124710387561906177",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -8990,7 +8460,7 @@
    "source_url": "https://www.opentix.life/program/2121121356337750017",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9011,7 +8481,7 @@
    "source_url": "https://www.opentix.life/program/2122208767293202433",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9032,7 +8502,7 @@
    "source_url": "https://www.opentix.life/program/2106008774544355329",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9053,7 +8523,7 @@
    "source_url": "https://www.opentix.life/program/2106009544354365440",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9074,7 +8544,7 @@
    "source_url": "https://www.opentix.life/program/2107074370242961409",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9095,7 +8565,7 @@
    "source_url": "https://www.opentix.life/program/2107086391514165249",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9116,7 +8586,7 @@
    "source_url": "https://www.opentix.life/program/2122221463180267521",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9137,7 +8607,7 @@
    "source_url": "https://www.opentix.life/program/2121077124891594753",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9158,7 +8628,7 @@
    "source_url": "https://www.opentix.life/program/2121158493177040897",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9179,7 +8649,7 @@
    "source_url": "https://www.opentix.life/program/2121165397441429505",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9200,7 +8670,7 @@
    "source_url": "https://www.opentix.life/program/2122605880834723841",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9221,7 +8691,7 @@
    "source_url": "https://www.opentix.life/program/2125863999089233921",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9242,7 +8712,7 @@
    "source_url": "https://www.opentix.life/program/2112393151347453953",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9263,7 +8733,7 @@
    "source_url": "https://www.opentix.life/program/2121132543939026945",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9284,7 +8754,7 @@
    "source_url": "https://www.opentix.life/program/2122609284295954433",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9305,7 +8775,7 @@
    "source_url": "https://www.opentix.life/program/2122880813390893057",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9332,7 +8802,7 @@
    "source_url": "https://www.opentix.life/program/2125767392604741633",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9359,7 +8829,7 @@
    "source_url": "https://www.opentix.life/program/2109478593695903745",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9392,7 +8862,7 @@
    "source_url": "https://www.opentix.life/program/2112816460867366913",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9413,7 +8883,7 @@
    "source_url": "https://www.opentix.life/program/2117824475371233281",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9434,7 +8904,7 @@
    "source_url": "https://www.opentix.life/program/2118190479046057985",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9455,7 +8925,7 @@
    "source_url": "https://www.opentix.life/program/2118238909658841089",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9506,7 +8976,7 @@
    "source_url": "https://www.opentix.life/program/2123253505472794625",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9527,7 +8997,7 @@
    "source_url": "https://www.opentix.life/program/2125046322663149569",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9548,7 +9018,28 @@
    "source_url": "https://www.opentix.life/program/2125771824423436289",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-d0aeab792336",
+   "title": "在光中前行 花蓮黎明50週年感恩音樂會",
+   "category": "festival",
+   "start_date": "2027-03-13",
+   "end_date": "2027-03-13",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "大安區",
+     "venue": "台北福華國際文教會館卓越堂",
+     "address": "臺北市大安區新生南路三段30號2樓"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2115351178943098881",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9569,7 +9060,7 @@
    "source_url": "https://www.opentix.life/program/2126141164560220161",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9590,7 +9081,7 @@
    "source_url": "https://www.opentix.life/program/2125781856103006209",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9611,7 +9102,7 @@
    "source_url": "https://www.opentix.life/program/2127967757282078721",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9632,7 +9123,7 @@
    "source_url": "https://www.opentix.life/program/2125148215066382337",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9653,7 +9144,7 @@
    "source_url": "https://www.opentix.life/program/2125502578204278785",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9675,7 +9166,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1J7BZWS",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9696,7 +9187,7 @@
    "source_url": "https://www.opentix.life/program/2118254361495748609",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9717,7 +9208,7 @@
    "source_url": "https://www.opentix.life/program/2118260772912214017",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9738,7 +9229,7 @@
    "source_url": "https://www.opentix.life/program/2118270559072845825",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9759,7 +9250,7 @@
    "source_url": "https://www.opentix.life/program/2118541754777317377",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9780,7 +9271,7 @@
    "source_url": "https://www.opentix.life/program/2127603807209902081",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9801,7 +9292,28 @@
    "source_url": "https://www.opentix.life/program/2128315004944961536",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-7edf4e54057e",
+   "title": "【2027 TSO 名家系列】艾爾茲、莫瑟與TSO",
+   "category": "festival",
+   "start_date": "2027-03-13",
+   "end_date": "2027-03-13",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "臺北市中山堂中正廳",
+     "address": "臺北市中正區延平南路98號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2123354658994851840",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9822,7 +9334,7 @@
    "source_url": "https://www.opentix.life/program/2127690670944055296",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9844,7 +9356,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JAG0MK",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9865,7 +9377,7 @@
    "source_url": "https://www.opentix.life/program/2117864584484851713",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9886,7 +9398,7 @@
    "source_url": "https://www.opentix.life/program/2125837326865162241",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9907,7 +9419,7 @@
    "source_url": "https://www.opentix.life/program/2128772393469005825",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9928,7 +9440,7 @@
    "source_url": "https://www.opentix.life/program/2090705365525647360",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9961,7 +9473,7 @@
    "source_url": "https://www.opentix.life/program/2125122693187174401",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -9982,7 +9494,7 @@
    "source_url": "https://www.opentix.life/program/2125141129494147073",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -10003,7 +9515,7 @@
    "source_url": "https://www.opentix.life/program/2126228395618832385",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -10024,7 +9536,7 @@
    "source_url": "https://www.opentix.life/program/2127690908586717185",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -10045,7 +9557,7 @@
    "source_url": "https://www.opentix.life/program/2128039137048248321",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -10066,7 +9578,7 @@
    "source_url": "https://www.opentix.life/program/2112807762577281025",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -10087,7 +9599,7 @@
    "source_url": "https://www.opentix.life/program/2122219396624228353",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -10108,7 +9620,7 @@
    "source_url": "https://www.opentix.life/program/2122541482163834881",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -10129,7 +9641,7 @@
    "source_url": "https://www.opentix.life/program/2115283923164205057",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -10150,7 +9662,7 @@
    "source_url": "https://www.opentix.life/program/2127613880251867137",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -10171,7 +9683,28 @@
    "source_url": "https://www.opentix.life/program/2128009918010650625",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-6633acee4717",
+   "title": "KSAF《麻雀變公主》電影草地音樂會",
+   "category": "festival",
+   "start_date": "2027-03-13",
+   "end_date": "2027-03-14",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鼓山區",
+     "venue": "高美館草坡",
+     "address": "高雄市鼓山區美術館路80號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2128065636324192257",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -10192,7 +9725,7 @@
    "source_url": "https://www.opentix.life/program/2128371150787457024",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -10213,7 +9746,7 @@
    "source_url": "https://www.opentix.life/program/2128424154873999361",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -10234,7 +9767,7 @@
    "source_url": "https://www.opentix.life/program/2130283291750363137",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -10255,7 +9788,7 @@
    "source_url": "https://www.opentix.life/program/2130591376126324736",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
@@ -10420,29 +9953,6 @@
    "crawled": true
   },
   {
-   "id": "c-acc-331cd133dc0e",
-   "title": "日王市集-王船手繪DIY體驗",
-   "category": "market",
-   "start_date": "2026-12-25",
-   "end_date": "2026-12-26",
-   "locations": [
-    {
-     "county": "屏東縣",
-     "town": "東港鎮",
-     "venue": "王船文化館",
-     "address": "台灣屏東縣928東港鎮東津里船頭路9號"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "聖誕節首選屏東東港景點！屏東縣王船文化館「日王市集」冬季場隆重登場！ 結合文化館館慶、聖誕節與白沙屯媽祖三大主題，12/25（五）至 12/26（六）現場集結 40+ 特色美食與文創品牌、街頭藝人精彩表演，更推出手作「王船手繪 DIY 工作…",
-   "organizer": "好會整合有限公司",
-   "source_url": "https://www.accupass.com/event/2611250847511257336135",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-11-28",
-   "crawled": true
-  },
-  {
    "id": "c-acc-ccf78c5ebefc",
    "title": "ECHOCORE 6.0 頻率共振市集｜曖昧頻率 Ambiguous Frequency・12/12-12/13 士林無盡紋身",
    "category": "market",
@@ -10463,6 +9973,29 @@
    "source_name": "Accupass 活動通",
    "source_type": "media",
    "verified_on": "2026-10-16",
+   "crawled": true
+  },
+  {
+   "id": "c-acc-331cd133dc0e",
+   "title": "日王市集-王船手繪DIY體驗",
+   "category": "market",
+   "start_date": "2026-12-25",
+   "end_date": "2026-12-26",
+   "locations": [
+    {
+     "county": "屏東縣",
+     "town": "東港鎮",
+     "venue": "王船文化館",
+     "address": "台灣屏東縣928東港鎮東津里船頭路9號"
+    }
+   ],
+   "ticket": "unknown",
+   "summary": "聖誕節首選屏東東港景點！屏東縣王船文化館「日王市集」冬季場隆重登場！ 結合文化館館慶、聖誕節與白沙屯媽祖三大主題，12/25（五）至 12/26（六）現場集結 40+ 特色美食與文創品牌、街頭藝人精彩表演，更推出手作「王船手繪 DIY 工作…",
+   "organizer": "好會整合有限公司",
+   "source_url": "https://www.accupass.com/event/2611250847511257336135",
+   "source_name": "Accupass 活動通",
+   "source_type": "media",
+   "verified_on": "2026-11-28",
    "crawled": true
   },
   {
@@ -10581,6 +10114,29 @@
    "crawled": true
   },
   {
+   "id": "c-acc-85689fe05d52",
+   "title": "2026 CREATORS年度展覽「繞一下 Taking the Long Way」｜策展人導覽",
+   "category": "exhibit",
+   "start_date": "2026-12-20",
+   "end_date": "2026-12-20",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "大安區",
+     "venue": "空總國家文化基地 C1 服務中心1樓集合",
+     "address": "台灣台北市大安區建國南路一段177號"
+    }
+   ],
+   "ticket": "unknown",
+   "summary": "由策展人林裕軒分享本次展覽概念如何與各自迥異的團隊相互連結，同時以工作室夥伴的身份帶出對各團隊計畫的深刻理解。",
+   "organizer": "臺灣當代文化實驗場C-LAB",
+   "source_url": "https://www.accupass.com/event/2611120839275992848780",
+   "source_name": "Accupass 活動通",
+   "source_type": "media",
+   "verified_on": "2026-11-14",
+   "crawled": true
+  },
+  {
    "id": "c-acc-7ab78f8cebda",
    "title": "【2027 攝影展覽】時差重疊--那些不被職業定義的我們",
    "category": "exhibit",
@@ -10601,29 +10157,6 @@
    "source_name": "Accupass 活動通",
    "source_type": "media",
    "verified_on": "2026-12-09",
-   "crawled": true
-  },
-  {
-   "id": "c-acc-afeeb8bc3ebb",
-   "title": "【微小的奇蹟 - 蘇俊銓個展】 展覽開幕",
-   "category": "exhibit",
-   "start_date": "2026-12-12",
-   "end_date": "2026-12-13",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "松山區",
-     "venue": "台北市松山區新中街25號2樓",
-     "address": "台灣台北市松山區新中街25號2樓"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "循著微光，走入色彩交織的夢幻風景， 獨角獸、向晚的飛鳥、悠游的天鵝... 實幻併趨的景致，在藝術家蘇俊銓的想像中， 悄然展露出令人驚喜的面貌， 讓每一次觀看，都蘊含著新的發現與想像… 這個冬天，誠摯邀請您來到 THE R3 寓所， 在藝術的…",
-   "organizer": "THE R3 寓所",
-   "source_url": "https://www.accupass.com/event/2611190629541956589969",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-11-20",
    "crawled": true
   },
   {
@@ -10673,26 +10206,26 @@
    "crawled": true
   },
   {
-   "id": "c-acc-85689fe05d52",
-   "title": "2026 CREATORS年度展覽「繞一下 Taking the Long Way」｜策展人導覽",
+   "id": "c-acc-afeeb8bc3ebb",
+   "title": "【微小的奇蹟 - 蘇俊銓個展】 展覽開幕",
    "category": "exhibit",
-   "start_date": "2026-12-20",
-   "end_date": "2026-12-20",
+   "start_date": "2026-12-12",
+   "end_date": "2026-12-13",
    "locations": [
     {
      "county": "臺北市",
-     "town": "大安區",
-     "venue": "空總國家文化基地 C1 服務中心1樓集合",
-     "address": "台灣台北市大安區建國南路一段177號"
+     "town": "松山區",
+     "venue": "台北市松山區新中街25號2樓",
+     "address": "台灣台北市松山區新中街25號2樓"
     }
    ],
    "ticket": "unknown",
-   "summary": "由策展人林裕軒分享本次展覽概念如何與各自迥異的團隊相互連結，同時以工作室夥伴的身份帶出對各團隊計畫的深刻理解。",
-   "organizer": "臺灣當代文化實驗場C-LAB",
-   "source_url": "https://www.accupass.com/event/2611120839275992848780",
+   "summary": "循著微光，走入色彩交織的夢幻風景， 獨角獸、向晚的飛鳥、悠游的天鵝... 實幻併趨的景致，在藝術家蘇俊銓的想像中， 悄然展露出令人驚喜的面貌， 讓每一次觀看，都蘊含著新的發現與想像… 這個冬天，誠摯邀請您來到 THE R3 寓所， 在藝術的…",
+   "organizer": "THE R3 寓所",
+   "source_url": "https://www.accupass.com/event/2611190629541956589969",
    "source_name": "Accupass 活動通",
    "source_type": "media",
-   "verified_on": "2026-11-14",
+   "verified_on": "2026-11-20",
    "crawled": true
   },
   {
@@ -10880,29 +10413,6 @@
    "crawled": true
   },
   {
-   "id": "c-acc-4f2bb8e5c768",
-   "title": "府中大戲院．戲劇快閃",
-   "category": "festival",
-   "start_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "locations": [
-    {
-     "county": "新北市",
-     "town": "板橋區",
-     "venue": "府中15",
-     "address": "台灣新北市府中路15號"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "這一天，「府中大戲院」將在展場隆重開演！戲劇角色會突然現身快閃，用10分鐘把老戲院的記憶搬到你眼前。邀請你跟著慾望劇團的演員走進戲裡，重回熱鬧滾滾的老時光，搶先感受電影院的日常魔法。",
-   "organizer": "府中15",
-   "source_url": "https://www.accupass.com/event/2611170729581420838642",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-11-18",
-   "crawled": true
-  },
-  {
    "id": "c-acc-95261fbcca01",
    "title": "阿金照相 時間堆疊小微影像展 Stacked Time 打狗好好橋",
    "category": "exhibit",
@@ -10926,26 +10436,26 @@
    "crawled": true
   },
   {
-   "id": "c-acc-940ccb12de7b",
-   "title": "2026赤嵌生活節朋派不夜城微醺路跑",
-   "category": "outdoor",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-20",
+   "id": "c-acc-ae7aef352178",
+   "title": "2027【BASSROOTS 】臺灣貝斯音樂節｜臺荷共製計畫 | NOKE忠泰樂生活 X 享象Rhythmscape",
+   "category": "festival",
+   "start_date": "2026-12-02",
+   "end_date": "2027-01-17",
    "locations": [
     {
-     "county": "臺南市",
-     "town": "中西區",
-     "venue": "華南銀行 台南分行 （主舞台及報到區）",
-     "address": "台灣台南市中西區南美里永福路二段154號"
+     "county": "臺北市",
+     "town": "中山區",
+     "venue": "NOKE 忠泰樂生活 3F大階梯",
+     "address": "台灣台北市中山區樂群三路200號"
     }
    ],
    "ticket": "unknown",
-   "summary": "以華南銀行前為主場，串聯赤嵌商圈的酒吧、特色店家與巷弄空間，透過巷弄美術館、朋派闖關市集、音樂演出、夜間電影院與微醺路跑，引導民眾走進店家及街區，認識赤嵌的夜間文化，為在地商家增加曝光與來客機會。",
-   "organizer": "牧盒工作室",
-   "source_url": "https://www.accupass.com/event/2611061006265425092320",
+   "summary": "從一顆高麗菜出發，聽見臺灣與荷蘭的城市節奏！為什麼臺荷共製的貝斯音樂節，竟然從高麗菜開始？ 一顆高麗菜，能和BASS產生什麼關係？臺灣與荷蘭，又如何透過音樂找到共同的生活節奏？",
+   "organizer": "享象 Rhythmscape",
+   "source_url": "https://www.accupass.com/event/2611171757091039210589",
    "source_name": "Accupass 活動通",
    "source_type": "media",
-   "verified_on": "2026-11-26",
+   "verified_on": "2026-12-13",
    "crawled": true
   },
   {
