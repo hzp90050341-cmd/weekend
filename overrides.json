@@ -727,6 +727,10 @@
     "hidden": true,
     "note": "主辦標示取消演出"
   },
+  "c-moc-ec84eb1ea5f5": {
+    "hidden": true,
+    "note": "標題註明節目取消"
+  },
   "c-moc-ecea67f2a0d0": {
     "category": "festival",
     "note": "兒童劇場／親子演出，屬表演"
@@ -1159,6 +1163,10 @@
   "c-tour-aaadb2df522c": {
     "category": "outdoor",
     "note": "分梯次戶外導覽"
+  },
+  "c-tour-ac31603f2a3e": {
+    "hidden": true,
+    "note": "與 c-tour-48bf9d7a8cbd 草嶺古道芒花季重複"
   },
   "c-tour-b17b3c327581": {
     "hidden": true,

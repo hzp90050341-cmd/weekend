@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-12",
+ "generated_at": "2026-12-13",
  "meta": {
-  "added": 2,
-  "last_checked_at": "2026-12-12T10:55:00+08:00",
-  "next_focus": "宜蘭市與羅東 2027 跨年卡司、馬祖迎晨曦集合時間、Garden City 12/16 滿額禮（查無 2026 資料）、澎湖 2027 跨年、衛武營聖誕、夢時代／大立／義享 12 月滿額禮、台南好Young 耶誕演唱會、草屯九九峰夜森林聖誕市集、日月潭與清境跨年、劍湖山跨年煙火、大新竹與苗栗跨年、基隆跨年、淡水跨年煙火、漢神與宏匯滿額禮、台中百貨 12 月檔期、巨城週年慶 12/14 結束、青埔外星人市集（建議下架）、森之市台南場、花蓮遠百與宜蘭新月廣場聖誕檔期。修正檔 319 筆中多數對不上目前爬蟲 id，待清理。",
-  "removed": 0,
-  "summary": "倉庫爬蟲為 12/11 19:00 版：觀光署 100、文化部 399（已恢復 ok）、Accupass 40。離線重套修正檔後 494 筆，已上傳並刪除舊檔。新增修正 3 筆（隱藏金門名人書坊講座、澎湖駐縣藝術家分享會、微光市集創業分享會）。無投稿、無過期。週六宜花東金馬：新增冬戀蘭陽溫泉季（礁溪湯圍溝 12/2-2/21）、馬祖北竿壁山元旦迎晨曦；宜蘭傳藝、草嶺芒花季、花蓮聖誕城、鯉魚潭光影節、花蓮與台東跨年、綠島跨年、金門跨年與聖誕市集已由爬蟲涵蓋；宜蘭市／羅東 2026 跨年僅查到 2025 資料。複查 10 筆，未見延期取消；士林官邸菊展 11/27-12/13、台茂聖誕 11/26-1/3、青埔餐車 12/19 確認。WebFetch 被環境擋下，新資料皆為搜尋摘要（aggregator）。無颱風警報。",
-  "updated": 4
+  "added": 5,
+  "last_checked_at": "2026-12-13T10:55:00+08:00",
+  "next_focus": "宜蘭市與羅東 2027 跨年卡司（12/13 仍未公布）、基隆／新竹市／澎湖 2027 跨年（查無今年資料）、義大世界跨年票價、Garden City 週年慶官方公告、衛武營 2026 聖誕活動、夢時代／大立／義享／漢神 12 月滿額禮、草屯九九峰聖誕市集、日月潭與清境跨年、台中百貨 12 月檔期、青埔外星人市集查證、東興圳光藝節週末市集場次、高雄聖誕生活節 12/19-27 聖誕黃金週補 highlights。修正檔多數對不上目前爬蟲 id，待清理。",
+  "removed": 1,
+  "summary": "倉庫爬蟲為 12/12 19:19 版：觀光署 103、文化部 382、Accupass 38，全部 ok。離線重套修正檔後 474 筆，已上傳並刪除舊檔。新增修正 2 筆（隱藏衛武營取消場次鄞蔚婷獨奏會、重複的草嶺古道芒花季）。無投稿。刪除過期 1 筆（新竹縣政府聖誕點燈市集）。週日全台補漏：新增竹北東興圳光藝節、劍湖山／六福村／義大世界跨年、宏匯廣場聖誕檔期；新北跨河煙火已由爬蟲涵蓋。複查 10 筆，坂本龍一、真鍋大度、法老展、臺南雙年展、山谷燈光節、Global Mall 桃園、臺北耶誕兩檔均未見變動；Garden City 仍查無 2026 官方資料。WebFetch 被環境擋下，新資料皆為搜尋摘要（aggregator）。無颱風警報。",
+  "updated": 10
  },
  "events": [
   {
@@ -229,8 +229,82 @@
    "ticket": "paid",
    "time_text": "09:30-17:30（最後入場 16:30），週三與除夕休館",
    "title": "《埃及之王：法老》大展",
-   "verified_on": "2026-12-08",
+   "verified_on": "2026-12-13",
    "id": "2026-chimei-pharaoh"
+  },
+  {
+   "booking_required": false,
+   "category": "festival",
+   "end_date": "2026-12-27",
+   "highlights": [
+    "九件大型光藝作品",
+    "臨暗亭、光聚點、花河岸、光花島四展區",
+    "週末主題市集",
+    "集章任務"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "新竹縣竹北市文興路",
+     "county": "新竹縣",
+     "town": "竹北市",
+     "venue": "東興圳公園"
+    }
+   ],
+   "organizer": "新竹縣政府",
+   "price": "免門票",
+   "source_name": "食尚玩家",
+   "source_type": "aggregator",
+   "source_url": "https://supertaste.tvbs.com.tw/travel/362808",
+   "start_date": "2026-12-05",
+   "subtype": "燈節",
+   "summary": "新竹縣政府在竹北東興圳公園舉辦的夜間光藝展，九件大型裝置分四個展區。",
+   "tags": [
+    "免費",
+    "拍照",
+    "夜景",
+    "親子"
+   ],
+   "ticket": "free",
+   "time_text": "每日 17:30-21:30 點燈",
+   "tips": "資料來自搜尋摘要，週末市集日期與內容出發前請再確認。",
+   "title": "2026東興圳光藝節",
+   "verified_on": "2026-12-13",
+   "id": "2026-dongxingzun-light-art-festival"
+  },
+  {
+   "booking_required": false,
+   "category": "festival",
+   "end_date": "2027-01-01",
+   "highlights": [
+    "999 秒跨年煙火",
+    "7 分鐘無人機展演"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "高雄市大樹區學城路一段10號",
+     "county": "高雄市",
+     "town": "大樹區",
+     "venue": "義大遊樂世界"
+    }
+   ],
+   "organizer": "義大世界",
+   "source_name": "民報",
+   "source_type": "aggregator",
+   "source_url": "https://www.peoplenews.tw/articles/lifestyle/71935",
+   "start_date": "2026-12-31",
+   "subtype": "煙火",
+   "summary": "義大世界跨年施放 999 秒煙火，另有無人機展演。",
+   "tags": [
+    "煙火",
+    "夜景"
+   ],
+   "ticket": "unknown",
+   "tips": "今年票價與時段尚未查到；資料來自搜尋摘要，出發前請再確認。",
+   "title": "2027 義大世界跨年煙火",
+   "verified_on": "2026-12-13",
+   "id": "2026-eda-new-year"
   },
   {
    "booking_required": false,
@@ -319,6 +393,45 @@
    "title": "華泰名品城 Christmas Wonderland 聖誕村",
    "verified_on": "2026-12-10",
    "id": "2026-huatai-christmas-wonderland"
+  },
+  {
+   "booking_required": false,
+   "category": "festival",
+   "end_date": "2026-12-31",
+   "highlights": [
+    "888 秒跨年煙火",
+    "柯南主題無人機燈光秀",
+    "跨年演唱會",
+    "遊樂設施延長至晚上 10 點"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "雲林縣古坑鄉永光村大湖底67號",
+     "county": "雲林縣",
+     "town": "古坑鄉",
+     "venue": "劍湖山世界主題遊樂園"
+    }
+   ],
+   "organizer": "劍湖山世界",
+   "price": "報導指出跨年夜現場購票 499 元，配戴領結或蝴蝶結 399 元；另有 VIP 套票",
+   "source_name": "民報",
+   "source_type": "aggregator",
+   "source_url": "https://www.peoplenews.tw/articles/lifestyle/71935",
+   "start_date": "2026-12-31",
+   "subtype": "煙火",
+   "summary": "劍湖山跨年夜結合煙火、名偵探柯南主題無人機秀與演唱會。",
+   "tags": [
+    "煙火",
+    "夜景",
+    "親子"
+   ],
+   "ticket": "paid",
+   "time_text": "12/31 遊樂設施延長營運至 22:00",
+   "tips": "資料來自媒體整理之搜尋摘要，票價與時間出發前請再確認。",
+   "title": "2027 劍湖山跨年",
+   "verified_on": "2026-12-13",
+   "id": "2026-jianhushan-new-year"
   },
   {
    "category": "festival",
@@ -468,6 +581,43 @@
    "id": "2026-keelung-year-end-concert"
   },
   {
+   "booking_required": true,
+   "category": "festival",
+   "end_date": "2027-01-01",
+   "highlights": [
+    "阿拉伯皇宮前 300 秒煙火",
+    "卡司含林凡、卓義峯、ELKIE 等",
+    "限量 10,000 張免費星光票（官網預約）"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "新竹縣關西鎮仁安里拱子溝60號",
+     "county": "新竹縣",
+     "town": "關西鎮",
+     "venue": "六福村主題遊樂園"
+    }
+   ],
+   "organizer": "六福村主題遊樂園",
+   "price": "午後票 399 元、全日票 599 元、星光票 399 元、VIP 套票 999 元、雙人套票 2027 元；限量免費星光票需官網預約",
+   "source_name": "民報",
+   "source_type": "aggregator",
+   "source_url": "https://www.peoplenews.tw/articles/lifestyle/71935",
+   "start_date": "2026-12-31",
+   "subtype": "煙火",
+   "summary": "六福村跨年派對，有演唱會卡司與阿拉伯皇宮前 300 秒煙火。",
+   "tags": [
+    "煙火",
+    "夜景"
+   ],
+   "ticket": "paid",
+   "time_text": "1/1 00:00 施放 300 秒煙火",
+   "tips": "各來源開場時間不一（19:00 或 20:00）；資料來自搜尋摘要，出發前請再確認。",
+   "title": "六福村樂園跨年YA!派對",
+   "verified_on": "2026-12-13",
+   "id": "2026-leofoo-new-year"
+  },
+  {
    "category": "festival",
    "end_date": "2027-01-01",
    "highlights": [
@@ -570,7 +720,7 @@
    "time_text": "週二至週五 9:00-17:00、週六 9:00-20:00、週日 9:00-17:00，週一休館",
    "tips": "展名與日期以較新報導為準（早期年度預告為 9/25 開展、暫名不同），各來源日期不一；票價未見公告，只看到搜尋摘要，出發前請再確認。",
    "title": "真鍋大度個展《關係時態—超越模擬的生命形式》",
-   "verified_on": "2026-12-08",
+   "verified_on": "2026-12-13",
    "id": "2026-manabe-daito-taichung-art-museum"
   },
   {
@@ -682,40 +832,6 @@
    "title": "2026 德國聖誕市集（桃園場）",
    "verified_on": "2026-12-09",
    "id": "2026-market-german-christmas-taoyuan"
-  },
-  {
-   "category": "market",
-   "end_date": "2026-12-12",
-   "highlights": [
-    "聖誕點燈",
-    "單日市集"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "新竹縣竹北市光明六路10號",
-     "county": "新竹縣",
-     "town": "竹北市",
-     "venue": "新竹縣政府"
-    }
-   ],
-   "source_name": "台灣市集網（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://www.twmarket.tw/2026-12-12-%E6%96%B0%E7%AB%B9%E7%B8%A3-%E6%96%B0%E7%AB%B9%E7%B8%A3%E6%94%BF%E5%BA%9C%E5%89%8D%E5%BB%A3%E5%A0%B4-%E8%81%96%E8%AA%95%E9%BB%9E%E7%87%88%E5%B8%82%E9%9B%86/",
-   "start_date": "2026-12-12",
-   "subtype": "聖誕市集",
-   "summary": "新竹縣政府前廣場的單日聖誕點燈市集。",
-   "tags": [
-    "美食",
-    "拍照",
-    "夜景"
-   ],
-   "ticket": "unknown",
-   "time_text": "12:00-19:00",
-   "tips": "資訊僅見市集整理網站，主辦與內容未見官方公告，出發前請再確認。",
-   "title": "新竹縣政府前廣場 聖誕點燈市集",
-   "verified_on": "2026-12-10",
-   "id": "2026-market-hsinchu-county-christmas"
   },
   {
    "category": "market",
@@ -1127,7 +1243,7 @@
    "ticket": "paid",
    "tips": "採網路預約，每日僅少量現場候補；出發前請再確認",
    "title": "坂本龍一｜觀音．聽時",
-   "verified_on": "2026-12-08",
+   "verified_on": "2026-12-13",
    "id": "2026-sakamoto-ryuichi-tfam"
   },
   {
@@ -1223,9 +1339,9 @@
     "週年慶"
    ],
    "ticket": "free",
-   "tips": "日期僅見 NOWnews 百貨週年慶懶人包搜尋摘要，查無官方公告與優惠細節；出發前請再確認。",
+   "tips": "日期僅見 NOWnews 百貨週年慶懶人包搜尋摘要；12/13 複查仍查無官方公告與優惠細節，出發前請再確認。",
    "title": "遠東Garden City 週年慶",
-   "verified_on": "2026-12-07",
+   "verified_on": "2026-12-13",
    "id": "2026-sale-garden-city"
   },
   {
@@ -1259,7 +1375,7 @@
    "ticket": "free",
    "tips": "滿額禮限會員與聯名卡，細節以官方公告為準，出發前請再確認。",
    "title": "Global Mall 桃園A19 耶誕嘉年華",
-   "verified_on": "2026-12-08",
+   "verified_on": "2026-12-13",
    "id": "2026-sale-globalmall-taoyuan-a19"
   },
   {
@@ -1293,7 +1409,7 @@
    "ticket": "free",
    "tips": "滿額禮限會員與聯名卡，細節以官方公告為準，出發前請再確認。",
    "title": "Global Mall 桃園A8 耶誕嘉年華",
-   "verified_on": "2026-12-08",
+   "verified_on": "2026-12-13",
    "id": "2026-sale-globalmall-taoyuan-a8"
   },
   {
@@ -1327,6 +1443,43 @@
    "title": "漢神百貨 週年慶",
    "verified_on": "2026-12-10",
    "id": "2026-sale-hanshin-kaohsiung"
+  },
+  {
+   "booking_required": false,
+   "category": "mall",
+   "end_date": "2026-12-27",
+   "highlights": [
+    "週五至週日全館滿 3,000 送 200",
+    "名品單筆滿 8,000 送 500",
+    "週一至週四滿 2,000 送 100 元餐飲抵用券",
+    "週一至週五單筆滿 2,500 換聖誕限定來店禮",
+    "6 米聖誕樹"
+   ],
+   "indoor": true,
+   "locations": [
+    {
+     "address": "新北市新莊區新北大道四段3號",
+     "county": "新北市",
+     "town": "新莊區",
+     "venue": "宏匯廣場"
+    }
+   ],
+   "organizer": "宏匯廣場",
+   "source_name": "三立新聞網",
+   "source_type": "aggregator",
+   "source_url": "https://www.setn.com/news/1942423",
+   "start_date": "2026-11-19",
+   "subtype": "滿額禮",
+   "summary": "宏匯廣場聖誕購物檔期，平日與週末滿額回饋不同，並設 6 米聖誕樹。",
+   "tags": [
+    "聖誕",
+    "拍照"
+   ],
+   "ticket": "free",
+   "tips": "贈品數量有限，兌換規則以現場公告為準；出發前請再確認。",
+   "title": "宏匯廣場「與你共度幸福聖誕」",
+   "verified_on": "2026-12-13",
+   "id": "2026-sale-hongwell-christmas"
   },
   {
    "category": "mall",
@@ -1659,7 +1812,7 @@
    "ticket": "paid",
    "tips": "各展區開放時間依官方公告；只看到搜尋摘要，出發前請再確認。",
    "title": "2026臺南藝術雙年展「迴圈.超展開」",
-   "verified_on": "2026-12-08",
+   "verified_on": "2026-12-13",
    "id": "2026-tainan-art-biennale"
   },
   {
@@ -1731,7 +1884,7 @@
    "time_text": "每日17:00-22:00亮燈",
    "tips": "資料來自搜尋摘要，出發前請再確認",
    "title": "2026臺北耶誕愛無限",
-   "verified_on": "2026-12-07",
+   "verified_on": "2026-12-13",
    "id": "2026-taipei-christmas-love"
   },
   {
@@ -1769,7 +1922,7 @@
    "time_text": "市集 16:00-21:00",
    "tips": "目前僅見媒體整理的 2026 日期，各來源日期不一，出發前請再確認；信義區假日人潮多建議搭捷運。",
    "title": "2026繽紛耶誕玩台北",
-   "verified_on": "2026-12-08",
+   "verified_on": "2026-12-13",
    "id": "2026-taipei-xmas-xinyi"
   },
   {
@@ -1803,7 +1956,7 @@
    "time_text": "梨山場每晚 17:00-21:00 點燈",
    "tips": "谷關場已於 11/1 結束，梨山場 12/5-2027/1/3；山路夜間行車注意安全，出發前查台8線路況，出發前請再確認。",
    "title": "山谷燈光節",
-   "verified_on": "2026-12-08",
+   "verified_on": "2026-12-13",
    "id": "2026-valley-light-festival"
   },
   {
