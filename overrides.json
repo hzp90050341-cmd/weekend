@@ -223,6 +223,11 @@
     "hidden": true,
     "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
   },
+  "c-acc-e23341b7e490": {
+    "category": "exhibit",
+    "note": "鳳甲美術館當代藝術聯展，原分類 festival",
+    "venue": "鳳甲美術館"
+  },
   "c-acc-e42428fa749f": {
     "hidden": true,
     "note": "纏花手作課程"
@@ -989,6 +994,10 @@
     "category": "festival",
     "note": "木雕藝術節"
   },
+  "c-tour-6b0489fe2147": {
+    "note": "venue 原為地址，環島北路一段66號即金門縣文化局",
+    "venue": "金門縣文化局"
+  },
   "c-tour-6c76bbc8cba4": {
     "hidden": true,
     "note": "集章優惠方案，非實體活動"
@@ -1195,6 +1204,10 @@
   "c-tour-be6201764375": {
     "note": "府中路15號即府中15",
     "venue": "府中15新北市動畫故事館"
+  },
+  "c-tour-c11ae26db447": {
+    "note": "venue 原含地段號",
+    "venue": "桃園市客家文化館"
   },
   "c-tour-c39a8a5aa121": {
     "category": "exhibit",
