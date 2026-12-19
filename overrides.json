@@ -764,6 +764,10 @@
     "hidden": true,
     "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
   },
+  "c-tour-02e080e4ee7f": {
+    "note": "場館正式名稱",
+    "venue": "新北市民廣場"
+  },
   "c-tour-05284b42e45c": {
     "category": "outdoor",
     "note": "賞櫻花季屬戶外"
@@ -1313,6 +1317,10 @@
     "hidden": true,
     "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
   },
+  "c-tour-f71a68464c16": {
+    "category": "outdoor",
+    "note": "超級馬拉松路跑，歸戶外"
+  },
   "c-tour-f8c6959611b7": {
     "hidden": true,
     "note": "與 events 人工查證資料重複（臺中爵士音樂節）"
@@ -1332,6 +1340,11 @@
   "c-tour-fd8bab6dfc43": {
     "hidden": true,
     "note": "與 events 人工查證資料重複（日月潭花火音樂嘉年華）"
+  },
+  "c-tour-fe3bab79d108": {
+    "category": "festival",
+    "note": "耶誕元旦系列活動，非展覽；場館正式名稱",
+    "venue": "新北市立黃金博物館"
   },
   "c-tour-fff8a94b2171": {
     "category": "market",
