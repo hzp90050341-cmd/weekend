@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-19",
+ "generated_at": "2026-12-20",
  "meta": {
   "added": 1,
-  "last_checked_at": "2026-12-19T10:50:00+08:00",
-  "next_focus": "週日全台補漏：澎湖 2027 跨年、高雄大遠百與新光三越高雄 12 月滿額禮、衛武營 2026 聖誕、青草湖光湖作用 12 月展期、南紡／新光三越台南 12 月滿額禮、2027 年 1 月百貨新春檔期；複查 verified_on 12/13 的真鍋大度展、花園城市、宏匯、臺南美術雙年展、台北耶誕城等。",
-  "removed": 0,
-  "summary": "倉庫爬蟲為 12/19 08:48 版：觀光署 91、文化部 47、Accupass 35，全部 ok。離線重套修正檔後 146 筆，已上傳並刪除舊檔；未來 14 天內無鄉鎮空白，新增 3 筆修正（金光耶誕改節慶、新北耶誕平安晚會與黃金博物館場館名、北竿超馬改戶外）。無投稿、無過期需刪除。週六查宜蘭／花蓮／臺東／金門／連江：各縣跨年晚會多已由爬蟲涵蓋；新增 2026宜蘭映像節《追光》（12/3-2027/3/8）。複查 7 筆：奇美《埃及之王：法老》延長至 2027/3/1；東興圳光藝節確認 12/5-27，補 12/19-20 光童樂、12/25-27 聖誕市集；坂本龍一展、台茂聖誕跨年慶、環球桃園 A8／A19 如期。青草湖光湖作用 12 月展期仍查無明確公告；衛武營聖誕、2027 年 1 月百貨新春檔期與花蓮理想大地等仍只搜到 2025 年資料。WebFetch 被環境擋下，資料皆為搜尋摘要（aggregator）。無颱風警報。",
-  "updated": 6
+  "last_checked_at": "2026-12-20T11:10:00+08:00",
+  "next_focus": "週一查臺北市／新北市／基隆市；澎湖 2027 跨年、高雄大遠百與新光三越高雄 12 月活動、衛武營 2026 聖誕、南紡 12 月滿額禮、2027 年 1 月百貨新春檔期；宏匯聖誕與青草湖光湖作用找官方公告；迪化街年貨大街等官方公告確認日期。",
+  "removed": 4,
+  "summary": "倉庫爬蟲為 12/20 08:00 版：觀光署 ok、Accupass ok，文化部逾時（沿用前次 37 筆）。離線重套修正檔後 144 筆（觀光署 76、文化部 36、Accupass 32），已上傳並刪除舊檔；無鄉鎮空白，新增 1 筆修正（波力見面會改戶外親子）。無投稿。刪除過期 4 筆（彰化歲末演唱會、基隆年終演唱會、青埔聖誕餐車市集、南瀛草地音樂會）。週日全台補漏：新增 2027迪化街年貨大街（1/23-2/4，僅預告文章）。複查 10 筆：遠東Garden City 改為「感謝慶」12/17-28 並補滿額禮；真鍋大度、臺南藝術雙年展、臺北兩耶誕活動、山谷燈光節、公館聖誕季、新竹FUN聖誕如期；宏匯聖誕與青草湖光湖作用仍查無新公告。澎湖 2027 跨年、新光三越高雄與高雄大遠百 12 月活動、南紡 12 月活動、衛武營 2026 聖誕仍只搜到 2025 年資料。WebFetch 未使用，資料皆為搜尋摘要（aggregator）。無颱風警報。",
+  "updated": 10
  },
  "events": [
   {
@@ -47,46 +47,6 @@
    "title": "2027彰化月影燈季",
    "verified_on": "2026-12-15",
    "id": "2026-changhua-moonlight-lantern-festival"
-  },
-  {
-   "booking_required": false,
-   "category": "festival",
-   "end_date": "2026-12-19",
-   "highlights": [
-    "告五人壓軸，另有王識賢、戴愛玲、沈文程、芒果醬、PALLAS 帕拉斯等共 9 組藝人",
-    "480 秒煙火秀",
-    "17:30 起發票兌換摸彩券、免費美食兌換",
-    "現場美食市集"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "彰化縣鹿港鎮鹿港體育場",
-     "county": "彰化縣",
-     "town": "鹿港鎮",
-     "venue": "鹿港體育場"
-    }
-   ],
-   "organizer": "彰化縣政府",
-   "price": "免費入場",
-   "source_name": "NOWnews（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://www.nownews.com/news/6893626",
-   "start_date": "2026-12-19",
-   "subtype": "演唱會",
-   "summary": "彰化縣政府年末免費戶外演唱會，告五人壓軸，結尾有 480 秒煙火。",
-   "tags": [
-    "免費",
-    "煙火",
-    "美食",
-    "夜景"
-   ],
-   "ticket": "free",
-   "time_text": "18:00-22:00（17:30 起發票換摸彩券）",
-   "tips": "建國路交通管制，請留意縣府公告的管制時段與停車資訊；12/5 複查與縣府公告摘要一致，市集 17:00-22:00。出發前請再確認。",
-   "title": "2026彰化歲末演唱會",
-   "verified_on": "2026-12-14",
-   "id": "2026-changhua-year-end-concert"
   },
   {
    "category": "festival",
@@ -378,7 +338,7 @@
    "time_text": "週二至週四 09:00-20:00；週五至週日 09:00-21:00；週一休園",
    "tips": "週一休園；資料來自媒體搜尋摘要，門票與活動時段出發前請再確認。",
    "title": "2026公館聖誕季「誕願與你 奇遇水博」",
-   "verified_on": "2026-12-14",
+   "verified_on": "2026-12-20",
    "id": "2026-gongguan-christmas-season"
   },
   {
@@ -428,7 +388,7 @@
    "time_text": "燈飾每日 17:00 起點亮；新竹火車站光雕至 12/31，新竹州廳光雕至 12/29",
    "tips": "護城河市集各週末日期未能從摘要確認，出發前請再確認；火車站周邊車多建議搭火車前往。",
    "title": "2026新竹FUN聖誕",
-   "verified_on": "2026-12-14",
+   "verified_on": "2026-12-20",
    "id": "2026-hsinchu-fun-christmas"
   },
   {
@@ -621,44 +581,6 @@
    "id": "2026-keelung-museum-port-400"
   },
   {
-   "booking_required": false,
-   "category": "festival",
-   "end_date": "2026-12-19",
-   "highlights": [
-    "首波卡司：李杰明、陳忻玥、babyMINT、共振效應",
-    "免費自由入場",
-    "現場有市集與點燈"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "基隆市仁愛區港西街6-2號",
-     "county": "基隆市",
-     "town": "仁愛區",
-     "venue": "基隆國門廣場"
-    }
-   ],
-   "organizer": "基隆市文化觀光局",
-   "price": "免費，自由入場",
-   "source_name": "cpok.tw 活動整理",
-   "source_type": "aggregator",
-   "source_url": "https://cpok.tw/74669",
-   "start_date": "2026-12-19",
-   "subtype": "演唱會",
-   "summary": "基隆市文化觀光局在國門廣場辦的年終戶外演唱會，結合舞台表演、市集與點燈。",
-   "tags": [
-    "免費",
-    "夜景",
-    "音樂"
-   ],
-   "ticket": "free",
-   "time_text": "18:00-22:00",
-   "tips": "資料來自整理網站搜尋摘要，完整卡司與交通管制未公布，出發前請再確認。",
-   "title": "2026基隆年終演唱會－潮聲回港",
-   "verified_on": "2026-12-16",
-   "id": "2026-keelung-year-end-concert"
-  },
-  {
    "booking_required": true,
    "category": "festival",
    "end_date": "2027-01-01",
@@ -799,7 +721,7 @@
    "time_text": "週二至週五 9:00-17:00、週六 9:00-20:00、週日 9:00-17:00，週一休館",
    "tips": "展名與日期以較新報導為準（早期年度預告為 9/25 開展、暫名不同），各來源日期不一；票價未見公告，只看到搜尋摘要，出發前請再確認。",
    "title": "真鍋大度個展《關係時態—超越模擬的生命形式》",
-   "verified_on": "2026-12-13",
+   "verified_on": "2026-12-20",
    "id": "2026-manabe-daito-taichung-art-museum"
   },
   {
@@ -871,41 +793,6 @@
    "title": "青埔聖誕不斷電 Christmas Market 外星人市集",
    "verified_on": "2026-12-15",
    "id": "2026-market-qingpu-christmas-alien"
-  },
-  {
-   "category": "market",
-   "end_date": "2026-12-19",
-   "highlights": [
-    "異國料理、炸物燒烤等餐車",
-    "咖啡茶飲、手作點心",
-    "聖誕主題活動"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "桃園市中壢區高鐵站前東路一段1號",
-     "county": "桃園市",
-     "town": "中壢區",
-     "venue": "IKEA 桃園青埔店"
-    }
-   ],
-   "organizer": "全能市集",
-   "source_name": "cpok.tw（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://cpok.tw/74922",
-   "start_date": "2026-12-19",
-   "subtype": "美食市集",
-   "summary": "青埔 IKEA 與大全聯前方廣場的一日聖誕餐車市集，有異國料理、炸物燒烤、咖啡茶飲與手作點心。",
-   "tags": [
-    "美食",
-    "聖誕"
-   ],
-   "ticket": "unknown",
-   "time_text": "14:00-20:00",
-   "tips": "資料來自搜尋摘要，出發前請再確認。",
-   "title": "青埔聖誕餐車歡樂市集",
-   "verified_on": "2026-12-17",
-   "id": "2026-market-qingpu-christmas-foodtruck"
   },
   {
    "booking_required": false,
@@ -1069,42 +956,6 @@
   },
   {
    "category": "festival",
-   "end_date": "2026-12-19",
-   "highlights": [
-    "卡司：八三夭、許富凱、怕胖團PAPUN BAND、Haezee黃瑋昕、KEIKO、山元聰",
-    "戶外大草原野餐聽歌",
-    "台南好Young 耶誕跨年系列活動"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "臺南市新營區民權里民治路36號",
-     "county": "臺南市",
-     "town": "新營區",
-     "venue": "南瀛綠都心公園"
-    }
-   ],
-   "organizer": "臺南市政府",
-   "source_name": "cpok 台南聖誕節活動整理",
-   "source_type": "aggregator",
-   "source_url": "https://cpok.tw/74856",
-   "start_date": "2026-12-19",
-   "subtype": "音樂節",
-   "summary": "「台南好Young」耶誕跨年系列之一，在新營南瀛綠都心公園大草原舉辦的戶外草地音樂會。",
-   "tags": [
-    "音樂",
-    "戶外",
-    "聖誕"
-   ],
-   "ticket": "unknown",
-   "time_text": "17:40-21:30（另有資料寫 17:30-21:30）",
-   "tips": "資料來自媒體搜尋摘要，另有一篇報導寫 12/27（疑為 2025 年舊文），各來源日期不一；以台南好Young官網為準，出發前請再確認。",
-   "title": "2026南瀛草地音樂會",
-   "verified_on": "2026-12-17",
-   "id": "2026-nanying-lawn-concert"
-  },
-  {
-   "category": "festival",
    "end_date": "2027-01-04",
    "highlights": [
     "250 米銀白森林光廊",
@@ -1248,7 +1099,7 @@
    "time_text": "每晚 18:00 點燈",
    "tips": "「光湖作用」為系列活動，部分展區已階段性結束；目前接續的「2026青草湖光影藝術節」至 11/22（每日 17:00-22:00，假日湖上水舞），12 月另有新裝置。各來源日期不一，假日 16:30-21:00 有免費接駁，出發前請再確認。",
    "title": "青草湖「光湖作用」",
-   "verified_on": "2026-12-12",
+   "verified_on": "2026-12-20",
    "id": "2026-qingcao-lake-light"
   },
   {
@@ -1362,9 +1213,13 @@
   },
   {
    "category": "mall",
-   "end_date": "2026-12-31",
+   "end_date": "2026-12-28",
    "highlights": [
-    "滿額禮、刷卡回饋以百貨官方 DM 為準"
+    "百貨 6 折起、化妝品 9 折起",
+    "指定信用卡最高 14% 回饋",
+    "會員可再領 3200 元電子折價券",
+    "12/20-22 單筆滿 1500 元送 Sanrio 晴雨傘（限量）",
+    "12/28 單日累積滿 8000 元送電烤箱（限量 500 份）"
    ],
    "indoor": true,
    "locations": [
@@ -1376,19 +1231,20 @@
     }
    ],
    "organizer": "遠東 SOGO",
-   "source_name": "NOWnews 2026百貨週年慶懶人包（搜尋摘要）",
+   "source_name": "中時新聞網（搜尋摘要）",
    "source_type": "aggregator",
-   "source_url": "https://www.nownews.com/news/6876432",
-   "start_date": "2026-12-16",
-   "subtype": "週年慶",
-   "summary": "臺北大巨蛋商場棟遠東Garden City 開幕後首次年底檔期。",
+   "source_url": "https://www.chinatimes.com/newspapers/20261217000776-260113",
+   "start_date": "2026-12-17",
+   "subtype": "節慶檔期",
+   "summary": "臺北大巨蛋商場棟遠東Garden City 開幕後首波感謝慶，優惠比照 SOGO 週年慶規格。",
    "tags": [
-    "週年慶"
+    "週年慶",
+    "滿額禮"
    ],
    "ticket": "free",
-   "tips": "日期僅見 NOWnews 百貨週年慶懶人包搜尋摘要；12/13 複查仍查無官方公告與優惠細節，出發前請再確認。",
-   "title": "遠東Garden City 週年慶",
-   "verified_on": "2026-12-13",
+   "tips": "資料來自媒體報導搜尋摘要，限量贈品送完為止，優惠以商場官方公告為準，出發前請再確認。",
+   "title": "遠東Garden City 感謝慶",
+   "verified_on": "2026-12-20",
    "id": "2026-sale-garden-city"
   },
   {
@@ -1523,9 +1379,9 @@
     "拍照"
    ],
    "ticket": "free",
-   "tips": "贈品數量有限，兌換規則以現場公告為準；出發前請再確認。",
+   "tips": "12/20 複查仍查無 2026 年官方公告或新聞報導，僅見早期搜尋摘要，出發前請再確認。",
    "title": "宏匯廣場「與你共度幸福聖誕」",
-   "verified_on": "2026-12-13",
+   "verified_on": "2026-12-20",
    "id": "2026-sale-hongwell-christmas"
   },
   {
@@ -1794,7 +1650,7 @@
    "ticket": "paid",
    "tips": "各展區開放時間依官方公告；只看到搜尋摘要，出發前請再確認。",
    "title": "2026臺南藝術雙年展「迴圈.超展開」",
-   "verified_on": "2026-12-13",
+   "verified_on": "2026-12-20",
    "id": "2026-tainan-art-biennale"
   },
   {
@@ -1904,7 +1760,7 @@
    "time_text": "每日17:00-22:00亮燈",
    "tips": "資料來自搜尋摘要，出發前請再確認",
    "title": "2026臺北耶誕愛無限",
-   "verified_on": "2026-12-13",
+   "verified_on": "2026-12-20",
    "id": "2026-taipei-christmas-love"
   },
   {
@@ -1942,7 +1798,7 @@
    "time_text": "市集 16:00-21:00",
    "tips": "目前僅見媒體整理的 2026 日期，各來源日期不一，出發前請再確認；信義區假日人潮多建議搭捷運。",
    "title": "2026繽紛耶誕玩台北",
-   "verified_on": "2026-12-13",
+   "verified_on": "2026-12-20",
    "id": "2026-taipei-xmas-xinyi"
   },
   {
@@ -1976,7 +1832,7 @@
    "time_text": "梨山場每晚 17:00-21:00 點燈",
    "tips": "谷關場已於 11/1 結束，梨山場 12/5-2027/1/3；山路夜間行車注意安全，出發前查台8線路況，出發前請再確認。",
    "title": "山谷燈光節",
-   "verified_on": "2026-12-13",
+   "verified_on": "2026-12-20",
    "id": "2026-valley-light-festival"
   },
   {
@@ -2200,6 +2056,38 @@
    "title": "2027阿里山日出印象音樂會",
    "verified_on": "2026-12-17",
    "id": "2027-alishan-sunrise-concert"
+  },
+  {
+   "category": "market",
+   "end_date": "2027-02-04",
+   "highlights": [
+    "傳統南北貨、乾貨、糖果年貨"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "臺北市大同區迪化街一段",
+     "county": "臺北市",
+     "town": "大同區",
+     "venue": "迪化街"
+    }
+   ],
+   "source_name": "cpok.tw 年貨大街整理（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://cpok.tw/74874",
+   "start_date": "2027-01-23",
+   "subtype": "年貨市集",
+   "summary": "農曆春節前的傳統年貨大街，南北貨、乾果糖果試吃採買。",
+   "tags": [
+    "美食",
+    "免費",
+    "年貨"
+   ],
+   "ticket": "free",
+   "tips": "日期僅見 2026 年 11 月發布的預告性整理文章，尚無主辦官方公告；假日人潮多、建議搭捷運，出發前請再確認。",
+   "title": "2027迪化街年貨大街",
+   "verified_on": "2026-12-20",
+   "id": "2027-market-dihua-new-year"
   },
   {
    "category": "outdoor",
