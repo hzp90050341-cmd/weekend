@@ -1,18 +1,17 @@
 {
- "generated_at": "2026-12-20T08:00:07+08:00",
+ "generated_at": "2026-12-21T08:35:46+08:00",
  "sources": {
   "tourism": {
    "ok": true,
-   "count": 87
+   "count": 76
   },
   "moc": {
-   "ok": false,
-   "error": "URLError: <urlopen error timed out>",
-   "kept_from_previous": 37
+   "ok": true,
+   "count": 42
   },
   "accupass": {
    "ok": true,
-   "count": 36
+   "count": 30
   }
  },
  "events": [
@@ -35,7 +34,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -57,29 +56,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-6b0489fe2147",
-   "title": "七隻白鶴的故事-金門傳統戲劇",
-   "category": "festival",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "金門縣",
-     "town": "金城鎮",
-     "venue": "金門縣文化局",
-     "address": "環島北路一段66號"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "【七隻白鶴的故事｜金門傳統戲劇精彩登場】",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -101,7 +78,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -123,7 +100,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -145,7 +122,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -167,7 +144,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -189,7 +166,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -211,7 +188,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -233,29 +210,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-f930ecb968fb",
-   "title": "2026仙草嘉年華",
-   "category": "festival",
-   "start_date": "2026-12-05",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "桃園市",
-     "town": "楊梅區",
-     "venue": "楊梅休閒農業區",
-     "address": "楊梅休閒農業區"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "■相關內容請洽本府農業局03-3322101#5415、5416",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -277,7 +232,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -299,73 +254,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-a38559af1fd0",
-   "title": "2026天光威購節",
-   "category": "mall",
-   "start_date": "2026-10-24",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "桃園市",
-     "town": "中壢區",
-     "venue": "中壢銀河廣場（九和一街35號）",
-     "address": "中壢銀河廣場（九和一街35號）"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "￭相關細節可電洽財團法人桃園市客家文化基金會(03-479-0322)",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-20",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-964502ea05f1",
-   "title": "2026桃園富岡鐵道藝術生活節",
-   "category": "festival",
-   "start_date": "2026-12-05",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "桃園市",
-     "town": "楊梅區",
-     "venue": "富岡火車站前廣場及周邊街區",
-     "address": "富岡火車站前廣場及周邊街區"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "￭相關細節可電洽本府文化局(03-3322592#8329)",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-20",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-bd9138fe632c",
-   "title": "2026桃園藝術巡演楊梅場-FOCASA馬戲團《馬戲探險家》馬戲表演(配合富岡鐵道藝術 生活節)",
-   "category": "festival",
-   "start_date": "2026-12-05",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "桃園市",
-     "town": "楊梅區",
-     "venue": "富岡火車站前(富岡里成功路37 號)",
-     "address": "富岡火車站前(富岡里成功路37 號)"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "￭相關細節可電洽桃園市政府文化局(03-3322592 #8313)",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -387,7 +276,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -409,7 +298,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -431,7 +320,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -453,7 +342,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -475,7 +364,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -497,7 +386,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -519,7 +408,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -541,7 +430,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -563,7 +452,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -585,7 +474,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -607,7 +496,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -629,29 +518,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-a9d3ffeab6ac",
-   "title": "2026 森之音・美崙山森林季",
-   "category": "outdoor",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "花蓮縣",
-     "town": "花蓮市",
-     "venue": "花蓮美崙山大草坪（美崙山公園）",
-     "address": "花蓮美崙山大草坪（美崙山公園）"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "12月一起走進森林，放風、放歌、放開玩！「2026森之音・美崙山森林季」將於12月19日至20日在花蓮美崙山大草坪熱鬧登場！",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -673,7 +540,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -695,7 +562,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -717,7 +584,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -739,7 +606,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -761,29 +628,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-53318f538dce",
-   "title": "115年冬季新北好茶",
-   "category": "market",
-   "start_date": "2026-12-04",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "新北市",
-     "town": "坪林區",
-     "venue": "新北市坪林茶業博物館旁廣場",
-     "address": "新北市坪林茶業博物館旁廣場"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "《冬季新北好茶》一起來品好茶、逛市集、體驗茶文化魅力！",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -805,7 +650,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -827,7 +672,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -849,29 +694,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-02e080e4ee7f",
-   "title": "2026新北耶誕平安晚會－萌幻奇遇佳音來臨",
-   "category": "festival",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "新北市",
-     "town": "板橋區",
-     "venue": "新北市民廣場",
-     "address": "中山路1段161號(新北市市民廣場)"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "耶誕節是基督教友每年的重要聚會活動，除了宗教平安喜樂的意涵外，更已融入到各地文化與生活圈之中。為使市民共同分享耶誕佳節的歡樂與喜悅及傳播幸福並感謝所有為新北共同努力的你，讓我們擁有安居樂業的城市，與新北市各教會合辦「2026新北耶誕平安晚會…",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -893,7 +716,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -915,7 +738,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -937,29 +760,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-5906556846a4",
-   "title": "2026 臺南南島文化節《南島食光，用味道走進文化》",
-   "category": "festival",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "臺南市",
-     "town": "安平區",
-     "venue": "安億路公有停車場（近Tabe 札哈木樂原）",
-     "address": "安億路公有停車場（近Tabe 札哈木樂原）"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "「2026臺南南島文化節《南島食光，用味道走進文化》」於12月19、20日在安億路公有停車場登場，集結來自各地的原住民族美食與文創品牌，透過料理、工藝與設計，展現南島文化豐富多元的生活樣貌。",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -981,7 +782,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1003,7 +804,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1025,29 +826,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-82e29122afda",
-   "title": "第四屆《國際2T經典老車嘉年華》",
-   "category": "festival",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "高雄市",
-     "town": "鹽埕區",
-     "venue": "愛河河西路段（228和平紀念公園操場）",
-     "address": "愛河河西路段（228和平紀念公園操場）"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "這不只是一場車聚，更是一場跨越世代、串聯國際的經典車文化盛宴！ 來自全台各地與海外的車友齊聚港都，讓愛河河畔化身成一條流動的「經典車時光隧道」。",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1069,30 +848,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-f0920412ed1c",
-   "title": "2026臺北馬拉松",
-   "category": "outdoor",
-   "start_date": "2026-12-20",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "信義區",
-     "venue": "臺北市市民廣場",
-     "address": "臺北市市民廣場"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "臺北馬拉松自西元1986年首次舉辦，為臺北市年度重要國際運動賽事，融合城市觀光，納入臺北各大特色地標。活動並取得國際馬拉松總會賽道認證及世界田徑總會菁英標籤認證，為臺灣第一個取得標籤認證的「市區馬拉松」賽事，每年吸引國內外許多菁英好手齊聚。",
-   "organizer": "交通部觀光署",
-   "source_url": "https://www.taipeicitymarathon.com/",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1115,7 +871,7 @@
    "source_url": "https://www.swcoast-nsa.gov.tw/zh-tw/event-calendar/details/2490",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1138,7 +894,7 @@
    "source_url": "https://www.travel.taipei/zh-tw/event-calendar/details/66403",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1161,7 +917,7 @@
    "source_url": "https://www.facebook.com/lsf.arts?locale=zh_TW",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1184,7 +940,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1207,7 +963,7 @@
    "source_url": "https://www.tibe.org.tw/",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true,
    "subtype": "書展"
   },
@@ -1231,7 +987,7 @@
    "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3691",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1254,7 +1010,7 @@
    "source_url": "https://www.twtainan.net/yanshuifireworks",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1277,7 +1033,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1300,7 +1056,7 @@
    "source_url": "https://www.trimt-nsa.gov.tw/zh-tw/event/7965/",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1323,7 +1079,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1346,7 +1102,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1369,7 +1125,7 @@
    "source_url": "https://www.facebook.com/KinmenMarathon/?locale=zh_TW",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1392,7 +1148,7 @@
    "source_url": "https://www.nine.com.tw/page/news/show.aspx?num=2712&lang=TW",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1415,7 +1171,7 @@
    "source_url": "https://khh.travel/zh-tw/event/news/8183/",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1438,7 +1194,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1461,7 +1217,7 @@
    "source_url": "https://www.wuling-farm.com.tw/tw/index.php",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1484,7 +1240,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1507,7 +1263,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1530,7 +1286,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1553,7 +1309,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1576,7 +1332,7 @@
    "source_url": "https://www.culture.taichung.gov.tw/3206093/post",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1599,7 +1355,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1622,7 +1378,7 @@
    "source_url": "https://tios.tw/",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1645,7 +1401,7 @@
    "source_url": "https://www.facebook.com/culturematsu",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1668,7 +1424,7 @@
    "source_url": "https://www.erv-nsa.gov.tw/zh-tw/event/calendardetail/7045",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1691,7 +1447,7 @@
    "source_url": "https://www.ctrun.com.tw/Activity?EventMain_ID=377",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1713,7 +1469,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1738,7 +1494,7 @@
    "source_url": "https://www.facebook.com/tipcp.tw",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1762,7 +1518,7 @@
    "source_url": "https://cloud.culture.tw/",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1786,7 +1542,7 @@
    "source_url": "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=50194",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1810,7 +1566,7 @@
    "source_url": "https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=1525402172794&control_type=page&ne",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1834,7 +1590,7 @@
    "source_url": "https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=1525402172794&control_type=page&ne",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1859,7 +1615,7 @@
    "source_url": "https://www.ctwm.org.tw/",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1883,7 +1639,7 @@
    "source_url": "https://www.eternal-group.com/Eternalmuseum/Guided",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1907,53 +1663,7 @@
    "source_url": "https://www.miaobeiac.org/mod/course/index.php?REQUEST_ID=SAJTHC1UVXxKWXA2XS9BWQ1TBUo",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-2760d7d44d0b",
-   "title": "毛孩藝術生活節",
-   "category": "exhibit",
-   "start_date": "2026-12-18",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "信義區",
-     "venue": "松山文創園區",
-     "address": "台北市信義區光復南路133號"
-    }
-   ],
-   "ticket": "unknown",
-   "indoor": true,
-   "source_url": "https://www.instagram.com/jmg.live/",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-19",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-811570374043",
-   "title": "陳彥廷 創作個展【微光】",
-   "category": "exhibit",
-   "start_date": "2026-11-12",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "中山區",
-     "venue": "金車文藝中心 臺北南京館",
-     "address": "臺北市南京東路二段1號3F"
-    }
-   ],
-   "ticket": "unknown",
-   "indoor": true,
-   "summary": "ꕤ 藝術家介紹 陳彥廷，1995 年生於宜蘭，畢業於東海大學美術研究所。創作以繪畫為主，長期關注人物、空間與光線之間的關係，描繪室內、庭院及自然風景中的日常片刻。",
-   "organizer": "金車文藝中心 臺北南京館",
-   "source_url": "https://cloud.culture.tw/",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -1976,7 +1686,7 @@
    "source_url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4606",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2000,7 +1710,7 @@
    "source_url": "https://www.moongallery.com.tw/gallery_detail.asp?st=2&cat=381",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2024,7 +1734,7 @@
    "source_url": "https://www.facebook.com/share/p/19j2Kb7B6u/",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2046,7 +1756,7 @@
    "source_url": "https://cloud.culture.tw/",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2069,7 +1779,7 @@
    "source_url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4614",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2092,7 +1802,7 @@
    "source_url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4613",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2115,29 +1825,7 @@
    "source_url": "https://cloud.culture.tw/",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-227234f27646",
-   "title": "12月高雄市電影館｜長短腳電影院－蘿拉的魔法鋼琴",
-   "category": "festival",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-19",
-   "locations": [
-    {
-     "county": "高雄市",
-     "town": "鹽埕區",
-     "venue": "高雄市電影館3樓",
-     "address": "高雄市鹽埕區河西路10號"
-    }
-   ],
-   "ticket": "paid",
-   "price": "200",
-   "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IL6U83",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2159,7 +1847,41 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IZW53R",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-68433ead9b88",
+   "title": "「2026年國際沈文程日-小琉球情歌演唱會」",
+   "category": "festival",
+   "start_date": "2027-03-20",
+   "end_date": "2027-06-26",
+   "locations": [
+    {
+     "county": "臺東縣",
+     "town": "臺東市",
+     "venue": "臺東縣立體育館",
+     "address": "臺東縣臺東市桂林北路52巷124號"
+    },
+    {
+     "county": "臺中市",
+     "town": "南區",
+     "venue": "台中中興大學惠蓀堂",
+     "address": "台中市南區興大路145號"
+    },
+    {
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "台北國際會議中心大會堂",
+     "address": "台北市信義區信義路五段一號"
+    }
+   ],
+   "ticket": "paid",
+   "price": "3000、2800、2400、2000、1600、1200 / 3600、3200、2800、2400、2000、1600、1200 / 3600、3200、2800、2400、2000、1600、1200、800",
+   "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P0WAULDW",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2181,7 +1903,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P19QK265",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2203,7 +1925,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1ATPSBQ",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2225,29 +1947,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GUY38Z",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-6c29fda2a19b",
-   "title": "寶吉祥歌之饗宴17-贊聲 陳怡婷演唱會",
-   "category": "festival",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "信義區",
-     "venue": "台北國際會議中心大會堂",
-     "address": "台北市信義區信義路五段一號"
-    }
-   ],
-   "ticket": "paid",
-   "price": "4200、3800、3400、3000、2600、2200、1800",
-   "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I1K8F9",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2269,30 +1969,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IWY82L",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-7203267605cf",
-   "title": "2026卦山天空音樂會：彰化青年管樂團《冬日聖誕經典》",
-   "category": "festival",
-   "start_date": "2026-12-20",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "彰化縣",
-     "town": "彰化市",
-     "venue": "國立彰化生活美學館",
-     "address": "彰化縣彰化市卦山路18號"
-    }
-   ],
-   "ticket": "free",
-   "summary": "2026卦山天空音樂會系列活動 本館與彰化青年管樂團合作，分別於本館地景廣場及實驗劇場免費演出，演出時間及地點請參閱活動內容介紹。",
-   "organizer": "(中華民國)彰化青年管樂團",
-   "source_url": "https://event.culture.tw/mocweb/reg/CHCSEC/Detail.init.ctr?actId=60309",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2314,7 +1991,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1E0CIOY",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2336,7 +2013,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1FSW8QU",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2358,7 +2035,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GIUBEO",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2392,7 +2069,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GRIMGD",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2414,7 +2091,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I5ROJP",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2436,7 +2113,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I73209",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2458,7 +2135,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IEDPQ0",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2480,29 +2157,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IL6U7T",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
-   "crawled": true
-  },
-  {
-   "id": "c-moc-1de933ca6b7c",
-   "title": "弦．深語",
-   "category": "festival",
-   "start_date": "2026-12-20",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "高雄市",
-     "town": "鹽埕區",
-     "venue": "高雄市音樂館演奏廳",
-     "address": "高雄市鹽埕區河西路99號"
-    }
-   ],
-   "ticket": "paid",
-   "price": "300",
-   "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOFDIW",
-   "source_name": "文化部文化資料開放服務網",
-   "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2524,7 +2179,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOQV6P",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2546,7 +2201,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1J7BZWS",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2568,7 +2223,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JAG0MK",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-19",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2641,26 +2296,26 @@
    "crawled": true
   },
   {
-   "id": "c-acc-0a1126970f0e",
-   "title": "圓山花博市集 |聖誕夜未眠 市集活動 | GoodShare 好享市集",
+   "id": "c-acc-7a5c5b53d2a1",
+   "title": "嘎啦嘎啦室內市集｜給你ㄧ個願望",
    "category": "market",
-   "start_date": "2026-12-25",
-   "end_date": "2026-12-27",
+   "start_date": "2026-12-26",
+   "end_date": "2026-12-28",
    "locations": [
     {
      "county": "臺北市",
      "town": "中山區",
-     "venue": "圓山花博環形廣場",
-     "address": "台灣台北市中山區圓山里玉門街1號"
+     "venue": "台北市中山區吉林路141號3樓",
+     "address": "台灣台北市中山區吉林路141號3樓"
     }
    ],
    "ticket": "unknown",
-   "summary": "當城市逐漸入夜，聖誕的魔法才正要開始！「聖誕夜未眠」以星光、燈飾與冬日夜晚為主題，集結特色美食、風格選物、文創手作及節慶好物，打造充滿驚喜的聖誕夜間市集。",
-   "organizer": "GoodShare 好享市集",
-   "source_url": "https://www.accupass.com/event/2611170659351538387184",
+   "summary": "不是只有在生日的時候才能許願，你知道每年快結束前，你都可以在心裡默默地回顧過去這一年來的自己，然後想像一個你希望的未來，為未來許個願嗎？",
+   "organizer": "嘎啦嘎啦市集",
+   "source_url": "https://www.accupass.com/event/2612200710311732568190",
    "source_name": "Accupass 活動通",
    "source_type": "media",
-   "verified_on": "2026-12-16",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2684,6 +2339,29 @@
    "source_name": "Accupass 活動通",
    "source_type": "media",
    "verified_on": "2026-11-30",
+   "crawled": true
+  },
+  {
+   "id": "c-acc-0a1126970f0e",
+   "title": "圓山花博市集 |聖誕夜未眠 市集活動 | GoodShare 好享市集",
+   "category": "market",
+   "start_date": "2026-12-25",
+   "end_date": "2026-12-27",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中山區",
+     "venue": "圓山花博環形廣場",
+     "address": "台灣台北市中山區圓山里玉門街1號"
+    }
+   ],
+   "ticket": "unknown",
+   "summary": "當城市逐漸入夜，聖誕的魔法才正要開始！「聖誕夜未眠」以星光、燈飾與冬日夜晚為主題，集結特色美食、風格選物、文創手作及節慶好物，打造充滿驚喜的聖誕夜間市集。",
+   "organizer": "GoodShare 好享市集",
+   "source_url": "https://www.accupass.com/event/2611170659351538387184",
+   "source_name": "Accupass 活動通",
+   "source_type": "media",
+   "verified_on": "2026-12-16",
    "crawled": true
   },
   {
@@ -2779,29 +2457,6 @@
    "crawled": true
   },
   {
-   "id": "c-acc-6d88e67f2752",
-   "title": "聖誕節的形狀，是禮物還是樹",
-   "category": "market",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "信義區",
-     "venue": "松菸文創大街",
-     "address": "台灣台北市信義區光復南路133號"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "《聖誕的形狀》不是單純的聖誕市集，而是一場關於「送禮與心意」的策展。我們把「喜歡」變成可以被帶走的樣子，讓每一位來的人，都能找到那一份剛剛好的禮物。",
-   "organizer": "好日市集",
-   "source_url": "https://www.accupass.com/event/2605040223261816872864",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-12-20",
-   "crawled": true
-  },
-  {
    "id": "c-acc-98fb6e29ce4f",
    "title": "離線市集 Offline Market // 承德路二段1巷29號2樓(捷運中山站 5 號出口旁)",
    "category": "market",
@@ -2825,49 +2480,26 @@
    "crawled": true
   },
   {
-   "id": "c-acc-8ca18ac7cd16",
-   "title": "嘎啦嘎啦室內市集｜ 天台上的聖誕節",
+   "id": "c-acc-81efabfa7b5c",
+   "title": "埔基小教堂藝術光雕投影&好時光聖誕市集",
    "category": "market",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-20",
+   "start_date": "2026-12-23",
+   "end_date": "2026-12-27",
    "locations": [
     {
-     "county": "臺北市",
-     "town": "中山區",
-     "venue": "台北市中山區吉林路141號3樓",
-     "address": "台灣台北市中山區吉林路141號3樓"
+     "county": "南投縣",
+     "town": "埔里鎮",
+     "venue": "埔基醫院對面 小教堂",
+     "address": "台灣南投縣埔里鎮鐵山路1號"
     }
    ],
    "ticket": "unknown",
-   "summary": "一年又一年，聖誕節總有辦法讓平凡的日子多了一個值得期待的理由。 也許是為了交換一份禮物，也許是想念某個好久不見的人，又或者只是想找個地方，和朋友坐下來聊聊最近的生活。那些平時總說著「改天約」的見面，好像終於有了一個剛剛好的理由。",
-   "organizer": "嘎啦嘎啦市集",
-   "source_url": "https://www.accupass.com/event/2612120836161495975459",
+   "summary": "守護山城七十年，今年聖誕，埔里基督教醫院「因愛發光」聖誕活動將於12月23日至27日每晚18:00至21:00在埔基小教堂前廣場免費登場。",
+   "organizer": "埔基醫療財團法人埔里基督教醫院",
+   "source_url": "https://www.accupass.com/event/2612160145431796087791",
    "source_name": "Accupass 活動通",
    "source_type": "media",
-   "verified_on": "2026-12-14",
-   "crawled": true
-  },
-  {
-   "id": "c-acc-ff8d3515e3c8",
-   "title": "◎潮好玩市集◎聖誕金勾盃 叮叮噹市集",
-   "category": "market",
-   "start_date": "2026-12-20",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "屏東縣",
-     "town": "潮州鎮",
-     "venue": "潮好玩幸福村",
-     "address": "台灣屏東縣潮州鎮光春路292號"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "當十二月的聖誕鐘聲敲響，整座魔法森林披上了銀白閃耀的慶典盛裝，神秘的 100 隻小人偶 與傳說中唯一一隻的 「聖誕金勾盃」 已經悄悄藏匿在幸福村的各個角落！只要發揮最強觀察力通過這場最終試煉，就能正式成為「潮級棒的玩家」並抱回寶藏！",
-   "organizer": "潮州社會福利服務中心",
-   "source_url": "https://www.accupass.com/event/2612100223087073953780",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-12-10",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2937,6 +2569,29 @@
    "source_name": "Accupass 活動通",
    "source_type": "media",
    "verified_on": "2026-10-03",
+   "crawled": true
+  },
+  {
+   "id": "c-acc-91d68f46fac2",
+   "title": "二〇七巷！巷仔內的手路 好好過聖誕市集｜三塊厝展覽 + 12/27導覽｜打狗好好橋 ︎ ˚ ༘ ⋆｡",
+   "category": "market",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-27",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "三民區",
+     "venue": "打狗好好橋老屋",
+     "address": "台灣高雄市三民區自強一路207巷12號"
+    }
+   ],
+   "ticket": "unknown",
+   "summary": "台語裡有個詞叫做「手路」，不只是一門技藝，也是一個人在時間裡慢慢累積的經驗、習慣與生活智慧。 走進三塊厝的巷仔內，有人用一針一線繡出細緻的圖樣，有人熬煮著熟悉的青草茶，也有人用雙手搓出一顆顆圓潤的湯圓。",
+   "organizer": "打狗好好橋",
+   "source_url": "https://www.accupass.com/event/2612200237231431056900",
+   "source_name": "Accupass 活動通",
+   "source_type": "media",
+   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -3032,52 +2687,6 @@
    "crawled": true
   },
   {
-   "id": "c-acc-85689fe05d52",
-   "title": "2026 CREATORS年度展覽「繞一下 Taking the Long Way」｜策展人導覽",
-   "category": "exhibit",
-   "start_date": "2026-12-20",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "大安區",
-     "venue": "空總國家文化基地 C1 服務中心1樓集合",
-     "address": "台灣台北市大安區建國南路一段177號"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "由策展人林裕軒分享本次展覽概念如何與各自迥異的團隊相互連結，同時以工作室夥伴的身份帶出對各團隊計畫的深刻理解。",
-   "organizer": "臺灣當代文化實驗場C-LAB",
-   "source_url": "https://www.accupass.com/event/2611120839275992848780",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-11-14",
-   "crawled": true
-  },
-  {
-   "id": "c-acc-73f68f8ec1f0",
-   "title": "NXXde 精緻無酒精- 中山聖誕快閃",
-   "category": "festival",
-   "start_date": "2026-12-05",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "中山區",
-     "venue": "原 伊良可樂中山店",
-     "address": "台灣台北市中山區中山北路二段44巷21-4號"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "在地精緻無酒精 NXXde Nonalcoholics 即將在中山伊良可樂舊址快閃！ 在 12/5~20 於中山站伊良可樂舊址，⾸度帶來完整的快閃店，讓年末歡慶的氣氛延續到杯中。",
-   "organizer": "NXXde nonalcoholics",
-   "source_url": "https://www.accupass.com/event/2612080654462076470396",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-12-09",
-   "crawled": true
-  },
-  {
    "id": "c-acc-fdb4ce22622c",
    "title": "【限量套票】THE WHIMSICAL STRAWBERRY CIRCUS 綺想草莓馬戲團｜Wakey Wakey × BB_HLW 聖誕快閃",
    "category": "festival",
@@ -3147,29 +2756,6 @@
    "crawled": true
   },
   {
-   "id": "c-acc-49eff6924e47",
-   "title": "NXXde 精緻無酒精 X 台南酣呷餐酒- NXXde 聖誕暢飲派對",
-   "category": "festival",
-   "start_date": "2026-12-18",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "中山區",
-     "venue": "原 伊良可樂中山店",
-     "address": "台灣台北市104臺北市中山區民安里中山北路二段44巷21-4號"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "NXXDE 中山聖誕快閃-完結篇：週末聖誕派對 Goodbye NXXde POP-UP! NXXde 中山快閃將帶來煙火般熱烈快樂的結尾 12/18-20 週五、六、日三天的 聖誕派對 Ft. 台南酣呷餐酒 the Han-Jia Pai…",
-   "organizer": "NXXde nonalcoholics",
-   "source_url": "https://www.accupass.com/event/2612151558361127734580",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-12-19",
-   "crawled": true
-  },
-  {
    "id": "c-acc-cab185d32f9e",
    "title": "府中大戲院．戲劇導覽",
    "category": "outdoor",
@@ -3190,52 +2776,6 @@
    "source_name": "Accupass 活動通",
    "source_type": "media",
    "verified_on": "2026-12-10",
-   "crawled": true
-  },
-  {
-   "id": "c-acc-4e00039b94ca",
-   "title": "波力藝人見面會 在三創",
-   "category": "festival",
-   "start_date": "2026-12-20",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "中正區",
-     "venue": "三創生活園區",
-     "address": "台灣台北市中正區市民大道三段2號"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "波力救援小英雄波力及擅長救援的安寶，即將與大家見面啦！還有超人氣香蕉哥哥也將再次來到三創，陪伴大小朋友一起歡樂同樂！準備好跟著波力與安寶一起出動了嗎？讓我們一起唱唱跳跳，加入精彩的救援任務，感受滿滿歡樂與活力！",
-   "organizer": "三創生活園區",
-   "source_url": "https://www.accupass.com/event/2612150136285490822310",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-12-20",
-   "crawled": true
-  },
-  {
-   "id": "c-acc-09d846179079",
-   "title": "Stage 3 & 4 - 臺灣盃 COLLEGE HIGH vol.22 世界大學街舞高峰會",
-   "category": "festival",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-20",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "內湖區",
-     "venue": "德明科技大學室內體育館",
-     "address": "台灣台北市114臺北市內湖區西安里環山路一段56號綜合大樓六樓"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "Proudly presented by Team SKIP 中華民國街舞運動推廣協會 & NCAT 文化總會 『No College High , No College Life』 最指標的大學街舞賽事，世界第一個跨國大學街舞賽事。",
-   "organizer": "Team SKIP x 中華民國街舞運動推廣協會",
-   "source_url": "https://www.accupass.com/event/2609150120471007036200",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-12-04",
    "crawled": true
   },
   {
