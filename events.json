@@ -1,14 +1,50 @@
 {
- "generated_at": "2026-12-22",
+ "generated_at": "2026-12-23",
  "meta": {
-  "added": 1,
-  "last_checked_at": "2026-12-22T10:55:00+08:00",
-  "next_focus": "週三查臺中市／彰化縣／南投縣／雲林縣；大新竹跨年找縣府官方公告確認地點卡司；苗栗陶藝術節、青埔外星人市集再複查；苗栗享沐時光莊園跨年派對日期票價；2027 年 1 月百貨新春檔期與滿額禮；宏匯聖誕與青草湖光湖作用官方公告；迪化街年貨大街官方日期；確認明日 GitHub Actions 爬蟲是否恢復每日更新。",
+  "added": 3,
+  "last_checked_at": "2026-12-23T10:55:00+08:00",
+  "next_focus": "週四查嘉義市／嘉義縣／臺南市；苗栗陶藝術節、青埔外星人市集、雲林 Holy High、台茂聖誕市集再複查；日月潭 2027 跨年官方公告；雲林糖都嘉年華 2026-27 製糖季日期；2027 年 1 月百貨新春檔期與滿額禮；大新竹跨年官方卡司。",
   "removed": 0,
-  "summary": "倉庫爬蟲仍為 12/21 08:35 版（今日 GitHub Actions 尚未產出新檔）：觀光署 76、文化部 42、Accupass 30 筆皆 ok。離線重套修正檔後 124 筆，已上傳並刪除舊檔；無鄉鎮空白、無需新修正。無投稿。無過期需刪。週二查桃竹竹苗：新增大新竹跨年晚會（新竹縣政府前廣場，僅整理文章來源）；桃園跨年已由爬蟲涵蓋；桃園 12 月市集多已結束。複查 10 筆：屏東聖誕、苗栗耶誕城、基隆瓶中船、國巨典藏展、華泰聖誕村、彰化月影燈季、嘉義管樂節、南投花卉嘉年華如期；苗栗陶藝術節、青埔外星人市集查無新消息。百貨 2027 新春檔期與滿額禮尚未公布（僅新光三越春節禮品 12/8 開放預購）。無颱風警報。",
-  "updated": 8
+  "summary": "GitHub Actions 爬蟲已恢復，12/23 09:34 產出：觀光署 78、文化部 41、Accupass 30 筆皆 ok。離線重套修正檔後 125 筆，已上傳並刪除舊檔；無鄉鎮空白、無需新修正。無投稿。無過期需刪。週三查中彰投雲：新增 2026愛在彰化聖誕嘉年華（Miffy 聖誕樹，彰化縣立美術館 12/13-1/10）、2027清境銀河跨年祭；另補華山愛手創聖誕市集（12/24-27 免費）。複查 10 筆：嘉義市跨年、屏東跨年、中友寶可夢快閃、勤美草悟聖誕村、中友聖誕檔期如期；青埔外星人市集、苗栗陶藝術節、雲林 Holy High、台茂聖誕市集查無新消息；高雄雄嗨趴未查。2027 百貨新春滿額禮仍未公布。雲林糖都嘉年華只找到 2025 年資料，未收。無颱風警報。12/25-27 為行憲紀念日三天連假。",
+  "updated": 5
  },
  "events": [
+  {
+   "category": "festival",
+   "end_date": "2027-01-10",
+   "highlights": [
+    "10 公尺 Miffy 聖誕樹",
+    "每晚 17:30-22:00 亮燈",
+    "可順遊八卦山 2027彰化月影燈季"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "",
+     "county": "彰化縣",
+     "town": "彰化市",
+     "venue": "彰化縣立美術館"
+    }
+   ],
+   "organizer": "彰化縣政府",
+   "source_name": "Marie Claire（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://www.marieclaire.com.tw/lifestyle/news/97750",
+   "start_date": "2026-12-13",
+   "subtype": "聖誕燈飾",
+   "summary": "彰化縣立美術館前廣場打造 10 公尺高 Miffy 聖誕樹，晚間亮燈可拍照。",
+   "tags": [
+    "親子",
+    "拍照",
+    "夜景"
+   ],
+   "ticket": "unknown",
+   "time_text": "每日 17:30-22:00 亮燈",
+   "tips": "只看到媒體整理的搜尋摘要，票價與市集時段未明，出發前請再確認。",
+   "title": "2026愛在彰化聖誕嘉年華園遊會暨點燈活動",
+   "verified_on": "2026-12-23",
+   "id": "2026-changhua-miffy-christmas"
+  },
   {
    "booking_required": false,
    "category": "festival",
@@ -116,7 +152,7 @@
    "time_text": "18:00-00:30",
    "tips": "只看到媒體整理的搜尋摘要，各來源場地不一（嘉義市立體育場／市府北棟預定地），卡司可能陸續增加，以嘉義市政府公告為準，出發前請再確認。",
    "title": "2027嘉義市跨年晚會",
-   "verified_on": "2026-12-16",
+   "verified_on": "2026-12-23",
    "id": "2026-chiayi-new-year-party"
   },
   {
@@ -182,7 +218,7 @@
    "ticket": "unknown",
    "tips": "只看到媒體搜尋摘要，樓層與營業時間未明，出發前請再確認。",
    "title": "《寶可夢》30週年主題快閃店（中友百貨）",
-   "verified_on": "2026-12-16",
+   "verified_on": "2026-12-23",
    "id": "2026-chungyo-pokemon-30th-popup"
   },
   {
@@ -726,6 +762,44 @@
    "category": "market",
    "end_date": "2026-12-27",
    "highlights": [
+    "35 個以上文創手作、選物與甜點品牌",
+    "聖誕樹與打卡點",
+    "DIY 體驗與街頭表演"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "",
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "華山1914文化創意產業園區"
+    }
+   ],
+   "organizer": "愛手創",
+   "source_name": "Marie Claire、食尚玩家（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://www.marieclaire.com.tw/lifestyle/whats-hot/97648",
+   "start_date": "2026-12-24",
+   "subtype": "文創市集",
+   "summary": "華山劇場與金八廣場的聖誕手作市集，有文創、選物與甜點品牌，今年免費入場。",
+   "tags": [
+    "免費",
+    "文創",
+    "手作",
+    "美食",
+    "拍照"
+   ],
+   "ticket": "free",
+   "time_text": "11:00-19:00",
+   "tips": "只看到媒體整理的搜尋摘要，出發前請再確認。",
+   "title": "華山愛手創聖誕市集「冬日森之集」",
+   "verified_on": "2026-12-23",
+   "id": "2026-market-huashan-love-handmade-christmas"
+  },
+  {
+   "category": "market",
+   "end_date": "2026-12-27",
+   "highlights": [
     "聖誕主題攤位",
     "週末限定，共 5 檔",
     "中午到晚上 8 點"
@@ -954,7 +1028,7 @@
    "time_text": "聖誕主樹聲光秀每晚 17:00-21:30，每 10 分鐘一場",
    "tips": "只看到搜尋摘要；派對與市集日期出發前請再確認。",
    "title": "2026勤美草悟聖誕村",
-   "verified_on": "2026-12-16",
+   "verified_on": "2026-12-23",
    "id": "2026-parklane-christmas-village"
   },
   {
@@ -1030,7 +1104,7 @@
    "time_text": "12/31 19:00-01/01 00:30；18:00 起仁愛路市集",
    "tips": "只看到媒體整理的搜尋摘要；交通管制以縣府公告為準，出發前請再確認。",
    "title": "2027 屏東跨年「歌舞昇屏 High歌之夜」",
-   "verified_on": "2026-12-16",
+   "verified_on": "2026-12-23",
    "id": "2026-pingtung-new-year-party"
   },
   {
@@ -1136,7 +1210,7 @@
    "ticket": "free",
    "tips": "報導寫「即日起至 12/27」，開始日未明；只看到媒體搜尋摘要，實際條件以中友官網或 APP 為準，出發前請再確認。",
    "title": "中友百貨 2026 聖誕檔期",
-   "verified_on": "2026-12-16",
+   "verified_on": "2026-12-23",
    "id": "2026-sale-chungyo-christmas"
   },
   {
@@ -2092,6 +2166,41 @@
    "title": "2027 微光馬祖 北竿壁山元旦迎晨曦",
    "verified_on": "2026-12-17",
    "id": "2027-matsu-beigan-new-year-sunrise"
+  },
+  {
+   "category": "festival",
+   "end_date": "2027-01-01",
+   "highlights": [
+    "演出：草屯囝仔、王艷薇、李杰明",
+    "伊斯昂原住民文化藝術團"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "",
+     "county": "南投縣",
+     "town": "仁愛鄉",
+     "venue": "清境農場遊客休閒中心"
+    }
+   ],
+   "organizer": "清境農場",
+   "source_name": "微笑台灣（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://smiletaiwan.cw.com.tw/article/9692",
+   "start_date": "2026-12-31",
+   "subtype": "跨年晚會",
+   "summary": "清境農場遊客中心的山上跨年晚會，有歌手與原住民文化表演。",
+   "tags": [
+    "跨年",
+    "音樂",
+    "夜景"
+   ],
+   "ticket": "unknown",
+   "time_text": "12/31 18:00-01/01 00:10",
+   "tips": "只看到媒體整理的搜尋摘要，未見官方公告；山區夜間低溫、交通管制以官方公告為準，出發前請再確認。",
+   "title": "2027清境銀河跨年祭",
+   "verified_on": "2026-12-23",
+   "id": "2027-qingjing-galaxy-new-year"
   }
  ]
 }
