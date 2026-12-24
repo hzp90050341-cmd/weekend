@@ -1,1361 +1,1361 @@
 {
-  "c-acc-0021bae58e3e": {
-    "note": "台北世貿一館位於信義區",
-    "town": "信義區"
-  },
-  "c-acc-01458f1fd25e": {
-    "category": "festival",
-    "note": "室內新書發表會，非戶外親子"
-  },
-  "c-acc-01ff7674a81c": {
-    "hidden": true,
-    "note": "市集券預購，非活動本身"
-  },
-  "c-acc-0aa75f076e89": {
-    "category": "market",
-    "note": "寫春聯搭配手作選物市集"
-  },
-  "c-acc-0deadf96ec0e": {
-    "hidden": true,
-    "note": "繪本美學課程"
-  },
-  "c-acc-1aa1f697e239": {
-    "category": "outdoor",
-    "note": "親子活動"
-  },
-  "c-acc-1c960193ab0c": {
-    "note": "松山文創園區（光復南路133號）位於信義區",
-    "town": "信義區"
-  },
-  "c-acc-20044ca86795": {
-    "hidden": true,
-    "note": "DIY 課程"
-  },
-  "c-acc-20167686e9a9": {
-    "hidden": true,
-    "note": "繪本美學課程"
-  },
-  "c-acc-219a4bf4f809": {
-    "hidden": true,
-    "note": "手綁花束付費手作課程"
-  },
-  "c-acc-221e75e4dcf8": {
-    "hidden": true,
-    "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-acc-2ae2af7f3ed9": {
-    "hidden": true,
-    "note": "兒童理財課程"
-  },
-  "c-acc-2afdb0b88d01": {
-    "hidden": true,
-    "note": "小編交換禮物聚會，非公眾活動"
-  },
-  "c-acc-2b7201690263": {
-    "hidden": true,
-    "note": "藝廊經營講座，非展覽"
-  },
-  "c-acc-33ef234976d3": {
-    "hidden": true,
-    "note": "TALKS 講座"
-  },
-  "c-acc-41837685b2e5": {
-    "category": "festival",
-    "note": "室內舞蹈體驗演出，非戶外"
-  },
-  "c-acc-47aec2634dc8": {
-    "category": "mall",
-    "note": "百貨快閃店"
-  },
-  "c-acc-4e00039b94ca": {
-    "category": "outdoor",
-    "note": "卡通角色親子見面會"
-  },
-  "c-acc-4f2bb8e5c768": {
-    "note": "府中15（府中路15號）位於板橋區",
-    "town": "板橋區"
-  },
-  "c-acc-502343c4778a": {
-    "note": "八德路一段",
-    "town": "中正區",
-    "venue": "八德路一段43巷"
-  },
-  "c-acc-513205e879ec": {
-    "note": "場地欄位是交通說明，改用地址",
-    "venue": "青田街4-1號"
-  },
-  "c-acc-55bf1d15203f": {
-    "hidden": true,
-    "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-acc-5632a61fb33e": {
-    "category": "outdoor",
-    "note": "夜間街區導覽"
-  },
-  "c-acc-65398118f53a": {
-    "hidden": true,
-    "note": "與 c-acc-41aaa9de7b4e 稻埕食光漫步小市集 11月 重複"
-  },
-  "c-acc-65e4e451dad3": {
-    "hidden": true,
-    "note": "年菜發表交流會，屬發表會非一般逛玩活動"
-  },
-  "c-acc-7116c111f7bc": {
-    "hidden": true,
-    "note": "創業分享會，非逛市集活動（12/12）"
-  },
-  "c-acc-71bd95441cb2": {
-    "hidden": true,
-    "note": "聖誕手作課程"
-  },
-  "c-acc-729e5014efaf": {
-    "category": "exhibit",
-    "note": "蘭姆酒展，改 exhibit"
-  },
-  "c-acc-7637c1cd14d3": {
-    "category": "outdoor",
-    "note": "登山縱走"
-  },
-  "c-acc-7b4c50a1f42d": {
-    "category": "market",
-    "note": "百貨內的市集活動"
-  },
-  "c-acc-82fa40d60c32": {
-    "category": "market",
-    "note": "選物快閃販售，非節慶表演"
-  },
-  "c-acc-87be7ca23e3b": {
-    "note": "潮州街15號屬大安區",
+ "c-acc-0021bae58e3e": {
+  "note": "台北世貿一館位於信義區",
+  "town": "信義區"
+ },
+ "c-acc-01458f1fd25e": {
+  "category": "festival",
+  "note": "室內新書發表會，非戶外親子"
+ },
+ "c-acc-01ff7674a81c": {
+  "hidden": true,
+  "note": "市集券預購，非活動本身"
+ },
+ "c-acc-0aa75f076e89": {
+  "category": "market",
+  "note": "寫春聯搭配手作選物市集"
+ },
+ "c-acc-0deadf96ec0e": {
+  "hidden": true,
+  "note": "繪本美學課程"
+ },
+ "c-acc-1aa1f697e239": {
+  "category": "outdoor",
+  "note": "親子活動"
+ },
+ "c-acc-1c960193ab0c": {
+  "note": "松山文創園區（光復南路133號）位於信義區",
+  "town": "信義區"
+ },
+ "c-acc-20044ca86795": {
+  "hidden": true,
+  "note": "DIY 課程"
+ },
+ "c-acc-20167686e9a9": {
+  "hidden": true,
+  "note": "繪本美學課程"
+ },
+ "c-acc-219a4bf4f809": {
+  "hidden": true,
+  "note": "手綁花束付費手作課程"
+ },
+ "c-acc-221e75e4dcf8": {
+  "hidden": true,
+  "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-acc-2ae2af7f3ed9": {
+  "hidden": true,
+  "note": "兒童理財課程"
+ },
+ "c-acc-2afdb0b88d01": {
+  "hidden": true,
+  "note": "小編交換禮物聚會，非公眾活動"
+ },
+ "c-acc-2b7201690263": {
+  "hidden": true,
+  "note": "藝廊經營講座，非展覽"
+ },
+ "c-acc-33ef234976d3": {
+  "hidden": true,
+  "note": "TALKS 講座"
+ },
+ "c-acc-41837685b2e5": {
+  "category": "festival",
+  "note": "室內舞蹈體驗演出，非戶外"
+ },
+ "c-acc-47aec2634dc8": {
+  "category": "mall",
+  "note": "百貨快閃店"
+ },
+ "c-acc-4e00039b94ca": {
+  "category": "outdoor",
+  "note": "卡通角色親子見面會"
+ },
+ "c-acc-4f2bb8e5c768": {
+  "note": "府中15（府中路15號）位於板橋區",
+  "town": "板橋區"
+ },
+ "c-acc-502343c4778a": {
+  "note": "八德路一段",
+  "town": "中正區",
+  "venue": "八德路一段43巷"
+ },
+ "c-acc-513205e879ec": {
+  "note": "場地欄位是交通說明，改用地址",
+  "venue": "青田街4-1號"
+ },
+ "c-acc-55bf1d15203f": {
+  "hidden": true,
+  "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-acc-5632a61fb33e": {
+  "category": "outdoor",
+  "note": "夜間街區導覽"
+ },
+ "c-acc-65398118f53a": {
+  "hidden": true,
+  "note": "與 c-acc-41aaa9de7b4e 稻埕食光漫步小市集 11月 重複"
+ },
+ "c-acc-65e4e451dad3": {
+  "hidden": true,
+  "note": "年菜發表交流會，屬發表會非一般逛玩活動"
+ },
+ "c-acc-7116c111f7bc": {
+  "hidden": true,
+  "note": "創業分享會，非逛市集活動（12/12）"
+ },
+ "c-acc-71bd95441cb2": {
+  "hidden": true,
+  "note": "聖誕手作課程"
+ },
+ "c-acc-729e5014efaf": {
+  "category": "exhibit",
+  "note": "蘭姆酒展，改 exhibit"
+ },
+ "c-acc-7637c1cd14d3": {
+  "category": "outdoor",
+  "note": "登山縱走"
+ },
+ "c-acc-7b4c50a1f42d": {
+  "category": "market",
+  "note": "百貨內的市集活動"
+ },
+ "c-acc-82fa40d60c32": {
+  "category": "market",
+  "note": "選物快閃販售，非節慶表演"
+ },
+ "c-acc-87be7ca23e3b": {
+  "note": "潮州街15號屬大安區",
+  "town": "大安區",
+  "venue": "童里繪本洋行"
+ },
+ "c-acc-8a8d0eb1629c": {
+  "category": "exhibit",
+  "note": "寵物用品展，展覽；場地為世貿一館（標題原文）",
+  "venue": "台北世界貿易中心展覽一館"
+ },
+ "c-acc-8c461bede2ce": {
+  "hidden": true,
+  "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-acc-8ed0db18e80e": {
+  "hidden": true,
+  "note": "音樂欣賞講座"
+ },
+ "c-acc-91e181046f55": {
+  "hidden": true,
+  "note": "與 c-tour-51234ae1373c 2026溪洲路開唱 重複"
+ },
+ "c-acc-940ccb12de7b": {
+  "category": "outdoor",
+  "note": "微醺路跑活動，非市集"
+ },
+ "c-acc-95261fbcca01": {
+  "category": "exhibit",
+  "note": "影像展"
+ },
+ "c-acc-96224b030c64": {
+  "hidden": true,
+  "note": "講座課程（展覽企劃、AI 工作流）"
+ },
+ "c-acc-96905689a3b9": {
+  "hidden": true,
+  "note": "植物手作課程，非逛玩活動"
+ },
+ "c-acc-98fb6e29ce4f": {
+  "note": "場地欄位是說明文字，改用地址",
+  "venue": "承德路二段1巷29號2樓"
+ },
+ "c-acc-992bfc9b8303": {
+  "hidden": true,
+  "note": "甜點 DIY 手作課程"
+ },
+ "c-acc-9a23f63e85be": {
+  "note": "松山文創園區，光復南路133號",
+  "town": "信義區"
+ },
+ "c-acc-9e117f42aaaf": {
+  "hidden": true,
+  "note": "獨立出版交流論壇（講座），非逛玩活動"
+ },
+ "c-acc-9eca27f69e09": {
+  "hidden": true,
+  "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-acc-b27642121562": {
+  "note": "臺中市文心南路一段395號位於南區",
+  "town": "南區"
+ },
+ "c-acc-b44e8ac7f504": {
+  "category": "exhibit",
+  "note": "概念店聆聽體驗空間，屬展覽體驗"
+ },
+ "c-acc-b5aee2974a17": {
+  "category": "exhibit",
+  "note": "手創展屬展覽",
+  "venue": "松山文創園區"
+ },
+ "c-acc-bda145e36cd2": {
+  "category": "exhibit",
+  "note": "百貨快閃店，歸展覽"
+ },
+ "c-acc-c22adde3a00c": {
+  "category": "exhibit",
+  "note": "插畫個展"
+ },
+ "c-acc-caace3bb8ccb": {
+  "category": "market",
+  "note": "百貨內的市集活動"
+ },
+ "c-acc-cab185d32f9e": {
+  "note": "府中路15號位於新北市板橋區",
+  "town": "板橋區"
+ },
+ "c-acc-d18d41a36274": {
+  "hidden": true,
+  "note": "親子引導課程"
+ },
+ "c-acc-d456d705466b": {
+  "note": "鄉鎮缺「區」字，地址為前鎮區成功二路39號",
+  "town": "前鎮區"
+ },
+ "c-acc-db1786dd562f": {
+  "hidden": true,
+  "note": "展覽推廣導覽與工作坊（課程類），展覽本身另計"
+ },
+ "c-acc-e1e33e291fe6": {
+  "hidden": true,
+  "note": "30 分鐘頌缽聲音導引體驗，屬預約課程"
+ },
+ "c-acc-e22c373f2b90": {
+  "hidden": true,
+  "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-acc-e23341b7e490": {
+  "category": "exhibit",
+  "note": "鳳甲美術館當代藝術聯展，原分類 festival",
+  "venue": "鳳甲美術館"
+ },
+ "c-acc-e42428fa749f": {
+  "hidden": true,
+  "note": "纏花手作課程"
+ },
+ "c-acc-e632aaff462f": {
+  "hidden": true,
+  "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-acc-e7de423cf578": {
+  "category": "festival",
+  "note": "聖誕慶典活動，非市集"
+ },
+ "c-acc-f5025ff30cf3": {
+  "hidden": true,
+  "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-acc-f7bc275f5cf4": {
+  "hidden": true,
+  "note": "聖誕手作課程，非逛遊活動"
+ },
+ "c-acc-fcbef96b19f0": {
+  "category": "exhibit",
+  "note": "南港展覽館展會，屬展覽"
+ },
+ "c-acc-fdb4ce22622c": {
+  "note": "Wakey Wakey 咖啡店聖誕快閃，免費入場",
+  "venue": "Wakey Wakey"
+ },
+ "c-acc-ff741d65ae68": {
+  "note": "松山文創園區，光復南路133號",
+  "town": "信義區"
+ },
+ "c-moc-083e9f6ddf74": {
+  "category": "festival",
+  "note": "兒童劇場演出"
+ },
+ "c-moc-088b25418894": {
+  "hidden": true,
+  "note": "與觀光署「穿越幻境 VR特展」重複（府中15）"
+ },
+ "c-moc-0cd632f8d335": {
+  "hidden": true,
+  "note": "檢定頒獎典禮（公益音樂會併辦），非一般遊逛活動"
+ },
+ "c-moc-0f70a5e44709": {
+  "note": "臺北市中山堂（延平南路98號）位於中正區",
+  "town": "中正區"
+ },
+ "c-moc-102b98a876e3": {
+  "category": "festival",
+  "note": "室內演出（中正堂），非戶外"
+ },
+ "c-moc-1496dc7a9aa9": {
+  "hidden": true,
+  "note": "圖書館主題書展，非外出活動"
+ },
+ "c-moc-1d172a1bc77a": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-1eaad914aef6": {
+  "note": "南海路47號（國立臺灣藝術教育館）位於中正區",
+  "town": "中正區"
+ },
+ "c-moc-1f7d207d9940": {
+  "hidden": true,
+  "note": "圖書館主題書展，非外出活動"
+ },
+ "c-moc-1f976b3ce872": {
+  "category": "festival",
+  "note": "音樂會，非戶外親子"
+ },
+ "c-moc-1ffb254c99ac": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-202b68fedf4d": {
+  "note": "大學路1001號，陽明交大光復校區",
+  "town": "東區"
+ },
+ "c-moc-21bd2863b9c4": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-227234f27646": {
+  "category": "festival",
+  "note": "室內電影放映，非戶外"
+ },
+ "c-moc-2646b8b4b439": {
+  "category": "festival",
+  "note": "合唱團週年音樂會，非百貨週年慶"
+ },
+ "c-moc-27613d962f08": {
+  "note": "南海路47號為國立臺灣藝術教育館",
+  "town": "中正區",
+  "venue": "國立臺灣藝術教育館"
+ },
+ "c-moc-296773b03f7e": {
+  "note": "南海路47號（國立臺灣藝術教育館）位於中正區",
+  "town": "中正區"
+ },
+ "c-moc-298fc8fdbe6b": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-29e35b214979": {
+  "category": "festival",
+  "note": "兒童交響音樂會，屬表演非戶外"
+ },
+ "c-moc-2e18f201406f": {
+  "category": "festival",
+  "note": "音樂演出，非戶外"
+ },
+ "c-moc-2eade69652f2": {
+  "hidden": true,
+  "note": "繪本手作工作坊（課程）"
+ },
+ "c-moc-3175f10de7dc": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-335345da0227": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-33a6f39095b0": {
+  "category": "festival",
+  "note": "室內音樂會，非戶外親子"
+ },
+ "c-moc-34bc32a4878f": {
+  "hidden": true,
+  "note": "兒童音樂課程，非逛玩活動"
+ },
+ "c-moc-36ce6115fd36": {
+  "category": "festival",
+  "note": "國家音樂廳音樂會，非戶外"
+ },
+ "c-moc-389bd0df3dd4": {
+  "hidden": true,
+  "note": "圖書館主題書展，非外出活動"
+ },
+ "c-moc-3c79dee530f8": {
+  "category": "festival",
+  "note": "親子劇場表演"
+ },
+ "c-moc-3d27cd5de050": {
+  "category": "festival",
+  "note": "音樂劇演出"
+ },
+ "c-moc-416717df1357": {
+  "category": "festival",
+  "note": "室內親子音樂劇表演"
+ },
+ "c-moc-4802d88347fc": {
+  "category": "exhibit",
+  "note": "演藝廳室內導覽，非戶外"
+ },
+ "c-moc-48a3650b133c": {
+  "hidden": true,
+  "note": "圖書館主題書展，非外出活動"
+ },
+ "c-moc-4b7aa0716f60": {
+  "category": "festival",
+  "note": "國家音樂廳室內音樂會，非戶外"
+ },
+ "c-moc-4bbfc9861a79": {
+  "hidden": true,
+  "note": "與觀光署 Re：戰鬥之城 重複"
+ },
+ "c-moc-528d31ebde08": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-539f3528b248": {
+  "category": "festival",
+  "note": "兒童劇場演出"
+ },
+ "c-moc-5c8a9de4842b": {
+  "hidden": true,
+  "note": "兒童音樂課程，非逛玩活動"
+ },
+ "c-moc-5e164eecbb87": {
+  "hidden": true,
+  "note": "開放彩排教育活動，屬教育推廣場次，非一般民眾參觀活動"
+ },
+ "c-moc-5f09699dd67b": {
+  "category": "festival",
+  "note": "室內親子音樂會表演"
+ },
+ "c-moc-61a6dfa55cbc": {
+  "hidden": true,
+  "note": "座談會，非逛玩活動"
+ },
+ "c-moc-62dfdb05dd88": {
+  "hidden": true,
+  "note": "VIP 升級加購，非活動"
+ },
+ "c-moc-661481ccdec3": {
+  "category": "festival",
+  "note": "兒童劇演出"
+ },
+ "c-moc-67bbe24b869c": {
+  "category": "festival",
+  "note": "室內兒童短片放映，非戶外"
+ },
+ "c-moc-6ccfdb1d9f44": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-6e1b3f549ab9": {
+  "hidden": true,
+  "note": "音樂大師課，課程"
+ },
+ "c-moc-73689b00f0bf": {
+  "note": "南海路47號（國立臺灣藝術教育館）位於中正區",
+  "town": "中正區"
+ },
+ "c-moc-749376008f47": {
+  "category": "festival",
+  "note": "室內親子劇（文化局演藝廳），屬表演非戶外"
+ },
+ "c-moc-74b1c61501d7": {
+  "category": "festival",
+  "note": "音樂會（展覽會之畫為曲名），非展覽"
+ },
+ "c-moc-74f371f5e89b": {
+  "hidden": true,
+  "note": "與觀光署「穿越幻境 VR特展」重複（府中15）"
+ },
+ "c-moc-7549878d2198": {
+  "note": "市府路1號屬信義區",
+  "town": "信義區"
+ },
+ "c-moc-76bf75f4cc63": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-77199a64110f": {
+  "hidden": true,
+  "note": "與 events 2026-chimei-pharaoh 重複"
+ },
+ "c-moc-772119a56790": {
+  "category": "festival",
+  "note": "室內繪本說故事，非戶外"
+ },
+ "c-moc-77ce0cf96b4a": {
+  "note": "南海路47號",
+  "town": "中正區",
+  "venue": "國立臺灣藝術教育館 美學空間"
+ },
+ "c-moc-780eeb6ecf00": {
+  "hidden": true,
+  "note": "已於 2026-10-08 結束；來源連不上，沿用舊資料中的過期活動",
+  "town": "東區"
+ },
+ "c-moc-79113acc0feb": {
+  "category": "festival",
+  "note": "音樂會，改節慶表演"
+ },
+ "c-moc-7aaaa4ff85a8": {
+  "hidden": true,
+  "note": "圖書館主題書展，非外出活動"
+ },
+ "c-moc-7cab53b38582": {
+  "note": "南海路47號",
+  "town": "中正區",
+  "venue": "國立臺灣藝術教育館 第3展覽廳"
+ },
+ "c-moc-811570374043": {
+  "note": "南京東路二段1號位於中山區",
+  "town": "中山區"
+ },
+ "c-moc-834211a0bb6d": {
+  "hidden": true,
+  "note": "與 events 人工查證資料重複（池上秋收稻穗藝術節）"
+ },
+ "c-moc-87205b84ad74": {
+  "note": "大學路1001號，陽明交大光復校區",
+  "town": "東區"
+ },
+ "c-moc-8769f9c5ba5a": {
+  "note": "場地名稱原文斷字，改正式名稱",
+  "venue": "臺北松山機場第一航廈"
+ },
+ "c-moc-8aeeb495b8f5": {
+  "hidden": true,
+  "note": "新北場取消"
+ },
+ "c-moc-8b7c15a03fdd": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-8c54476e118f": {
+  "hidden": true,
+  "note": "圖書館主題書展，非外出活動"
+ },
+ "c-moc-8cbc2ca41cde": {
+  "category": "festival",
+  "note": "室內音樂會，非戶外親子"
+ },
+ "c-moc-8ccf87017261": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-8ef5b61492d6": {
+  "note": "臺北市政大樓（市府路1號）位於信義區",
+  "town": "信義區"
+ },
+ "c-moc-8f5289ad7583": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-8f8326381e2f": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-90491c3c2b26": {
+  "category": "festival",
+  "note": "龍崎光節為戶外光節，屬節慶"
+ },
+ "c-moc-9712056d65c2": {
+  "hidden": true,
+  "note": "圖書館主題書展，非外出活動"
+ },
+ "c-moc-973895a66a89": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-97d15aedc32e": {
+  "hidden": true,
+  "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動",
+  "town": "中正區",
+  "venue": "國立臺灣藝術教育館 第3展覽廳"
+ },
+ "c-moc-97f6ef607f63": {
+  "hidden": true,
+  "note": "圖書館主題書展，非外出活動"
+ },
+ "c-moc-97f6f9ff0ee5": {
+  "note": "原始場地欄只有行政區，官網無法讀取",
+  "venue": "高雄市三民區（場館請見郵政博物館公告）"
+ },
+ "c-moc-9a93ba44aacc": {
+  "category": "festival",
+  "note": "親子音樂會，屬表演非戶外"
+ },
+ "c-moc-9bc63b1caaee": {
+  "note": "場地依標題補正",
+  "venue": "東林社區活動中心"
+ },
+ "c-moc-9d27f22597f0": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-a06d99512df5": {
+  "note": "南海路47號為國立臺灣藝術教育館第3展覽廳",
+  "town": "中正區",
+  "venue": "國立臺灣藝術教育館"
+ },
+ "c-moc-a2a77b33d254": {
+  "hidden": true,
+  "note": "圖書館主題書展，非外出活動"
+ },
+ "c-moc-a42dda3e935b": {
+  "category": "festival",
+  "note": "米倉劇場售票演出，非戶外活動"
+ },
+ "c-moc-a716bcf44a0b": {
+  "hidden": true,
+  "note": "圖書館主題書展，非外出活動"
+ },
+ "c-moc-aa63daa562d9": {
+  "locations": [
+   {
+    "address": "高雄市鹽埕區河西路99號",
+    "county": "高雄市",
+    "town": "鹽埕區",
+    "venue": "高雄市音樂館演奏廳"
+   },
+   {
+    "address": "臺中市北區金龍街112號",
+    "county": "臺中市",
+    "town": "北區",
+    "venue": "新民高中藝術中心音樂廳"
+   },
+   {
+    "address": "臺北市新生南路三段30號2樓",
+    "county": "臺北市",
     "town": "大安區",
-    "venue": "童里繪本洋行"
-  },
-  "c-acc-8a8d0eb1629c": {
-    "category": "exhibit",
-    "note": "寵物用品展，展覽；場地為世貿一館（標題原文）",
-    "venue": "台北世界貿易中心展覽一館"
-  },
-  "c-acc-8c461bede2ce": {
-    "hidden": true,
-    "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-acc-8ed0db18e80e": {
-    "hidden": true,
-    "note": "音樂欣賞講座"
-  },
-  "c-acc-91e181046f55": {
-    "hidden": true,
-    "note": "與 c-tour-51234ae1373c 2026溪洲路開唱 重複"
-  },
-  "c-acc-940ccb12de7b": {
-    "category": "outdoor",
-    "note": "微醺路跑活動，非市集"
-  },
-  "c-acc-95261fbcca01": {
-    "category": "exhibit",
-    "note": "影像展"
-  },
-  "c-acc-96224b030c64": {
-    "hidden": true,
-    "note": "講座課程（展覽企劃、AI 工作流）"
-  },
-  "c-acc-96905689a3b9": {
-    "hidden": true,
-    "note": "植物手作課程，非逛玩活動"
-  },
-  "c-acc-98fb6e29ce4f": {
-    "note": "場地欄位是說明文字，改用地址",
-    "venue": "承德路二段1巷29號2樓"
-  },
-  "c-acc-992bfc9b8303": {
-    "hidden": true,
-    "note": "甜點 DIY 手作課程"
-  },
-  "c-acc-9a23f63e85be": {
-    "note": "松山文創園區，光復南路133號",
-    "town": "信義區"
-  },
-  "c-acc-9e117f42aaaf": {
-    "hidden": true,
-    "note": "獨立出版交流論壇（講座），非逛玩活動"
-  },
-  "c-acc-9eca27f69e09": {
-    "hidden": true,
-    "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-acc-b27642121562": {
-    "note": "臺中市文心南路一段395號位於南區",
-    "town": "南區"
-  },
-  "c-acc-b44e8ac7f504": {
-    "category": "exhibit",
-    "note": "概念店聆聽體驗空間，屬展覽體驗"
-  },
-  "c-acc-b5aee2974a17": {
-    "category": "exhibit",
-    "note": "手創展屬展覽",
-    "venue": "松山文創園區"
-  },
-  "c-acc-bda145e36cd2": {
-    "category": "exhibit",
-    "note": "百貨快閃店，歸展覽"
-  },
-  "c-acc-c22adde3a00c": {
-    "category": "exhibit",
-    "note": "插畫個展"
-  },
-  "c-acc-caace3bb8ccb": {
-    "category": "market",
-    "note": "百貨內的市集活動"
-  },
-  "c-acc-cab185d32f9e": {
-    "note": "府中路15號位於新北市板橋區",
-    "town": "板橋區"
-  },
-  "c-acc-d18d41a36274": {
-    "hidden": true,
-    "note": "親子引導課程"
-  },
-  "c-acc-d456d705466b": {
-    "note": "鄉鎮缺「區」字，地址為前鎮區成功二路39號",
-    "town": "前鎮區"
-  },
-  "c-acc-db1786dd562f": {
-    "hidden": true,
-    "note": "展覽推廣導覽與工作坊（課程類），展覽本身另計"
-  },
-  "c-acc-e1e33e291fe6": {
-    "hidden": true,
-    "note": "30 分鐘頌缽聲音導引體驗，屬預約課程"
-  },
-  "c-acc-e22c373f2b90": {
-    "hidden": true,
-    "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-acc-e23341b7e490": {
-    "category": "exhibit",
-    "note": "鳳甲美術館當代藝術聯展，原分類 festival",
-    "venue": "鳳甲美術館"
-  },
-  "c-acc-e42428fa749f": {
-    "hidden": true,
-    "note": "纏花手作課程"
-  },
-  "c-acc-e632aaff462f": {
-    "hidden": true,
-    "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-acc-e7de423cf578": {
-    "category": "festival",
-    "note": "聖誕慶典活動，非市集"
-  },
-  "c-acc-f5025ff30cf3": {
-    "hidden": true,
-    "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-acc-f7bc275f5cf4": {
-    "hidden": true,
-    "note": "聖誕手作課程，非逛遊活動"
-  },
-  "c-acc-fcbef96b19f0": {
-    "category": "exhibit",
-    "note": "南港展覽館展會，屬展覽"
-  },
-  "c-acc-fdb4ce22622c": {
-    "note": "Wakey Wakey 咖啡店聖誕快閃，免費入場",
-    "venue": "Wakey Wakey"
-  },
-  "c-acc-ff741d65ae68": {
-    "note": "松山文創園區，光復南路133號",
-    "town": "信義區"
-  },
-  "c-moc-083e9f6ddf74": {
-    "category": "festival",
-    "note": "兒童劇場演出"
-  },
-  "c-moc-088b25418894": {
-    "hidden": true,
-    "note": "與觀光署「穿越幻境 VR特展」重複（府中15）"
-  },
-  "c-moc-0cd632f8d335": {
-    "hidden": true,
-    "note": "檢定頒獎典禮（公益音樂會併辦），非一般遊逛活動"
-  },
-  "c-moc-0f70a5e44709": {
-    "note": "臺北市中山堂（延平南路98號）位於中正區",
-    "town": "中正區"
-  },
-  "c-moc-102b98a876e3": {
-    "category": "festival",
-    "note": "室內演出（中正堂），非戶外"
-  },
-  "c-moc-1496dc7a9aa9": {
-    "hidden": true,
-    "note": "圖書館主題書展，非外出活動"
-  },
-  "c-moc-1d172a1bc77a": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-1eaad914aef6": {
-    "note": "南海路47號（國立臺灣藝術教育館）位於中正區",
-    "town": "中正區"
-  },
-  "c-moc-1f7d207d9940": {
-    "hidden": true,
-    "note": "圖書館主題書展，非外出活動"
-  },
-  "c-moc-1f976b3ce872": {
-    "category": "festival",
-    "note": "音樂會，非戶外親子"
-  },
-  "c-moc-1ffb254c99ac": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-202b68fedf4d": {
-    "note": "大學路1001號，陽明交大光復校區",
-    "town": "東區"
-  },
-  "c-moc-21bd2863b9c4": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-227234f27646": {
-    "category": "festival",
-    "note": "室內電影放映，非戶外"
-  },
-  "c-moc-2646b8b4b439": {
-    "category": "festival",
-    "note": "合唱團週年音樂會，非百貨週年慶"
-  },
-  "c-moc-27613d962f08": {
-    "note": "南海路47號為國立臺灣藝術教育館",
-    "town": "中正區",
-    "venue": "國立臺灣藝術教育館"
-  },
-  "c-moc-296773b03f7e": {
-    "note": "南海路47號（國立臺灣藝術教育館）位於中正區",
-    "town": "中正區"
-  },
-  "c-moc-298fc8fdbe6b": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-29e35b214979": {
-    "category": "festival",
-    "note": "兒童交響音樂會，屬表演非戶外"
-  },
-  "c-moc-2e18f201406f": {
-    "category": "festival",
-    "note": "音樂演出，非戶外"
-  },
-  "c-moc-2eade69652f2": {
-    "hidden": true,
-    "note": "繪本手作工作坊（課程）"
-  },
-  "c-moc-3175f10de7dc": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-335345da0227": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-33a6f39095b0": {
-    "category": "festival",
-    "note": "室內音樂會，非戶外親子"
-  },
-  "c-moc-34bc32a4878f": {
-    "hidden": true,
-    "note": "兒童音樂課程，非逛玩活動"
-  },
-  "c-moc-36ce6115fd36": {
-    "category": "festival",
-    "note": "國家音樂廳音樂會，非戶外"
-  },
-  "c-moc-389bd0df3dd4": {
-    "hidden": true,
-    "note": "圖書館主題書展，非外出活動"
-  },
-  "c-moc-3c79dee530f8": {
-    "category": "festival",
-    "note": "親子劇場表演"
-  },
-  "c-moc-3d27cd5de050": {
-    "category": "festival",
-    "note": "音樂劇演出"
-  },
-  "c-moc-416717df1357": {
-    "category": "festival",
-    "note": "室內親子音樂劇表演"
-  },
-  "c-moc-4802d88347fc": {
-    "category": "exhibit",
-    "note": "演藝廳室內導覽，非戶外"
-  },
-  "c-moc-48a3650b133c": {
-    "hidden": true,
-    "note": "圖書館主題書展，非外出活動"
-  },
-  "c-moc-4b7aa0716f60": {
-    "category": "festival",
-    "note": "國家音樂廳室內音樂會，非戶外"
-  },
-  "c-moc-4bbfc9861a79": {
-    "hidden": true,
-    "note": "與觀光署 Re：戰鬥之城 重複"
-  },
-  "c-moc-528d31ebde08": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-539f3528b248": {
-    "category": "festival",
-    "note": "兒童劇場演出"
-  },
-  "c-moc-5c8a9de4842b": {
-    "hidden": true,
-    "note": "兒童音樂課程，非逛玩活動"
-  },
-  "c-moc-5e164eecbb87": {
-    "hidden": true,
-    "note": "開放彩排教育活動，屬教育推廣場次，非一般民眾參觀活動"
-  },
-  "c-moc-5f09699dd67b": {
-    "category": "festival",
-    "note": "室內親子音樂會表演"
-  },
-  "c-moc-61a6dfa55cbc": {
-    "hidden": true,
-    "note": "座談會，非逛玩活動"
-  },
-  "c-moc-62dfdb05dd88": {
-    "hidden": true,
-    "note": "VIP 升級加購，非活動"
-  },
-  "c-moc-661481ccdec3": {
-    "category": "festival",
-    "note": "兒童劇演出"
-  },
-  "c-moc-67bbe24b869c": {
-    "category": "festival",
-    "note": "室內兒童短片放映，非戶外"
-  },
-  "c-moc-6ccfdb1d9f44": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-6e1b3f549ab9": {
-    "hidden": true,
-    "note": "音樂大師課，課程"
-  },
-  "c-moc-73689b00f0bf": {
-    "note": "南海路47號（國立臺灣藝術教育館）位於中正區",
-    "town": "中正區"
-  },
-  "c-moc-749376008f47": {
-    "category": "festival",
-    "note": "室內親子劇（文化局演藝廳），屬表演非戶外"
-  },
-  "c-moc-74b1c61501d7": {
-    "category": "festival",
-    "note": "音樂會（展覽會之畫為曲名），非展覽"
-  },
-  "c-moc-74f371f5e89b": {
-    "hidden": true,
-    "note": "與觀光署「穿越幻境 VR特展」重複（府中15）"
-  },
-  "c-moc-7549878d2198": {
-    "note": "市府路1號屬信義區",
-    "town": "信義區"
-  },
-  "c-moc-76bf75f4cc63": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-77199a64110f": {
-    "hidden": true,
-    "note": "與 events 2026-chimei-pharaoh 重複"
-  },
-  "c-moc-772119a56790": {
-    "category": "festival",
-    "note": "室內繪本說故事，非戶外"
-  },
-  "c-moc-77ce0cf96b4a": {
-    "note": "南海路47號",
-    "town": "中正區",
-    "venue": "國立臺灣藝術教育館 美學空間"
-  },
-  "c-moc-780eeb6ecf00": {
-    "hidden": true,
-    "note": "已於 2026-10-08 結束；來源連不上，沿用舊資料中的過期活動",
-    "town": "東區"
-  },
-  "c-moc-79113acc0feb": {
-    "category": "festival",
-    "note": "音樂會，改節慶表演"
-  },
-  "c-moc-7aaaa4ff85a8": {
-    "hidden": true,
-    "note": "圖書館主題書展，非外出活動"
-  },
-  "c-moc-7cab53b38582": {
-    "note": "南海路47號",
-    "town": "中正區",
-    "venue": "國立臺灣藝術教育館 第3展覽廳"
-  },
-  "c-moc-811570374043": {
-    "note": "南京東路二段1號位於中山區",
-    "town": "中山區"
-  },
-  "c-moc-834211a0bb6d": {
-    "hidden": true,
-    "note": "與 events 人工查證資料重複（池上秋收稻穗藝術節）"
-  },
-  "c-moc-87205b84ad74": {
-    "note": "大學路1001號，陽明交大光復校區",
-    "town": "東區"
-  },
-  "c-moc-8769f9c5ba5a": {
-    "note": "場地名稱原文斷字，改正式名稱",
-    "venue": "臺北松山機場第一航廈"
-  },
-  "c-moc-8aeeb495b8f5": {
-    "hidden": true,
-    "note": "新北場取消"
-  },
-  "c-moc-8b7c15a03fdd": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-8c54476e118f": {
-    "hidden": true,
-    "note": "圖書館主題書展，非外出活動"
-  },
-  "c-moc-8cbc2ca41cde": {
-    "category": "festival",
-    "note": "室內音樂會，非戶外親子"
-  },
-  "c-moc-8ccf87017261": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-8ef5b61492d6": {
-    "note": "臺北市政大樓（市府路1號）位於信義區",
-    "town": "信義區"
-  },
-  "c-moc-8f5289ad7583": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-8f8326381e2f": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-90491c3c2b26": {
-    "category": "festival",
-    "note": "龍崎光節為戶外光節，屬節慶"
-  },
-  "c-moc-9712056d65c2": {
-    "hidden": true,
-    "note": "圖書館主題書展，非外出活動"
-  },
-  "c-moc-973895a66a89": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-97d15aedc32e": {
-    "hidden": true,
-    "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動",
-    "town": "中正區",
-    "venue": "國立臺灣藝術教育館 第3展覽廳"
-  },
-  "c-moc-97f6ef607f63": {
-    "hidden": true,
-    "note": "圖書館主題書展，非外出活動"
-  },
-  "c-moc-97f6f9ff0ee5": {
-    "note": "原始場地欄只有行政區，官網無法讀取",
-    "venue": "高雄市三民區（場館請見郵政博物館公告）"
-  },
-  "c-moc-9a93ba44aacc": {
-    "category": "festival",
-    "note": "親子音樂會，屬表演非戶外"
-  },
-  "c-moc-9bc63b1caaee": {
-    "note": "場地依標題補正",
-    "venue": "東林社區活動中心"
-  },
-  "c-moc-9d27f22597f0": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-a06d99512df5": {
-    "note": "南海路47號為國立臺灣藝術教育館第3展覽廳",
-    "town": "中正區",
-    "venue": "國立臺灣藝術教育館"
-  },
-  "c-moc-a2a77b33d254": {
-    "hidden": true,
-    "note": "圖書館主題書展，非外出活動"
-  },
-  "c-moc-a42dda3e935b": {
-    "category": "festival",
-    "note": "米倉劇場售票演出，非戶外活動"
-  },
-  "c-moc-a716bcf44a0b": {
-    "hidden": true,
-    "note": "圖書館主題書展，非外出活動"
-  },
-  "c-moc-aa63daa562d9": {
-    "locations": [
-      {
-        "address": "高雄市鹽埕區河西路99號",
-        "county": "高雄市",
-        "town": "鹽埕區",
-        "venue": "高雄市音樂館演奏廳"
-      },
-      {
-        "address": "臺中市北區金龍街112號",
-        "county": "臺中市",
-        "town": "北區",
-        "venue": "新民高中藝術中心音樂廳"
-      },
-      {
-        "address": "臺北市新生南路三段30號2樓",
-        "county": "臺北市",
-        "town": "大安區",
-        "venue": "福華國際文教會館卓越堂"
-      }
-    ],
-    "note": "第三場地補鄉鎮：新生南路三段30號位於大安區"
-  },
-  "c-moc-b343cd7bff39": {
-    "note": "新竹市大學路1001號屬東區",
-    "town": "東區"
-  },
-  "c-moc-b479e92ea1f0": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-b8b41cd63f52": {
-    "category": "festival",
-    "note": "演藝廳音樂演出，非戶外"
-  },
-  "c-moc-b9bb75398f77": {
-    "hidden": true,
-    "note": "節目取消"
-  },
-  "c-moc-ba5eb9af7ca3": {
-    "hidden": true,
-    "note": "阿卡貝拉比賽，比照歌唱比賽隱藏"
-  },
-  "c-moc-bb7fe0313e76": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-bfb421eb9e19": {
-    "hidden": true,
-    "note": "小提琴大師班（課程），非逛玩活動"
-  },
-  "c-moc-bfbe77b7acc2": {
-    "hidden": true,
-    "note": "龍崎光節票券商品，活動本身另有一筆"
-  },
-  "c-moc-c223ff75fe77": {
-    "hidden": true,
-    "note": "兒童音樂課程，非逛玩活動"
-  },
-  "c-moc-c24baf2dbd13": {
-    "category": "festival",
-    "note": "音樂會，非百貨檔期"
-  },
-  "c-moc-c24e5d789f70": {
-    "category": "festival",
-    "note": "室內兒童動畫放映，非戶外"
-  },
-  "c-moc-c25ce8db3297": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-c3c1dde2787d": {
-    "address": "南投縣埔里鎮中台路2號",
-    "note": "中台世界博物館建館十週年特展",
-    "venue": "中台世界博物館"
-  },
-  "c-moc-c53d171a31bb": {
-    "note": "新竹市大學路1001號屬東區",
-    "town": "東區"
-  },
-  "c-moc-c8a6f7aed26c": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-d0ae217d446b": {
-    "note": "場地依標題補正",
-    "venue": "下莊社區活動中心"
-  },
-  "c-moc-d15606259ddf": {
-    "hidden": true,
-    "note": "圖書館主題書展，非外出活動"
-  },
-  "c-moc-d446f60d8610": {
-    "category": "festival",
-    "note": "兒童劇場演出"
-  },
-  "c-moc-d6c846ae4566": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-d6d553f1071d": {
-    "category": "festival",
-    "note": "演藝廳劇場演出"
-  },
-  "c-moc-d71076d2f41d": {
-    "note": "大學路1001號，陽明交大光復校區",
-    "town": "東區"
-  },
-  "c-moc-ddf9767e3862": {
-    "category": "festival",
-    "note": "國樂團音樂會，非百貨"
-  },
-  "c-moc-de18b3fd0886": {
-    "note": "南海路47號",
-    "town": "中正區",
-    "venue": "國立臺灣藝術教育館 第1、2展覽廳"
-  },
-  "c-moc-e47a9c62e68d": {
-    "note": "主辦為長興美術館，場地欄原只有行政區",
-    "venue": "長興美術館"
-  },
-  "c-moc-e4fd81dfe215": {
-    "category": "festival",
-    "note": "兒童音樂會"
-  },
-  "c-moc-e55f22b0587c": {
-    "hidden": true,
-    "note": "排練室成果發表會，屬教學成果"
-  },
-  "c-moc-e7f6b09f7d82": {
-    "hidden": true,
-    "note": "主辦標示取消演出"
-  },
-  "c-moc-ec84eb1ea5f5": {
-    "hidden": true,
-    "note": "標題註明節目取消"
-  },
-  "c-moc-ecea67f2a0d0": {
-    "category": "festival",
-    "note": "兒童劇場／親子演出，屬表演"
-  },
-  "c-moc-ef7be933ca7a": {
-    "hidden": true,
-    "note": "音樂大師課，課程"
-  },
-  "c-moc-f66062342c30": {
-    "hidden": true,
-    "note": "圖書館主題書展，非外出活動"
-  },
-  "c-moc-fd7b9419f896": {
-    "hidden": true,
-    "note": "與觀光署「穿越幻境 VR特展」重複（府中15）"
-  },
-  "c-moc-ff2612a37724": {
-    "category": "festival",
-    "note": "親子音樂會，屬表演非戶外"
-  },
-  "c-moc-ff3fafe70375": {
-    "category": "festival",
-    "note": "親子音樂劇，室內演出"
-  },
-  "c-tour-00d7ef46f797": {
-    "hidden": true,
-    "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-02e080e4ee7f": {
-    "note": "場館正式名稱",
-    "venue": "新北市民廣場"
-  },
-  "c-tour-05284b42e45c": {
-    "category": "outdoor",
-    "note": "賞櫻花季屬戶外"
-  },
-  "c-tour-0ac69668e942": {
-    "hidden": true,
-    "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-0c13959f3431": {
-    "hidden": true,
-    "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-0dea1df7417d": {
-    "hidden": true,
-    "note": "與 events 人工查證資料重複（桃園萬聖城）"
-  },
-  "c-tour-0e778d261476": {
-    "category": "exhibit",
-    "note": "攝影展"
-  },
-  "c-tour-0ea8df1cb720": {
-    "hidden": true,
-    "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-0fe00380f671": {
-    "category": "festival",
-    "note": "跨年晚會屬節慶表演"
-  },
-  "c-tour-102fa01b3030": {
-    "address": "臺南市中西區河樂廣場",
-    "note": "原 venue 為活動名；依媒體整理主場地為河樂廣場（另有新營文化中心燈區）",
-    "venue": "河樂廣場"
-  },
-  "c-tour-106adfa7c124": {
-    "category": "outdoor",
-    "note": "健走活動"
-  },
-  "c-tour-1269c024d6be": {
-    "hidden": true,
-    "note": "住宿抽獎促銷，非活動"
-  },
-  "c-tour-13b09392a91f": {
-    "category": "outdoor",
-    "note": "在地達人帶路小旅行，非市集"
-  },
-  "c-tour-13e4af86180f": {
-    "hidden": true,
-    "note": "與 c-tour-e251cd21266e 同一活動（日月潭 Bikeday）重複"
-  },
-  "c-tour-13efc542dabf": {
-    "hidden": true,
-    "note": "已於 2026-10-08 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-150eeedc97f1": {
-    "address": "桃園市大溪區大溪老街",
-    "note": "原 venue 為活動名；活動分散大溪各地，以老街為主",
-    "venue": "大溪老街"
-  },
-  "c-tour-167d22e01688": {
-    "hidden": true,
-    "note": "與 events 人工查證資料重複（山谷燈光節）"
-  },
-  "c-tour-18ce4e5d7e6e": {
-    "hidden": true,
-    "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-1a9c9618c5e2": {
-    "category": "outdoor",
-    "note": "遊程活動"
-  },
-  "c-tour-1c26598c4db0": {
-    "category": "festival",
-    "note": "音樂節"
-  },
-  "c-tour-1d64c2d6dc48": {
-    "hidden": true,
-    "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-1d7fe0ead092": {
-    "category": "outdoor",
-    "note": "路跑活動"
-  },
-  "c-tour-2318f01ae062": {
-    "category": "festival",
-    "note": "國慶場外活動"
-  },
-  "c-tour-2410118f36f1": {
-    "hidden": true,
-    "note": "與 events 2026-hualien-hot-spring-festival 重複"
-  },
-  "c-tour-2520844388ab": {
-    "note": "媒體報導演唱會在市民廣場（板橋）；原 venue 為活動名、鄉鎮誤為萬里區",
-    "town": "板橋區",
-    "venue": "新北市政府市民廣場"
-  },
-  "c-tour-2589840c98b5": {
-    "hidden": true,
-    "note": "原文地點尚未確定，無法前往"
-  },
-  "c-tour-26f777a6784a": {
-    "category": "exhibit",
-    "note": "遊艇展為展覽"
-  },
-  "c-tour-29eac578df74": {
-    "hidden": true,
-    "note": "幼兒園運動會，非一般民眾去逛的活動"
-  },
-  "c-tour-2b8be9d15849": {
-    "hidden": true,
-    "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-2d14e643ab9c": {
-    "hidden": true,
-    "note": "與 c-tour-f44fd710d106 新社花海暨臺中國際花毯節重複"
-  },
-  "c-tour-2f1829816dcf": {
-    "hidden": true,
-    "note": "與 events 人工查證資料重複（池上秋收稻穗藝術節）"
-  },
-  "c-tour-30657e0b81c7": {
-    "category": "exhibit",
-    "note": "設計展"
-  },
-  "c-tour-311dda14234b": {
-    "hidden": true,
-    "note": "與 events 人工查證資料重複（興創村市集）"
-  },
-  "c-tour-34eb375cc54a": {
-    "hidden": true,
-    "note": "與 2026-2027茂林雙年賞蝶季 重複"
-  },
-  "c-tour-3822a744dd01": {
-    "note": "原標題為交通管制公告",
-    "title": "2026焢八焢焢-堡圳焢窯暨健行逍遙遊"
-  },
-  "c-tour-3b3dbb770442": {
-    "hidden": true,
-    "note": "與 events 人工查證資料重複（福隆沙雕藝術季）"
-  },
-  "c-tour-3c4efe6d808f": {
-    "category": "festival",
-    "note": "萬聖節慶活動"
-  },
-  "c-tour-3e88081e56db": {
-    "hidden": true,
-    "note": "與 events 人工查證資料重複（高雄萬聖節）"
-  },
-  "c-tour-40ddd7b665dc": {
-    "category": "festival",
-    "note": "農產節慶，非展覽"
-  },
-  "c-tour-4264b3a06c7a": {
-    "category": "outdoor",
-    "note": "草地野餐尋寶親子活動"
-  },
-  "c-tour-4384f15c5bad": {
-    "hidden": true,
-    "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-43aa463f8f01": {
-    "category": "festival",
-    "note": "廟宇文化祭"
-  },
-  "c-tour-4908a67f6bcf": {
-    "hidden": true,
-    "note": "志工表揚典禮，非去逛去玩的活動"
-  },
-  "c-tour-4b93d7969f94": {
-    "hidden": true,
-    "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-4ba42c316345": {
-    "hidden": true,
-    "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-4c38676e5043": {
-    "category": "exhibit",
-    "hidden": true,
-    "note": "與 events 人工查證資料重複（ITF台灣國際旅展）",
-    "venue": "南港展覽館1館"
-  },
-  "c-tour-51234ae1373c": {
-    "category": "festival",
-    "note": "音樂演出活動，非市集"
-  },
-  "c-tour-54caf70be19d": {
-    "hidden": true,
-    "note": "與 極點慢旅-極西點國聖港燈塔 重複"
-  },
-  "c-tour-54d92aa5cd17": {
-    "hidden": true,
-    "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-5779a496d9cf": {
-    "category": "festival",
-    "note": "溫泉燈花季為燈節，屬節慶"
-  },
-  "c-tour-5906556846a4": {
-    "category": "festival",
-    "note": "文化節活動"
-  },
-  "c-tour-5a2cabb94ba8": {
-    "category": "outdoor",
-    "note": "城市攝影活動"
-  },
-  "c-tour-5a72dfa662f3": {
-    "category": "exhibit",
-    "note": "光環境創意展為展覽"
-  },
-  "c-tour-5abf30f62acc": {
-    "category": "festival",
-    "note": "燈節屬節慶"
-  },
-  "c-tour-5be2c107e223": {
-    "category": "outdoor",
-    "note": "路跑"
-  },
-  "c-tour-605082b87489": {
-    "hidden": true,
-    "note": "已於 2026-10-08 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-63a19f86d081": {
-    "category": "exhibit",
-    "hidden": true,
-    "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-6a8136b65994": {
-    "category": "festival",
-    "note": "木雕藝術節"
-  },
-  "c-tour-6b0489fe2147": {
-    "note": "venue 原為地址，環島北路一段66號即金門縣文化局",
-    "venue": "金門縣文化局"
-  },
-  "c-tour-6c76bbc8cba4": {
-    "hidden": true,
-    "note": "集章優惠方案，非實體活動"
-  },
-  "c-tour-6f1e8aafab83": {
-    "hidden": true,
-    "note": "日期未定（預計11-12月）"
-  },
-  "c-tour-6f2b9808cdae": {
-    "category": "festival",
-    "note": "熱氣球活動，非市集"
-  },
-  "c-tour-6fed0ad4c711": {
-    "note": "主展區為舊台中火車站、綠川、柳川",
-    "venue": "舊臺中火車站"
-  },
-  "c-tour-6fede253b7bd": {
-    "hidden": true,
-    "note": "名人書坊系列講座，屬講座非出遊活動（12/12）"
-  },
-  "c-tour-70c068675528": {
-    "category": "outdoor",
-    "note": "馬拉松"
-  },
-  "c-tour-75ef3611449e": {
-    "hidden": true,
-    "note": "已於 2026-10-05 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-78f6c4daf032": {
-    "hidden": true,
-    "note": "全民運動會為運動競賽，非一般休閒活動"
-  },
-  "c-tour-7ab38db97d36": {
-    "category": "exhibit",
-    "note": "書展屬展覽",
-    "subtype": "書展"
-  },
-  "c-tour-7c205c478e70": {
-    "category": "outdoor",
-    "hidden": true,
-    "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-7e44b323fc37": {
-    "category": "festival",
-    "note": "科學節系列活動"
-  },
-  "c-tour-81b6952f0768": {
-    "category": "outdoor",
-    "note": "馬拉松賽事，戶外運動"
-  },
-  "c-tour-830a2f05a6b0": {
-    "hidden": true,
-    "note": "與 events 人工查證資料重複（新北耶誕市集x電競）"
-  },
-  "c-tour-85a87734bdc8": {
-    "hidden": true,
-    "note": "客家歌唱比賽徵選"
-  },
-  "c-tour-884063762dcc": {
-    "hidden": true,
-    "note": "已於 2026-10-06 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-8846812f6b2d": {
-    "category": "outdoor",
-    "note": "路跑活動"
-  },
-  "c-tour-890956a51b1b": {
-    "hidden": true,
-    "note": "福隆沙雕季系列活動，與主活動重複"
-  },
-  "c-tour-8a6e3129f2d8": {
-    "hidden": true,
-    "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-8af96a1e5120": {
-    "hidden": true,
-    "note": "與 2026山谷音樂會（銅門）重複"
-  },
-  "c-tour-8b101fc2b4cd": {
-    "hidden": true,
-    "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-909516afc272": {
-    "hidden": true,
-    "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-90a96c5c32f1": {
-    "hidden": true,
-    "note": "與 events 人工查證資料重複（府中奇幻城）"
-  },
-  "c-tour-9329a22e180a": {
-    "hidden": true,
-    "note": "商家優惠方案（全區），非實體活動"
-  },
-  "c-tour-93cc98104b50": {
-    "category": "outdoor",
-    "note": "北橫接駁集點旅遊活動"
-  },
-  "c-tour-94f40c79c7fb": {
-    "category": "festival",
-    "note": "熱氣球活動，非市集"
-  },
-  "c-tour-95a5b0b2e600": {
-    "category": "outdoor",
-    "note": "路跑"
-  },
-  "c-tour-975f2f5dc0e8": {
-    "category": "outdoor",
-    "note": "北橫集點旅遊活動"
-  },
-  "c-tour-985654cd65cc": {
-    "hidden": true,
-    "note": "手作課程，非去逛去玩的活動"
-  },
-  "c-tour-98d956ab8cef": {
-    "category": "outdoor",
-    "note": "達人帶路導覽遊程，非市集"
-  },
-  "c-tour-9a111fbd8b21": {
-    "hidden": true,
-    "note": "駐縣藝術家成果分享會，屬講座型（12/12）"
-  },
-  "c-tour-9a69af045588": {
-    "hidden": true,
-    "note": "住宿抽獎優惠方案，非活動"
-  },
-  "c-tour-9aa5bdad943c": {
-    "category": "exhibit",
-    "hidden": true,
-    "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-9d02e01337f9": {
-    "hidden": true,
-    "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-9d385f8f7e36": {
-    "note": "環島北路一段66號為金門縣文化局",
-    "venue": "金門縣文化局"
-  },
-  "c-tour-9daaff69b645": {
-    "hidden": true,
-    "note": "與 events 人工查證資料重複（山谷燈光節）"
-  },
-  "c-tour-9f3a788a5df3": {
-    "hidden": true,
-    "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-a016785856e7": {
-    "hidden": true,
-    "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-a080f252355c": {
-    "hidden": true,
-    "note": "已於 2026-10-06 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-a25fd95ca3a0": {
-    "hidden": true,
-    "note": "與 c-tour-d210ecc63431 臺灣國際觀鳥馬拉松重複"
-  },
-  "c-tour-a375fe2d36d7": {
-    "category": "festival",
-    "note": "音樂祭"
-  },
-  "c-tour-a38559af1fd0": {
-    "category": "mall",
-    "note": "商圈購物優惠檔期，改百貨購物"
-  },
-  "c-tour-a6c793f058f6": {
-    "hidden": true,
-    "note": "住宿補助優惠方案，非活動"
-  },
-  "c-tour-aaadb2df522c": {
-    "category": "outdoor",
-    "note": "分梯次戶外導覽"
-  },
-  "c-tour-ac31603f2a3e": {
-    "hidden": true,
-    "note": "與 c-tour-48bf9d7a8cbd 草嶺古道芒花季重複"
-  },
-  "c-tour-b17b3c327581": {
-    "hidden": true,
-    "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-b212973a6921": {
-    "hidden": true,
-    "note": "與 仙境西拉雅 環騎5COOL 重複"
-  },
-  "c-tour-b44a97980d1c": {
-    "note": "原場館欄為活動名稱；主場地為板橋新北市政府市民廣場",
-    "venue": "新北市政府市民廣場"
-  },
-  "c-tour-b913004ca9a7": {
-    "hidden": true,
-    "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-bb74d709a421": {
-    "note": "原標題為交通管制公告，改用活動名稱",
-    "title": "彰化驛站童學會"
-  },
-  "c-tour-bc6de4d21e61": {
-    "category": "outdoor",
-    "note": "沙灘音樂野餐與運動活動為主"
-  },
-  "c-tour-be6201764375": {
-    "note": "府中路15號即府中15",
-    "venue": "府中15新北市動畫故事館"
-  },
-  "c-tour-c11ae26db447": {
-    "note": "venue 原含地段號",
-    "venue": "桃園市客家文化館"
-  },
-  "c-tour-c39a8a5aa121": {
-    "category": "exhibit",
-    "note": "陶瓷雕塑聯展，應為展覽"
-  },
-  "c-tour-c3f2eb641657": {
-    "category": "outdoor",
-    "note": "馬拉松"
-  },
-  "c-tour-c78420768feb": {
-    "category": "exhibit",
-    "note": "光影裝置展"
-  },
-  "c-tour-c842ced7e828": {
-    "hidden": true,
-    "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-c9e9643b7c98": {
-    "category": "outdoor",
-    "note": "碧潭戶外地景裝置展"
-  },
-  "c-tour-d5538f68562d": {
-    "category": "festival",
-    "note": "音樂節"
-  },
-  "c-tour-d58fec62b3d7": {
-    "category": "outdoor",
-    "note": "健行活動"
-  },
-  "c-tour-d65ac9ef0d3d": {
-    "category": "festival",
-    "note": "溫泉季"
-  },
-  "c-tour-d976016a6bc0": {
-    "note": "補全場地名稱",
-    "venue": "臺東國際地標"
-  },
-  "c-tour-d99e0df3885f": {
-    "hidden": true,
-    "note": "租稅宣導活動"
-  },
-  "c-tour-d9d4e2826b01": {
-    "hidden": true,
-    "note": "與 events 人工查證資料重複（高雄聖誕生活節）"
-  },
-  "c-tour-daa9df0e3699": {
-    "category": "festival",
-    "note": "咖啡節"
-  },
-  "c-tour-db17e4c52af7": {
-    "hidden": true,
-    "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-de9f99983a24": {
-    "category": "exhibit",
-    "note": "水彩藝術展為展覽"
-  },
-  "c-tour-dfd285829d8f": {
-    "hidden": true,
-    "note": "與 events 人工查證資料重複（二水國際跑水節）"
-  },
-  "c-tour-e251cd21266e": {
-    "note": "中山路599號為日月潭向山遊客中心",
-    "venue": "向山遊客中心"
-  },
-  "c-tour-e5b15e32db60": {
-    "hidden": true,
-    "note": "線上人格測驗行銷活動，非現場活動"
-  },
-  "c-tour-e6f6eb2cf7bc": {
-    "category": "outdoor",
-    "note": "路跑"
-  },
-  "c-tour-e7f48d4ed9ee": {
-    "category": "outdoor",
-    "note": "花彩節為花田賞花，改戶外"
-  },
-  "c-tour-ebb0de79ecde": {
-    "category": "exhibit",
-    "note": "美展屬展覽"
-  },
-  "c-tour-ee5f45a1ce70": {
-    "category": "outdoor",
-    "note": "馬拉松"
-  },
-  "c-tour-eed4c2617bb6": {
-    "category": "exhibit",
-    "note": "城市展為展覽"
-  },
-  "c-tour-eeea6b9fe14e": {
-    "category": "outdoor",
-    "note": "馬拉松"
-  },
-  "c-tour-f0920412ed1c": {
-    "category": "outdoor",
-    "note": "馬拉松"
-  },
-  "c-tour-f3f2283be3c3": {
-    "category": "festival",
-    "note": "萬聖親子活動，非市集"
-  },
-  "c-tour-f6f55b7e3e20": {
-    "hidden": true,
-    "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
-  },
-  "c-tour-f71a68464c16": {
-    "category": "outdoor",
-    "note": "超級馬拉松路跑，歸戶外"
-  },
-  "c-tour-f8c6959611b7": {
-    "hidden": true,
-    "note": "與 events 人工查證資料重複（臺中爵士音樂節）"
-  },
-  "c-tour-fa6f8efd3cd4": {
-    "category": "festival",
-    "note": "音樂祭，改節慶"
-  },
-  "c-tour-fc3f3399d88e": {
-    "hidden": true,
-    "note": "租稅宣導活動"
-  },
-  "c-tour-fd7ed90fdec7": {
-    "hidden": true,
-    "note": "與 events 人工查證資料重複（ITF台灣國際旅展）"
-  },
-  "c-tour-fd8bab6dfc43": {
-    "hidden": true,
-    "note": "與 events 人工查證資料重複（日月潭花火音樂嘉年華）"
-  },
-  "c-tour-fe3bab79d108": {
-    "category": "festival",
-    "note": "耶誕元旦系列活動，非展覽；場館正式名稱",
-    "venue": "新北市立黃金博物館"
-  },
-  "c-tour-fff8a94b2171": {
-    "category": "market",
-    "note": "農產推廣市集，非百貨檔期"
-  }
+    "venue": "福華國際文教會館卓越堂"
+   }
+  ],
+  "note": "第三場地補鄉鎮：新生南路三段30號位於大安區"
+ },
+ "c-moc-b343cd7bff39": {
+  "note": "新竹市大學路1001號屬東區",
+  "town": "東區"
+ },
+ "c-moc-b479e92ea1f0": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-b8b41cd63f52": {
+  "category": "festival",
+  "note": "演藝廳音樂演出，非戶外"
+ },
+ "c-moc-b9bb75398f77": {
+  "hidden": true,
+  "note": "節目取消"
+ },
+ "c-moc-ba5eb9af7ca3": {
+  "hidden": true,
+  "note": "阿卡貝拉比賽，比照歌唱比賽隱藏"
+ },
+ "c-moc-bb7fe0313e76": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-bfb421eb9e19": {
+  "hidden": true,
+  "note": "小提琴大師班（課程），非逛玩活動"
+ },
+ "c-moc-bfbe77b7acc2": {
+  "hidden": true,
+  "note": "龍崎光節票券商品，活動本身另有一筆"
+ },
+ "c-moc-c223ff75fe77": {
+  "hidden": true,
+  "note": "兒童音樂課程，非逛玩活動"
+ },
+ "c-moc-c24baf2dbd13": {
+  "category": "festival",
+  "note": "音樂會，非百貨檔期"
+ },
+ "c-moc-c24e5d789f70": {
+  "category": "festival",
+  "note": "室內兒童動畫放映，非戶外"
+ },
+ "c-moc-c25ce8db3297": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-c3c1dde2787d": {
+  "address": "南投縣埔里鎮中台路2號",
+  "note": "中台世界博物館建館十週年特展",
+  "venue": "中台世界博物館"
+ },
+ "c-moc-c53d171a31bb": {
+  "note": "新竹市大學路1001號屬東區",
+  "town": "東區"
+ },
+ "c-moc-c8a6f7aed26c": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-d0ae217d446b": {
+  "note": "場地依標題補正",
+  "venue": "下莊社區活動中心"
+ },
+ "c-moc-d15606259ddf": {
+  "hidden": true,
+  "note": "圖書館主題書展，非外出活動"
+ },
+ "c-moc-d446f60d8610": {
+  "category": "festival",
+  "note": "兒童劇場演出"
+ },
+ "c-moc-d6c846ae4566": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-d6d553f1071d": {
+  "category": "festival",
+  "note": "演藝廳劇場演出"
+ },
+ "c-moc-d71076d2f41d": {
+  "note": "大學路1001號，陽明交大光復校區",
+  "town": "東區"
+ },
+ "c-moc-ddf9767e3862": {
+  "category": "festival",
+  "note": "國樂團音樂會，非百貨"
+ },
+ "c-moc-de18b3fd0886": {
+  "note": "南海路47號",
+  "town": "中正區",
+  "venue": "國立臺灣藝術教育館 第1、2展覽廳"
+ },
+ "c-moc-e47a9c62e68d": {
+  "note": "主辦為長興美術館，場地欄原只有行政區",
+  "venue": "長興美術館"
+ },
+ "c-moc-e4fd81dfe215": {
+  "category": "festival",
+  "note": "兒童音樂會"
+ },
+ "c-moc-e55f22b0587c": {
+  "hidden": true,
+  "note": "排練室成果發表會，屬教學成果"
+ },
+ "c-moc-e7f6b09f7d82": {
+  "hidden": true,
+  "note": "主辦標示取消演出"
+ },
+ "c-moc-ec84eb1ea5f5": {
+  "hidden": true,
+  "note": "標題註明節目取消"
+ },
+ "c-moc-ecea67f2a0d0": {
+  "category": "festival",
+  "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-ef7be933ca7a": {
+  "hidden": true,
+  "note": "音樂大師課，課程"
+ },
+ "c-moc-f66062342c30": {
+  "hidden": true,
+  "note": "圖書館主題書展，非外出活動"
+ },
+ "c-moc-fd7b9419f896": {
+  "hidden": true,
+  "note": "與觀光署「穿越幻境 VR特展」重複（府中15）"
+ },
+ "c-moc-ff2612a37724": {
+  "category": "festival",
+  "note": "親子音樂會，屬表演非戶外"
+ },
+ "c-moc-ff3fafe70375": {
+  "category": "festival",
+  "note": "親子音樂劇，室內演出"
+ },
+ "c-tour-00d7ef46f797": {
+  "hidden": true,
+  "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-02e080e4ee7f": {
+  "note": "場館正式名稱",
+  "venue": "新北市民廣場"
+ },
+ "c-tour-05284b42e45c": {
+  "category": "outdoor",
+  "note": "賞櫻花季屬戶外"
+ },
+ "c-tour-0ac69668e942": {
+  "hidden": true,
+  "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-0c13959f3431": {
+  "hidden": true,
+  "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-0dea1df7417d": {
+  "hidden": true,
+  "note": "與 events 人工查證資料重複（桃園萬聖城）"
+ },
+ "c-tour-0e778d261476": {
+  "category": "exhibit",
+  "note": "攝影展"
+ },
+ "c-tour-0ea8df1cb720": {
+  "hidden": true,
+  "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-0fe00380f671": {
+  "category": "festival",
+  "note": "跨年晚會屬節慶表演"
+ },
+ "c-tour-102fa01b3030": {
+  "address": "臺南市中西區河樂廣場",
+  "note": "原 venue 為活動名；依媒體整理主場地為河樂廣場（另有新營文化中心燈區）",
+  "venue": "河樂廣場"
+ },
+ "c-tour-106adfa7c124": {
+  "category": "outdoor",
+  "note": "健走活動"
+ },
+ "c-tour-1269c024d6be": {
+  "hidden": true,
+  "note": "住宿抽獎促銷，非活動"
+ },
+ "c-tour-13b09392a91f": {
+  "category": "outdoor",
+  "note": "在地達人帶路小旅行，非市集"
+ },
+ "c-tour-13e4af86180f": {
+  "hidden": true,
+  "note": "與 c-tour-e251cd21266e 同一活動（日月潭 Bikeday）重複"
+ },
+ "c-tour-13efc542dabf": {
+  "hidden": true,
+  "note": "已於 2026-10-08 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-150eeedc97f1": {
+  "address": "桃園市大溪區大溪老街",
+  "note": "原 venue 為活動名；活動分散大溪各地，以老街為主",
+  "venue": "大溪老街"
+ },
+ "c-tour-167d22e01688": {
+  "hidden": true,
+  "note": "與 events 人工查證資料重複（山谷燈光節）"
+ },
+ "c-tour-18ce4e5d7e6e": {
+  "hidden": true,
+  "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-1a9c9618c5e2": {
+  "category": "outdoor",
+  "note": "遊程活動"
+ },
+ "c-tour-1c26598c4db0": {
+  "category": "festival",
+  "note": "音樂節"
+ },
+ "c-tour-1d64c2d6dc48": {
+  "hidden": true,
+  "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-1d7fe0ead092": {
+  "category": "outdoor",
+  "note": "路跑活動"
+ },
+ "c-tour-2318f01ae062": {
+  "category": "festival",
+  "note": "國慶場外活動"
+ },
+ "c-tour-2410118f36f1": {
+  "hidden": true,
+  "note": "與 events 2026-hualien-hot-spring-festival 重複"
+ },
+ "c-tour-2520844388ab": {
+  "note": "媒體報導演唱會在市民廣場（板橋）；原 venue 為活動名、鄉鎮誤為萬里區",
+  "town": "板橋區",
+  "venue": "新北市政府市民廣場"
+ },
+ "c-tour-2589840c98b5": {
+  "hidden": true,
+  "note": "原文地點尚未確定，無法前往"
+ },
+ "c-tour-26f777a6784a": {
+  "category": "exhibit",
+  "note": "遊艇展為展覽"
+ },
+ "c-tour-29eac578df74": {
+  "hidden": true,
+  "note": "幼兒園運動會，非一般民眾去逛的活動"
+ },
+ "c-tour-2b8be9d15849": {
+  "hidden": true,
+  "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-2d14e643ab9c": {
+  "hidden": true,
+  "note": "與 c-tour-f44fd710d106 新社花海暨臺中國際花毯節重複"
+ },
+ "c-tour-2f1829816dcf": {
+  "hidden": true,
+  "note": "與 events 人工查證資料重複（池上秋收稻穗藝術節）"
+ },
+ "c-tour-30657e0b81c7": {
+  "category": "exhibit",
+  "note": "設計展"
+ },
+ "c-tour-311dda14234b": {
+  "hidden": true,
+  "note": "與 events 人工查證資料重複（興創村市集）"
+ },
+ "c-tour-34eb375cc54a": {
+  "hidden": true,
+  "note": "與 2026-2027茂林雙年賞蝶季 重複"
+ },
+ "c-tour-3822a744dd01": {
+  "note": "原標題為交通管制公告",
+  "title": "2026焢八焢焢-堡圳焢窯暨健行逍遙遊"
+ },
+ "c-tour-3b3dbb770442": {
+  "hidden": true,
+  "note": "與 events 人工查證資料重複（福隆沙雕藝術季）"
+ },
+ "c-tour-3c4efe6d808f": {
+  "category": "festival",
+  "note": "萬聖節慶活動"
+ },
+ "c-tour-3e88081e56db": {
+  "hidden": true,
+  "note": "與 events 人工查證資料重複（高雄萬聖節）"
+ },
+ "c-tour-40ddd7b665dc": {
+  "category": "festival",
+  "note": "農產節慶，非展覽"
+ },
+ "c-tour-4264b3a06c7a": {
+  "category": "outdoor",
+  "note": "草地野餐尋寶親子活動"
+ },
+ "c-tour-4384f15c5bad": {
+  "hidden": true,
+  "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-43aa463f8f01": {
+  "category": "festival",
+  "note": "廟宇文化祭"
+ },
+ "c-tour-4908a67f6bcf": {
+  "hidden": true,
+  "note": "志工表揚典禮，非去逛去玩的活動"
+ },
+ "c-tour-4b93d7969f94": {
+  "hidden": true,
+  "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-4ba42c316345": {
+  "hidden": true,
+  "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-4c38676e5043": {
+  "category": "exhibit",
+  "hidden": true,
+  "note": "與 events 人工查證資料重複（ITF台灣國際旅展）",
+  "venue": "南港展覽館1館"
+ },
+ "c-tour-51234ae1373c": {
+  "category": "festival",
+  "note": "音樂演出活動，非市集"
+ },
+ "c-tour-54caf70be19d": {
+  "hidden": true,
+  "note": "與 極點慢旅-極西點國聖港燈塔 重複"
+ },
+ "c-tour-54d92aa5cd17": {
+  "hidden": true,
+  "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-5779a496d9cf": {
+  "category": "festival",
+  "note": "溫泉燈花季為燈節，屬節慶"
+ },
+ "c-tour-5906556846a4": {
+  "category": "festival",
+  "note": "文化節活動"
+ },
+ "c-tour-5a2cabb94ba8": {
+  "category": "outdoor",
+  "note": "城市攝影活動"
+ },
+ "c-tour-5a72dfa662f3": {
+  "category": "exhibit",
+  "note": "光環境創意展為展覽"
+ },
+ "c-tour-5abf30f62acc": {
+  "category": "festival",
+  "note": "燈節屬節慶"
+ },
+ "c-tour-5be2c107e223": {
+  "category": "outdoor",
+  "note": "路跑"
+ },
+ "c-tour-605082b87489": {
+  "hidden": true,
+  "note": "已於 2026-10-08 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-63a19f86d081": {
+  "category": "exhibit",
+  "hidden": true,
+  "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-6a8136b65994": {
+  "category": "festival",
+  "note": "木雕藝術節"
+ },
+ "c-tour-6b0489fe2147": {
+  "note": "venue 原為地址，環島北路一段66號即金門縣文化局",
+  "venue": "金門縣文化局"
+ },
+ "c-tour-6c76bbc8cba4": {
+  "hidden": true,
+  "note": "集章優惠方案，非實體活動"
+ },
+ "c-tour-6f1e8aafab83": {
+  "hidden": true,
+  "note": "日期未定（預計11-12月）"
+ },
+ "c-tour-6f2b9808cdae": {
+  "category": "festival",
+  "note": "熱氣球活動，非市集"
+ },
+ "c-tour-6fed0ad4c711": {
+  "note": "主展區為舊台中火車站、綠川、柳川",
+  "venue": "舊臺中火車站"
+ },
+ "c-tour-6fede253b7bd": {
+  "hidden": true,
+  "note": "名人書坊系列講座，屬講座非出遊活動（12/12）"
+ },
+ "c-tour-70c068675528": {
+  "category": "outdoor",
+  "note": "馬拉松"
+ },
+ "c-tour-75ef3611449e": {
+  "hidden": true,
+  "note": "已於 2026-10-05 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-78f6c4daf032": {
+  "hidden": true,
+  "note": "全民運動會為運動競賽，非一般休閒活動"
+ },
+ "c-tour-7ab38db97d36": {
+  "category": "exhibit",
+  "note": "書展屬展覽",
+  "subtype": "書展"
+ },
+ "c-tour-7c205c478e70": {
+  "category": "outdoor",
+  "hidden": true,
+  "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-7e44b323fc37": {
+  "category": "festival",
+  "note": "科學節系列活動"
+ },
+ "c-tour-81b6952f0768": {
+  "category": "outdoor",
+  "note": "馬拉松賽事，戶外運動"
+ },
+ "c-tour-830a2f05a6b0": {
+  "hidden": true,
+  "note": "與 events 人工查證資料重複（新北耶誕市集x電競）"
+ },
+ "c-tour-85a87734bdc8": {
+  "hidden": true,
+  "note": "客家歌唱比賽徵選"
+ },
+ "c-tour-884063762dcc": {
+  "hidden": true,
+  "note": "已於 2026-10-06 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-8846812f6b2d": {
+  "category": "outdoor",
+  "note": "路跑活動"
+ },
+ "c-tour-890956a51b1b": {
+  "hidden": true,
+  "note": "福隆沙雕季系列活動，與主活動重複"
+ },
+ "c-tour-8a6e3129f2d8": {
+  "hidden": true,
+  "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-8af96a1e5120": {
+  "hidden": true,
+  "note": "與 2026山谷音樂會（銅門）重複"
+ },
+ "c-tour-8b101fc2b4cd": {
+  "hidden": true,
+  "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-909516afc272": {
+  "hidden": true,
+  "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-90a96c5c32f1": {
+  "hidden": true,
+  "note": "與 events 人工查證資料重複（府中奇幻城）"
+ },
+ "c-tour-9329a22e180a": {
+  "hidden": true,
+  "note": "商家優惠方案（全區），非實體活動"
+ },
+ "c-tour-93cc98104b50": {
+  "category": "outdoor",
+  "note": "北橫接駁集點旅遊活動"
+ },
+ "c-tour-94f40c79c7fb": {
+  "category": "festival",
+  "note": "熱氣球活動，非市集"
+ },
+ "c-tour-95a5b0b2e600": {
+  "category": "outdoor",
+  "note": "路跑"
+ },
+ "c-tour-975f2f5dc0e8": {
+  "category": "outdoor",
+  "note": "北橫集點旅遊活動"
+ },
+ "c-tour-985654cd65cc": {
+  "hidden": true,
+  "note": "手作課程，非去逛去玩的活動"
+ },
+ "c-tour-98d956ab8cef": {
+  "category": "outdoor",
+  "note": "達人帶路導覽遊程，非市集"
+ },
+ "c-tour-9a111fbd8b21": {
+  "hidden": true,
+  "note": "駐縣藝術家成果分享會，屬講座型（12/12）"
+ },
+ "c-tour-9a69af045588": {
+  "hidden": true,
+  "note": "住宿抽獎優惠方案，非活動"
+ },
+ "c-tour-9aa5bdad943c": {
+  "category": "exhibit",
+  "hidden": true,
+  "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-9d02e01337f9": {
+  "hidden": true,
+  "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-9d385f8f7e36": {
+  "note": "環島北路一段66號為金門縣文化局",
+  "venue": "金門縣文化局"
+ },
+ "c-tour-9daaff69b645": {
+  "hidden": true,
+  "note": "與 events 人工查證資料重複（山谷燈光節）"
+ },
+ "c-tour-9f3a788a5df3": {
+  "hidden": true,
+  "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-a016785856e7": {
+  "hidden": true,
+  "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-a080f252355c": {
+  "hidden": true,
+  "note": "已於 2026-10-06 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-a25fd95ca3a0": {
+  "hidden": true,
+  "note": "與 c-tour-d210ecc63431 臺灣國際觀鳥馬拉松重複"
+ },
+ "c-tour-a375fe2d36d7": {
+  "category": "festival",
+  "note": "音樂祭"
+ },
+ "c-tour-a38559af1fd0": {
+  "category": "mall",
+  "note": "商圈購物優惠檔期，改百貨購物"
+ },
+ "c-tour-a6c793f058f6": {
+  "hidden": true,
+  "note": "住宿補助優惠方案，非活動"
+ },
+ "c-tour-aaadb2df522c": {
+  "category": "outdoor",
+  "note": "分梯次戶外導覽"
+ },
+ "c-tour-ac31603f2a3e": {
+  "hidden": true,
+  "note": "與 c-tour-48bf9d7a8cbd 草嶺古道芒花季重複"
+ },
+ "c-tour-b17b3c327581": {
+  "hidden": true,
+  "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-b212973a6921": {
+  "hidden": true,
+  "note": "與 仙境西拉雅 環騎5COOL 重複"
+ },
+ "c-tour-b44a97980d1c": {
+  "note": "原場館欄為活動名稱；主場地為板橋新北市政府市民廣場",
+  "venue": "新北市政府市民廣場"
+ },
+ "c-tour-b913004ca9a7": {
+  "hidden": true,
+  "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-bb74d709a421": {
+  "note": "原標題為交通管制公告，改用活動名稱",
+  "title": "彰化驛站童學會"
+ },
+ "c-tour-bc6de4d21e61": {
+  "category": "outdoor",
+  "note": "沙灘音樂野餐與運動活動為主"
+ },
+ "c-tour-be6201764375": {
+  "note": "府中路15號即府中15",
+  "venue": "府中15新北市動畫故事館"
+ },
+ "c-tour-c11ae26db447": {
+  "note": "venue 原含地段號",
+  "venue": "桃園市客家文化館"
+ },
+ "c-tour-c39a8a5aa121": {
+  "category": "exhibit",
+  "note": "陶瓷雕塑聯展，應為展覽"
+ },
+ "c-tour-c3f2eb641657": {
+  "category": "outdoor",
+  "note": "馬拉松"
+ },
+ "c-tour-c78420768feb": {
+  "category": "exhibit",
+  "note": "光影裝置展"
+ },
+ "c-tour-c842ced7e828": {
+  "hidden": true,
+  "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-c9e9643b7c98": {
+  "category": "outdoor",
+  "note": "碧潭戶外地景裝置展"
+ },
+ "c-tour-d5538f68562d": {
+  "category": "festival",
+  "note": "音樂節"
+ },
+ "c-tour-d58fec62b3d7": {
+  "category": "outdoor",
+  "note": "健行活動"
+ },
+ "c-tour-d65ac9ef0d3d": {
+  "category": "festival",
+  "note": "溫泉季"
+ },
+ "c-tour-d976016a6bc0": {
+  "note": "補全場地名稱",
+  "venue": "臺東國際地標"
+ },
+ "c-tour-d99e0df3885f": {
+  "hidden": true,
+  "note": "租稅宣導活動"
+ },
+ "c-tour-d9d4e2826b01": {
+  "hidden": true,
+  "note": "與 events 人工查證資料重複（高雄聖誕生活節）"
+ },
+ "c-tour-daa9df0e3699": {
+  "category": "festival",
+  "note": "咖啡節"
+ },
+ "c-tour-db17e4c52af7": {
+  "hidden": true,
+  "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-de9f99983a24": {
+  "category": "exhibit",
+  "note": "水彩藝術展為展覽"
+ },
+ "c-tour-dfd285829d8f": {
+  "hidden": true,
+  "note": "與 events 人工查證資料重複（二水國際跑水節）"
+ },
+ "c-tour-e251cd21266e": {
+  "note": "中山路599號為日月潭向山遊客中心",
+  "venue": "向山遊客中心"
+ },
+ "c-tour-e5b15e32db60": {
+  "hidden": true,
+  "note": "線上人格測驗行銷活動，非現場活動"
+ },
+ "c-tour-e6f6eb2cf7bc": {
+  "category": "outdoor",
+  "note": "路跑"
+ },
+ "c-tour-e7f48d4ed9ee": {
+  "category": "outdoor",
+  "note": "花彩節為花田賞花，改戶外"
+ },
+ "c-tour-ebb0de79ecde": {
+  "category": "exhibit",
+  "note": "美展屬展覽"
+ },
+ "c-tour-ee5f45a1ce70": {
+  "category": "outdoor",
+  "note": "馬拉松"
+ },
+ "c-tour-eed4c2617bb6": {
+  "category": "exhibit",
+  "note": "城市展為展覽"
+ },
+ "c-tour-eeea6b9fe14e": {
+  "category": "outdoor",
+  "note": "馬拉松"
+ },
+ "c-tour-f0920412ed1c": {
+  "category": "outdoor",
+  "note": "馬拉松"
+ },
+ "c-tour-f3f2283be3c3": {
+  "category": "festival",
+  "note": "萬聖親子活動，非市集"
+ },
+ "c-tour-f6f55b7e3e20": {
+  "hidden": true,
+  "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-f71a68464c16": {
+  "category": "outdoor",
+  "note": "超級馬拉松路跑，歸戶外"
+ },
+ "c-tour-f8c6959611b7": {
+  "hidden": true,
+  "note": "與 events 人工查證資料重複（臺中爵士音樂節）"
+ },
+ "c-tour-fa6f8efd3cd4": {
+  "category": "festival",
+  "note": "音樂祭，改節慶"
+ },
+ "c-tour-fc3f3399d88e": {
+  "hidden": true,
+  "note": "租稅宣導活動"
+ },
+ "c-tour-fd7ed90fdec7": {
+  "hidden": true,
+  "note": "與 events 人工查證資料重複（ITF台灣國際旅展）"
+ },
+ "c-tour-fd8bab6dfc43": {
+  "hidden": true,
+  "note": "與 events 人工查證資料重複（日月潭花火音樂嘉年華）"
+ },
+ "c-tour-fe3bab79d108": {
+  "category": "festival",
+  "note": "耶誕元旦系列活動，非展覽；場館正式名稱",
+  "venue": "新北市立黃金博物館"
+ },
+ "c-tour-fff8a94b2171": {
+  "category": "market",
+  "note": "農產推廣市集，非百貨檔期"
+ }
 }
