@@ -292,6 +292,10 @@
   "hidden": true,
   "note": "圖書館主題書展，非外出活動"
  },
+ "c-moc-15958cb2497b": {
+  "note": "南海路47號為國立臺灣藝術教育館，位於中正區",
+  "town": "中正區"
+ },
  "c-moc-1d172a1bc77a": {
   "category": "festival",
   "note": "兒童劇場／親子演出，屬表演"
@@ -630,6 +634,10 @@
   ],
   "note": "第三場地補鄉鎮：新生南路三段30號位於大安區"
  },
+ "c-moc-b2da156638c2": {
+  "note": "南海路47號為國立臺灣藝術教育館，位於中正區",
+  "town": "中正區"
+ },
  "c-moc-b343cd7bff39": {
   "note": "新竹市大學路1001號屬東區",
   "town": "東區"
@@ -645,6 +653,10 @@
  "c-moc-b9bb75398f77": {
   "hidden": true,
   "note": "節目取消"
+ },
+ "c-moc-ba248d6b6943": {
+  "note": "南海路47號為國立臺灣藝術教育館，位於中正區",
+  "town": "中正區"
  },
  "c-moc-ba5eb9af7ca3": {
   "hidden": true,
@@ -740,6 +752,10 @@
   "hidden": true,
   "note": "主辦標示取消演出"
  },
+ "c-moc-eaface16b3b5": {
+  "note": "南海路47號為國立臺灣藝術教育館，位於中正區",
+  "town": "中正區"
+ },
  "c-moc-ec84eb1ea5f5": {
   "hidden": true,
   "note": "標題註明節目取消"
@@ -759,6 +775,10 @@
  "c-moc-fd7b9419f896": {
   "hidden": true,
   "note": "與觀光署「穿越幻境 VR特展」重複（府中15）"
+ },
+ "c-moc-ff1fb419a416": {
+  "note": "南海路47號為國立臺灣藝術教育館，位於中正區",
+  "town": "中正區"
  },
  "c-moc-ff2612a37724": {
   "category": "festival",

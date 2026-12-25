@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-24",
+ "generated_at": "2026-12-25",
  "meta": {
-  "added": 2,
-  "last_checked_at": "2026-12-24T10:55:00+08:00",
-  "next_focus": "週五查高雄市／屏東縣／澎湖縣；青埔外星人市集、苗栗陶藝術節、台茂聖誕市集、四重溪溫泉季、宜蘭溫泉季複查；日月潭 2027 跨年官方公告；2027 年 1 月百貨新春檔期與滿額禮；大新竹跨年官方卡司；嘉義 KBS OPEN 高爾夫嘉年華（1/22-24）是否適合收錄。",
-  "removed": 0,
-  "summary": "GitHub Actions 爬蟲 12/24 09:39 產出：觀光署 77、文化部 42、Accupass 28 筆皆 ok。離線重套修正檔後 124 筆，已上傳並刪除舊檔；無鄉鎮空白、無需新修正。無投稿。無過期需刪。週四查嘉南：新增森之市台南場「森誕小村」（水交社 12/24-27 免費）、龍崎光節空山祭（12/19-2/14，週四至週日）；台南聖誕燈節已在爬蟲。2026台南甜點節（1/17-18）查證為今年 1 月已辦，未收。複查：雄嗨趴補 FLOW 等卡司、台南跨年補時間 18:00-24:30、台南耶誕演唱會補時間、台中跨年補 1/1 00:00 煙火、雲林 Holy High 日期如期；青埔外星人市集、苗栗陶藝術節仍查無新消息。日月潭 2027 跨年仍未見官方公告。2027 百貨新春滿額禮仍未公布。無颱風警報。12/25-27 行憲紀念日三天連假。",
-  "updated": 5
+  "added": 4,
+  "last_checked_at": "2026-12-25T11:10:00+08:00",
+  "next_focus": "週六查宜花東金馬；澎湖 2027 跨年官方公告；日月潭 2027 跨年官方公告；2027 年 1 月百貨新春檔期與滿額禮；大新竹跨年官方卡司；宜蘭溫泉季、馬祖北竿元旦迎晨曦複查；嘉義 KBS OPEN 高爾夫嘉年華（1/22-24）是否適合收錄。",
+  "removed": 1,
+  "summary": "GitHub Actions 爬蟲 12/25 09:32 產出：觀光署 77、文化部 46、Accupass 31 筆皆 ok，離線重套修正檔後 130 筆，已上傳並刪除舊檔。修正 5 筆：國立臺灣藝術教育館（南海路47號）展覽補鄉鎮中正區。無投稿。刪除過期：台南搖滾耶誕演唱會（12/24）。週五查高屏澎：新增屏花漾市集聖誕場（12/25-27）、新春場（1/29-31）、櫻花場（2/26-28），另補臺南二空光影聖誕市集（12/25-27）。高雄聖誕生活節、高流聖誕趴、雄嗨趴已在資料中。澎湖 2027 跨年仍未見官方公告。複查：台茂聖誕市集 12/26-27 如期、劍湖山補 23:54 起 888 秒煙火、阿里山日出音樂會補現場售票、四重溪補下一檔市集 1/9-10；苗栗陶藝術節、青埔外星人市集仍查無新消息。2027 百貨新春滿額禮與漢神／大立元旦檔期仍未公布。無颱風警報。",
+  "updated": 8
  },
  "events": [
   {
@@ -457,10 +457,10 @@
     "親子"
    ],
    "ticket": "paid",
-   "time_text": "12/31 遊樂設施延長營運至 22:00",
+   "time_text": "12/31 遊樂設施 10:30-22:00；跨年大秀 23:54 起 888 秒",
    "tips": "資料來自媒體整理之搜尋摘要，票價與時間出發前請再確認。",
    "title": "2027 劍湖山跨年",
-   "verified_on": "2026-12-18",
+   "verified_on": "2026-12-25",
    "id": "2026-jianhushan-new-year"
   },
   {
@@ -648,7 +648,7 @@
    "time_text": "1/1 00:00 施放 300 秒煙火",
    "tips": "各來源開場時間不一（19:00 或 20:00）；資料來自搜尋摘要，出發前請再確認。",
    "title": "六福村樂園跨年YA!派對",
-   "verified_on": "2026-12-18",
+   "verified_on": "2026-12-25",
    "id": "2026-leofoo-new-year"
   },
   {
@@ -799,6 +799,42 @@
    "category": "market",
    "end_date": "2026-12-27",
    "highlights": [
+    "特色美食、飾品、陶藝木作、DIY 手作攤商",
+    "聖誕老公公氣模、薑餅屋佈置、打卡牆",
+    "投影互動與燈光音樂結合的光雕秀"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "臺南市仁德區保仁路20號",
+     "county": "臺南市",
+     "town": "仁德區",
+     "venue": "二空新村"
+    }
+   ],
+   "source_name": "cpok（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://cpok.tw/74856",
+   "start_date": "2026-12-25",
+   "subtype": "聖誕市集",
+   "summary": "仁德二空新村眷村裡的聖誕市集，有美食、手作攤位和光雕投影秀。",
+   "tags": [
+    "美食",
+    "手作",
+    "拍照",
+    "親子"
+   ],
+   "ticket": "unknown",
+   "time_text": "14:00-20:00",
+   "tips": "資料只見活動整理網站的搜尋摘要，未見主辦公告；出發前請再確認。",
+   "title": "二空光影聖誕市集",
+   "verified_on": "2026-12-25",
+   "id": "2026-market-ershuang-christmas"
+  },
+  {
+   "category": "market",
+   "end_date": "2026-12-27",
+   "highlights": [
     "35 個以上文創手作、選物與甜點品牌",
     "聖誕樹與打卡點",
     "DIY 體驗與街頭表演"
@@ -876,6 +912,41 @@
    "category": "market",
    "end_date": "2026-12-27",
    "highlights": [
+    "約百攤特色品牌",
+    "12 月至 2 月連辦聖誕、新春、櫻花三場主題市集"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "",
+     "county": "屏東縣",
+     "town": "屏東市",
+     "venue": "萬倉街旁臺鐵橋下廊道（貓洞）"
+    }
+   ],
+   "organizer": "屏東縣政府",
+   "source_name": "yam 天空部落（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://travel.yam.com/post/2607",
+   "start_date": "2026-12-25",
+   "subtype": "文創市集",
+   "summary": "屏東市萬倉街鐵道橋下的品牌市集，聖誕主題場連辦三天，約百攤。",
+   "tags": [
+    "文創",
+    "美食",
+    "拍照"
+   ],
+   "ticket": "unknown",
+   "time_text": "晚上 9 點收攤（開始時間未見）",
+   "tips": "建議搭火車到屏東站或停在臺鐵周邊步行前往；各來源日期不一（另有報導寫 12/26-28，疑為去年場次），出發前請再確認。",
+   "title": "屏花漾市集 聖誕主題場",
+   "verified_on": "2026-12-25",
+   "id": "2026-market-pinghuayang-christmas"
+  },
+  {
+   "category": "market",
+   "end_date": "2026-12-27",
+   "highlights": [
     "聖誕主題攤位",
     "週末限定，共 5 檔",
     "中午到晚上 8 點"
@@ -903,9 +974,9 @@
    ],
    "ticket": "unknown",
    "time_text": "11/21-22、11/28-29、12/5-6、12/19-20、12/25-27，12:00-20:00",
-   "tips": "資訊僅見市集整理網站；12/15 複查仍查無主辦或場館公告，場地與日期出發前請再確認。",
+   "tips": "資訊僅見市集整理網站；12/25 複查仍查無主辦或場館公告，場地與日期出發前請再確認。",
    "title": "青埔聖誕不斷電 Christmas Market 外星人市集",
-   "verified_on": "2026-12-15",
+   "verified_on": "2026-12-25",
    "id": "2026-market-qingpu-christmas-alien"
   },
   {
@@ -928,9 +999,9 @@
    ],
    "organizer": "台茂購物中心",
    "price": "免費入場",
-   "source_name": "cpok（搜尋摘要）",
+   "source_name": "yam 天空部落（搜尋摘要）",
    "source_type": "aggregator",
-   "source_url": "https://cpok.tw/74922",
+   "source_url": "https://travel.yam.com/article/141758",
    "start_date": "2026-12-26",
    "subtype": "聖誕市集",
    "summary": "台茂戶外公園聖誕市集，約 30 家攤商，有美食、飲料、點心與文創商品。",
@@ -940,9 +1011,9 @@
     "親子"
    ],
    "ticket": "free",
-   "tips": "台茂聖誕跨年慶 11/26-2027/1/3 含戶外市集，12/26-27 市集場次本次未再查到新來源；煙火場次未確認，出發前請再確認。",
+   "tips": "12/25 複查：媒體報導仍為 12/26-27 戶外公園約 30 家攤商；未見台茂官網公告，出發前請再確認。",
    "title": "台茂購物中心聖誕市集",
-   "verified_on": "2026-12-17",
+   "verified_on": "2026-12-25",
    "id": "2026-market-taimall-christmas"
   },
   {
@@ -975,9 +1046,9 @@
     "客家"
    ],
    "ticket": "unknown",
-   "tips": "12/15 複查仍未找到其他 2026 年展期佐證；資料來自媒體報導搜尋摘要，開放時間與票價未確認，出發前請再確認。",
+   "tips": "12/25 複查仍未找到其他 2026 年展期佐證；資料來自媒體報導搜尋摘要，開放時間與票價未確認，出發前請再確認。",
    "title": "2026苗栗陶藝術節",
-   "verified_on": "2026-12-15",
+   "verified_on": "2026-12-25",
    "id": "2026-miaoli-ceramics-art-festival"
   },
   {
@@ -1611,9 +1682,9 @@
    ],
    "ticket": "free",
    "time_text": "每晚 17:30-22:30 點燈",
-   "tips": "各來源展區數不一（2 或 3 大展區）；官方尚未查到公告，出發前請再確認。",
+   "tips": "各來源展區數不一（2 或 3 大展區）；下一檔溫泉市集 2027/1/9-1/10 15:00-21:00。官方尚未查到公告，出發前請再確認。",
    "title": "2026-2027 屏東四重溪溫泉季",
-   "verified_on": "2026-12-17",
+   "verified_on": "2026-12-25",
    "id": "2026-sizhongxi-hot-spring-festival"
   },
   {
@@ -1771,42 +1842,6 @@
    "title": "2027台南好Young跨年晚會",
    "verified_on": "2026-12-24",
    "id": "2026-tainan-new-year-party"
-  },
-  {
-   "category": "festival",
-   "end_date": "2026-12-24",
-   "highlights": [
-    "已公布卡司：玉澤演、麋先生、THE BEAT GARDEN、彭佳慧、周湯豪等",
-    "主持人徐凱希、籃籃、李多慧",
-    "免費入場"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "臺南市安平區永華路二段6號",
-     "county": "臺南市",
-     "town": "安平區",
-     "venue": "永華市政中心"
-    }
-   ],
-   "organizer": "臺南市政府",
-   "source_name": "商業周刊",
-   "source_type": "aggregator",
-   "source_url": "https://www.businessweekly.com.tw/style/blog/3023694",
-   "start_date": "2026-12-24",
-   "subtype": "音樂節",
-   "summary": "臺南市政府在永華市政中心西側廣場舉辦的免費耶誕夜演唱會。",
-   "tags": [
-    "音樂",
-    "免費",
-    "聖誕"
-   ],
-   "ticket": "free",
-   "time_text": "18:00-22:30",
-   "tips": "資料來自媒體搜尋摘要；以台南好Young官網為準，出發前請再確認。",
-   "title": "2026台南好Young 搖滾耶誕演唱會",
-   "verified_on": "2026-12-24",
-   "id": "2026-tainan-xmas-rock-concert"
   },
   {
    "category": "festival",
@@ -2134,9 +2169,9 @@
    ],
    "ticket": "unknown",
    "time_text": "元旦清晨 05:30 起，約 2 小時",
-   "tips": "觀日列車需預約（每人限購 6 張），首班 02:50 發車；山上清晨極冷請保暖。只看到媒體搜尋摘要，出發前請再確認。",
+   "tips": "觀日列車個人網路訂票 12/18-30（每人限購 6 張），首班 02:50 發車；未售完車票 1/1 02:20 起於阿里山車站 1 樓現場販售。山上清晨極冷請保暖。只看到媒體搜尋摘要，出發前請再確認。",
    "title": "2027阿里山日出印象音樂會",
-   "verified_on": "2026-12-17",
+   "verified_on": "2026-12-25",
    "id": "2027-alishan-sunrise-concert"
   },
   {
@@ -2208,6 +2243,73 @@
    "title": "2027迪化街年貨大街",
    "verified_on": "2026-12-20",
    "id": "2027-market-dihua-new-year"
+  },
+  {
+   "category": "market",
+   "end_date": "2027-01-31",
+   "highlights": [
+    "約百攤特色品牌",
+    "新春主題"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "",
+     "county": "屏東縣",
+     "town": "屏東市",
+     "venue": "萬倉街旁臺鐵橋下廊道（貓洞）"
+    }
+   ],
+   "organizer": "屏東縣政府",
+   "source_name": "yam 天空部落（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://travel.yam.com/post/2607",
+   "start_date": "2027-01-29",
+   "subtype": "文創市集",
+   "summary": "屏東市萬倉街鐵道橋下的品牌市集新春場。",
+   "tags": [
+    "文創",
+    "美食"
+   ],
+   "ticket": "unknown",
+   "tips": "資料來自媒體搜尋摘要，時間未公布，出發前請再確認。",
+   "title": "屏花漾市集 新春主題場",
+   "verified_on": "2026-12-25",
+   "id": "2027-market-pinghuayang-new-year"
+  },
+  {
+   "category": "market",
+   "end_date": "2027-02-28",
+   "highlights": [
+    "約百攤特色品牌",
+    "櫻花主題"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "",
+     "county": "屏東縣",
+     "town": "屏東市",
+     "venue": "萬倉街旁臺鐵橋下廊道（貓洞）"
+    }
+   ],
+   "organizer": "屏東縣政府",
+   "source_name": "yam 天空部落（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://travel.yam.com/post/2607",
+   "start_date": "2027-02-26",
+   "subtype": "文創市集",
+   "summary": "屏東市萬倉街鐵道橋下的品牌市集櫻花場。",
+   "tags": [
+    "文創",
+    "美食",
+    "拍照"
+   ],
+   "ticket": "unknown",
+   "tips": "資料來自媒體搜尋摘要，時間未公布，出發前請再確認。",
+   "title": "屏花漾市集 櫻花主題場",
+   "verified_on": "2026-12-25",
+   "id": "2027-market-pinghuayang-sakura"
   },
   {
    "category": "outdoor",
