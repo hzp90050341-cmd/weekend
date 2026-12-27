@@ -138,9 +138,17 @@
   "hidden": true,
   "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
  },
+ "c-acc-8e308dc0d881": {
+  "hidden": true,
+  "note": "與 events 2026-changhua-moonlight-lantern-festival（彰化月影燈季）重複"
+ },
  "c-acc-8ed0db18e80e": {
   "hidden": true,
   "note": "音樂欣賞講座"
+ },
+ "c-acc-91d68f46fac2": {
+  "hidden": true,
+  "note": "與 c-acc-7f7187ca3e7b 同場地同檔期（打狗好好橋好好過聖誕）重複"
  },
  "c-acc-91e181046f55": {
   "hidden": true,
@@ -824,6 +832,10 @@
   "category": "festival",
   "note": "跨年晚會屬節慶表演"
  },
+ "c-tour-0ff1f32d6caa": {
+  "category": "outdoor",
+  "note": "賞鷹生態活動屬戶外"
+ },
  "c-tour-102fa01b3030": {
   "address": "臺南市中西區河樂廣場",
   "note": "原 venue 為活動名；依媒體整理主場地為河樂廣場（另有新營文化中心燈區）",
@@ -927,6 +939,14 @@
   "hidden": true,
   "note": "與 2026-2027茂林雙年賞蝶季 重複"
  },
+ "c-tour-3635f0c99390": {
+  "hidden": true,
+  "note": "與 events 2026-taichung-new-year-party（水湳跨年）重複"
+ },
+ "c-tour-37f64685e574": {
+  "hidden": true,
+  "note": "與 events 2026-kaohsiung-new-year-party（雄嗨趴）重複"
+ },
  "c-tour-3822a744dd01": {
   "note": "原標題為交通管制公告",
   "title": "2026焢八焢焢-堡圳焢窯暨健行逍遙遊"
@@ -976,6 +996,10 @@
   "hidden": true,
   "note": "與 events 人工查證資料重複（ITF台灣國際旅展）",
   "venue": "南港展覽館1館"
+ },
+ "c-tour-4f1860f424d2": {
+  "note": "大學路1號為暨南國際大學",
+  "venue": "國立暨南國際大學"
  },
  "c-tour-51234ae1373c": {
   "category": "festival",
@@ -1237,6 +1261,10 @@
   "note": "府中路15號即府中15",
   "venue": "府中15新北市動畫故事館"
  },
+ "c-tour-bf2d1f12e1c1": {
+  "category": "exhibit",
+  "note": "蘭展屬展覽"
+ },
  "c-tour-c11ae26db447": {
   "note": "venue 原含地段號",
   "venue": "桃園市客家文化館"
@@ -1272,6 +1300,10 @@
  "c-tour-d65ac9ef0d3d": {
   "category": "festival",
   "note": "溫泉季"
+ },
+ "c-tour-d8c5256d8ce0": {
+  "note": "金天巷45號為九族文化村",
+  "venue": "九族文化村"
  },
  "c-tour-d976016a6bc0": {
   "note": "補全場地名稱",
@@ -1316,6 +1348,10 @@
  "c-tour-e7f48d4ed9ee": {
   "category": "outdoor",
   "note": "花彩節為花田賞花，改戶外"
+ },
+ "c-tour-eb508a9f9dc3": {
+  "hidden": true,
+  "note": "與 events 2027-alishan-sunrise-concert 重複"
  },
  "c-tour-ebb0de79ecde": {
   "category": "exhibit",
