@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-27T09:00:24+08:00",
+ "generated_at": "2026-12-28T09:28:20+08:00",
  "sources": {
   "tourism": {
    "ok": true,
-   "count": 77
+   "count": 70
   },
   "moc": {
    "ok": true,
-   "count": 41
+   "count": 297
   },
   "accupass": {
    "ok": true,
-   "count": 28
+   "count": 25
   }
  },
  "events": [
@@ -34,7 +34,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -56,7 +56,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -78,7 +78,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -100,7 +100,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -122,7 +122,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -144,7 +144,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -166,7 +166,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -188,7 +188,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -210,7 +210,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -232,7 +232,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -254,29 +254,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-de9f99983a24",
-   "title": "流動的空間-2026水彩的可能桃園水彩藝術展",
-   "category": "exhibit",
-   "start_date": "2026-12-04",
-   "end_date": "2026-12-27",
-   "locations": [
-    {
-     "county": "桃園市",
-     "town": "桃園區",
-     "venue": "桃園市政府文化局第一、二展覽室及2、3樓畫廊 (縣府路21號)",
-     "address": "桃園市政府文化局第一、二展覽室及2、3樓畫廊 (縣府路21號)"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "￭活動相關細節可電洽本府文化局 (03-3322592#8305)",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -298,29 +276,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-3b534af9f78b",
-   "title": "中原文創聖誕節活動《逃跑薑餅人》",
-   "category": "festival",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-27",
-   "locations": [
-    {
-     "county": "桃園市",
-     "town": "中壢區",
-     "venue": "中原文創園區14倉",
-     "address": "中原文創園區14倉"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "￭相關細節可電洽中原文創園區(03-4333833#220)",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -342,29 +298,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-5ce8b5fee42d",
-   "title": "丙午年收冬戲",
-   "category": "festival",
-   "start_date": "2026-12-27",
-   "end_date": "2026-12-27",
-   "locations": [
-    {
-     "county": "臺東縣",
-     "town": "關山鎮",
-     "venue": "關山天后宮",
-     "address": "關山天后宮"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "為傳承客家傳統敬天謝神文化，推廣客家戲曲藝術，由客家委員會主辦的「丙午年收冬戲」巡演活動將於115年10月31日至116年1月16日於新北、桃園、新竹、苗栗、臺中、南投、屏東、花蓮及臺東等9縣市辦理13場次演出，邀請全臺鄉親共下來到戲棚下，…",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -386,7 +320,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -408,7 +342,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -430,7 +364,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -452,7 +386,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -474,29 +408,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-688d4f3edcf9",
-   "title": "年末花流聖誕節",
-   "category": "festival",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-27",
-   "locations": [
-    {
-     "county": "花蓮縣",
-     "town": "花蓮市",
-     "venue": "花蓮文創園區第19棟",
-     "address": "花蓮文創園區第19棟"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "今年還有什麼心願尚未實現嗎？「年末花流聖誕節」將於12月19日至27日在花蓮文創園區第19棟溫馨登場！今年花流基地邀請大家一起走進聖誕氛圍，將心中的願望寫下來，掛上聖誕樹，為即將到來的新年留下美好的期待與祝福。",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -518,73 +430,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-21628fd1740f",
-   "title": "2026臺灣國際陶藝雙年展",
-   "category": "exhibit",
-   "start_date": "2026-07-30",
-   "end_date": "2026-12-27",
-   "locations": [
-    {
-     "county": "新北市",
-     "town": "鶯歌區",
-     "venue": "新北市立鶯歌陶瓷博物館 3樓特展室",
-     "address": "新北市立鶯歌陶瓷博物館 3樓特展室"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "由日本策展人大長智廣策劃，本展覽以「人與大地相會時」為主題，從當代陶藝出發，思考自然、生命、信仰、城市與文明如何在時間的流轉中彼此交會，開啟對人類存在與環境關係的重新觀看。",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-27",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-b44a97980d1c",
-   "title": "2026新北歡樂耶誕城",
-   "category": "festival",
-   "start_date": "2026-11-12",
-   "end_date": "2026-12-27",
-   "locations": [
-    {
-     "county": "新北市",
-     "town": "板橋區",
-     "venue": "新北市政府市民廣場",
-     "address": ""
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "2026新北歡樂耶誕城於11/13(五)盛大開城囉！萌幻「卡娜赫拉的小動物」，P助、粉紅兔兔，以及殭屍貓等人氣角色，一連45天化身最佳旅伴，邀請全台民眾搭乘奇幻熱氣球，展開一場充滿驚喜與想像的耶誕旅行，共度歡樂又夢幻的冬日「萌幻旅行」。",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-27",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-eed4c2617bb6",
-   "title": "2026新北城市展",
-   "category": "exhibit",
-   "start_date": "2026-10-29",
-   "end_date": "2026-12-27",
-   "locations": [
-    {
-     "county": "新北市",
-     "town": "三重區",
-     "venue": "安芯路1號(三重安芯中心)",
-     "address": "安芯路1號(三重安芯中心)"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "2026 新北城市展以「New Taipei Band：共奏未來」為主題，從新北多元的城市樣貌與日常生活出發，透過數位科技展演、城市願景、親子數位藝術、運動互動體驗、產業文化與在地美食等豐富內容，邀請市民從不同角度探索新北，感受城市發展與生…",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -606,7 +452,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -628,7 +474,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -650,7 +496,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -672,7 +518,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -694,29 +540,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-3635f0c99390",
-   "title": "2027臺中水湳跨年",
-   "category": "festival",
-   "start_date": "2026-12-31",
-   "end_date": "2027-01-01",
-   "locations": [
-    {
-     "county": "臺中市",
-     "town": "西屯區",
-     "venue": "水湳中央公園",
-     "address": "水湳中央公園"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "2027台中最強跨年夜！相約水湳中央公園 超強卡司陪你迎新年台中最強跨年夜在水湳中央公園盛大登場，全台最懂年輕人的戶外音樂派對就在台中！",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -738,7 +562,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -760,7 +584,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -782,51 +606,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-37f64685e574",
-   "title": "2027雄嗨趴",
-   "category": "festival",
-   "start_date": "2026-12-31",
-   "end_date": "2026-12-31",
-   "locations": [
-    {
-     "county": "高雄市",
-     "town": "前鎮區",
-     "venue": "夢時代",
-     "address": "夢時代"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "活動時間：12/31 19:00活動地點：夢時代 卡司：孫淑媚、許富凱、Ozone、HUR+、彭佳慧 、Bii畢書盡、Janice閻奕格、 FLOW、TRASH、宇宙人、Wing Stars主持：木木 林葦妮、黃偉晉",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-27",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-fcee86c14382",
-   "title": "壽山動物園｜萌虎慶生派對",
-   "category": "festival",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-27",
-   "locations": [
-    {
-     "county": "高雄市",
-     "town": "鼓山區",
-     "venue": "壽山動物園",
-     "address": "壽山動物園"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "──── 裝扮老虎 免費入園 ────12/19㊅－12/20㊐12/25㊄－12/27㊐穿老虎造型服裝或戴老虎配件↳ 虎紋衣服、老虎頭套↳ 老虎耳朵髮箍↳ 老虎臉部彩繪──── 生日限定小驚喜 ────到服務中心認養動物↳ 送限量小虎認養…",
-   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -849,7 +629,7 @@
    "source_url": "https://www.swcoast-nsa.gov.tw/zh-tw/event-calendar/details/2490",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -872,7 +652,7 @@
    "source_url": "https://www.travel.taipei/zh-tw/event-calendar/details/66403",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -895,7 +675,7 @@
    "source_url": "https://www.facebook.com/lsf.arts?locale=zh_TW",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -918,7 +698,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -941,7 +721,7 @@
    "source_url": "https://www.tibe.org.tw/",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true,
    "subtype": "書展"
   },
@@ -965,7 +745,7 @@
    "source_url": "https://newtaipei.travel/zh-tw/calendar/detail/3691",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -988,7 +768,7 @@
    "source_url": "https://www.twtainan.net/yanshuifireworks",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1011,13 +791,13 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
    "id": "c-tour-0ff1f32d6caa",
    "title": "2027 八卦山賞鷹活動",
-   "category": "festival",
+   "category": "outdoor",
    "start_date": "2027-03-12",
    "end_date": "2027-04-30",
    "locations": [
@@ -1034,30 +814,7 @@
    "source_url": "https://www.trimt-nsa.gov.tw/zh-tw/event/7965/",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
-   "crawled": true
-  },
-  {
-   "id": "c-tour-eb508a9f9dc3",
-   "title": "2027 阿里山日出印象音樂會",
-   "category": "festival",
-   "start_date": "2027-01-01",
-   "end_date": "2027-01-01",
-   "locations": [
-    {
-     "county": "嘉義縣",
-     "town": "阿里山鄉",
-     "venue": "阿里山國家森林遊樂區 祝山觀日平臺（停機坪）",
-     "address": "阿里山國家森林遊樂區 祝山觀日平臺（停機坪）"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "阿里山是國內外知名觀賞日出的旅遊勝地的，「阿里山日出印象音樂會」是臺灣最具特色的高山音樂會，以高海拔、高品質、高格調的「三高」音樂會為活動目標，讓國內外遊客沉浸在悠揚樂曲中，迎接新年第一道曙光的首選活動。",
-   "organizer": "交通部觀光署",
-   "source_url": "https://www.facebook.com/alishansunrise/?locale=zh_TW",
-   "source_name": "交通部觀光署觀光資訊資料庫",
-   "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1070,7 +827,7 @@
     {
      "county": "南投縣",
      "town": "埔里鎮",
-     "venue": "大學路一號",
+     "venue": "國立暨南國際大學",
      "address": "大學路一號"
     }
    ],
@@ -1080,7 +837,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1103,7 +860,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1126,7 +883,7 @@
    "source_url": "https://www.facebook.com/KinmenMarathon/?locale=zh_TW",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1139,7 +896,7 @@
     {
      "county": "南投縣",
      "town": "魚池鄉",
-     "venue": "金天巷45號",
+     "venue": "九族文化村",
      "address": "金天巷45號"
     }
    ],
@@ -1149,7 +906,7 @@
    "source_url": "https://www.nine.com.tw/page/news/show.aspx?num=2712&lang=TW",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1172,7 +929,7 @@
    "source_url": "https://khh.travel/zh-tw/event/news/8183/",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1195,7 +952,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1218,7 +975,7 @@
    "source_url": "https://www.wuling-farm.com.tw/tw/index.php",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1241,7 +998,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1264,7 +1021,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1287,7 +1044,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1310,7 +1067,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1333,7 +1090,7 @@
    "source_url": "https://www.culture.taichung.gov.tw/3206093/post",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1356,13 +1113,13 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
    "id": "c-tour-bf2d1f12e1c1",
    "title": "2027臺灣國際蘭展",
-   "category": "festival",
+   "category": "exhibit",
    "start_date": "2027-02-27",
    "end_date": "2027-03-16",
    "locations": [
@@ -1379,7 +1136,7 @@
    "source_url": "https://tios.tw/",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1402,7 +1159,7 @@
    "source_url": "https://www.facebook.com/culturematsu",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1425,7 +1182,7 @@
    "source_url": "https://www.erv-nsa.gov.tw/zh-tw/event/calendardetail/7045",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1448,7 +1205,7 @@
    "source_url": "https://www.ctrun.com.tw/Activity?EventMain_ID=377",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1471,7 +1228,30 @@
    "source_url": "https://khh.travel/zh-tw/event/calendardetail/8196/",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-tour-bbc0abdfb934",
+   "title": "2027宜蘭綠色博覽會",
+   "category": "exhibit",
+   "start_date": "2027-03-28",
+   "end_date": "2027-05-10",
+   "locations": [
+    {
+     "county": "宜蘭縣",
+     "town": "蘇澳鎮",
+     "venue": "武荖坑路75號",
+     "address": "武荖坑路75號"
+    }
+   ],
+   "ticket": "unknown",
+   "summary": "宜蘭綠色博覽會於西元2000年創辦，融合文化藝術展演，創造園藝花卉地景，紮根環保生態教育，扶植農漁業產業轉型升級，帶動觀光休閒人潮，是宜蘭縣春季著名的大型環境教育旗艦活動。",
+   "organizer": "交通部觀光署",
+   "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
+   "source_name": "交通部觀光署觀光資訊資料庫",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1493,7 +1273,7 @@
    "source_url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001019",
    "source_name": "交通部觀光署觀光資訊資料庫",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1518,7 +1298,7 @@
    "source_url": "https://www.facebook.com/tipcp.tw",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1542,7 +1322,7 @@
    "source_url": "https://cloud.culture.tw/",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1566,7 +1346,7 @@
    "source_url": "https://event.culture.tw/mocweb/reg/NMTL/Detail.init.ctr?actId=50194",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1590,7 +1370,7 @@
    "source_url": "https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=1525402172794&control_type=page&ne",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1614,7 +1394,7 @@
    "source_url": "https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=1525402172794&control_type=page&ne",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1639,7 +1419,7 @@
    "source_url": "https://www.ctwm.org.tw/",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1663,31 +1443,161 @@
    "source_url": "https://www.eternal-group.com/Eternalmuseum/Guided",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
-   "id": "c-moc-d79da4d89511",
-   "title": "草圖-林明弘特展",
+   "id": "c-moc-500223358875",
+   "title": "寶可夢 × 工藝展：美與匠心的綺趣相遇",
    "category": "exhibit",
-   "start_date": "2026-10-02",
-   "end_date": "2026-12-27",
+   "start_date": "2027-02-08",
+   "end_date": "2027-05-02",
    "locations": [
     {
-     "county": "苗栗縣",
-     "town": "竹南鎮",
-     "venue": "苗北藝文中心",
-     "address": "350苗栗縣竹南鎮公園路206號"
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "松山文創園區 5號倉庫",
+     "address": "臺北市信義區光復南路133號"
     }
    ],
    "ticket": "unknown",
    "indoor": true,
-   "summary": "草圖是藝術創作的初步描繪或前期研究。它是一份尚未定案的草稿，具有不確定、未完成且有待轉變的特質。 展覽《草圖》精選了藝術家林明弘橫跨 30 多年藝術生涯中不同類型的作品。",
-   "organizer": "林明弘",
-   "source_url": "https://www.miaobeiac.org/mod/course/index.php?REQUEST_ID=SAJTHC1UVXxKWXA2XS9BWQ1TBUo",
+   "source_url": "https://www.opentix.life/program/2105226400121249793",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-a980bd07ce46",
+   "title": "現代藝術百年：莫內到馬諦斯-托雷多美術館珍藏展II",
+   "category": "exhibit",
+   "start_date": "2026-12-12",
+   "end_date": "2027-04-13",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "富邦美術館1樓",
+     "address": "臺北市信義區松高路79號"
+    }
+   ],
+   "ticket": "unknown",
+   "indoor": true,
+   "source_url": "https://www.opentix.life/program/2107772014162726913",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-558b8c757223",
+   "title": "動物王國大探險展-比薩大學自然史博物館 高雄站",
+   "category": "exhibit",
+   "start_date": "2026-12-12",
+   "end_date": "2027-03-07",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "三民區",
+     "venue": "國立科學工藝博物館 一、二特展廳",
+     "address": "高雄市三民區九如一路720號"
+    }
+   ],
+   "ticket": "unknown",
+   "indoor": true,
+   "source_url": "https://www.opentix.life/program/2112025648284856321",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-cb0eaeff50ba",
+   "title": "《最強台灣媽--媽祖文化展》",
+   "category": "exhibit",
+   "start_date": "2027-01-01",
+   "end_date": "2027-04-06",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中山區",
+     "venue": "臺北花博公園流行館",
+     "address": "臺北市中山區玉門街1號"
+    }
+   ],
+   "ticket": "unknown",
+   "indoor": true,
+   "source_url": "https://www.opentix.life/program/2115274531652624385",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-88fe923821c8",
+   "title": "流光藝境",
+   "category": "exhibit",
+   "start_date": "2027-01-30",
+   "end_date": "2027-04-18",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "松山文創園區 1號倉庫",
+     "address": "臺北市信義區光復南路133號"
+    }
+   ],
+   "ticket": "unknown",
+   "indoor": true,
+   "source_url": "https://www.opentix.life/program/2112542232877936641",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-70f489915b98",
+   "title": "膽大黨 Animation Works展",
+   "category": "exhibit",
+   "start_date": "2026-12-25",
+   "end_date": "2027-04-06",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "華山1914文創園區 東2A、東2B館",
+     "address": "臺北市中正區八德路一段1號"
+    }
+   ],
+   "ticket": "unknown",
+   "indoor": true,
+   "source_url": "https://www.opentix.life/program/2117081547899428865",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-7e7bafdea6f4",
+   "title": "排球少年!!動畫10週年紀念展 IMMERSIVE EXHIBITION",
+   "category": "exhibit",
+   "start_date": "2026-12-25",
+   "end_date": "2027-03-28",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "松山文創園區多功能展演廳",
+     "address": "臺北市信義區光復南路133號"
+    }
+   ],
+   "ticket": "unknown",
+   "indoor": true,
+   "source_url": "https://www.opentix.life/program/2114976362824007681",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1711,7 +1621,7 @@
    "source_url": "https://www.facebook.com/share/p/19j2Kb7B6u/",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1733,7 +1643,29 @@
    "source_url": "https://cloud.culture.tw/",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-90491c3c2b26",
+   "title": "2027龍崎光節：空山祭《山息共鳴》",
+   "category": "festival",
+   "start_date": "2026-12-19",
+   "end_date": "2027-02-14",
+   "locations": [
+    {
+     "county": "臺南市",
+     "town": "龍崎區",
+     "venue": "臺南市龍崎區虎形山公園",
+     "address": "臺南市龍崎區崎頂里新市子49號"
+    }
+   ],
+   "ticket": "unknown",
+   "indoor": true,
+   "source_url": "https://www.opentix.life/program/2119633545334366208",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1756,7 +1688,7 @@
    "source_url": "https://cloud.culture.tw/",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1779,7 +1711,7 @@
    "source_url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4619",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1802,7 +1734,7 @@
    "source_url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4622",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1826,7 +1758,7 @@
    "source_url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4620",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1849,7 +1781,7 @@
    "source_url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4623",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1872,7 +1804,139 @@
    "source_url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4621",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-8b9b0a37f7ac",
+   "title": "2027寶寶互動劇場：《聲音長出來了》",
+   "category": "outdoor",
+   "start_date": "2027-01-01",
+   "end_date": "2027-01-01",
+   "locations": [
+    {
+     "county": "屏東縣",
+     "town": "屏東市",
+     "venue": "屏東演藝廳音樂廳",
+     "address": "屏東縣屏東市民生路4-17號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2117856354799542273",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-8f5289ad7583",
+   "title": "米特動物樂園《Do Re Mi 喜咧兜？》",
+   "category": "festival",
+   "start_date": "2027-01-08",
+   "end_date": "2027-01-10",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "士林區",
+     "venue": "臺北表演藝術中心 球劇場",
+     "address": "臺北市士林區劍潭路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2083124898860347393",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-a88f63d5b115",
+   "title": "新竹SOGO喜劇節-大型兒童魔術劇《怪盜神偷》",
+   "category": "outdoor",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-16",
+   "locations": [
+    {
+     "county": "新竹市",
+     "town": "東區",
+     "venue": "遠東SOGO百貨新竹店演藝廳B廳",
+     "address": "新竹市東區中央路239號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2129817192099614720",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-743402ef0c76",
+   "title": "給孩子們的室內樂--木韻悠揚",
+   "category": "outdoor",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-16",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院小劇場",
+     "address": "臺中市西屯區惠來路二段101號"
+    },
+    {
+     "county": "臺北市",
+     "town": "南港區",
+     "venue": "台北生技園區多功能廳",
+     "address": "臺北市南港區忠孝東路七段508號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2118628850600804353",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-2ca85509019c",
+   "title": "米特動物樂園 X 動物警探達克比《達克比出任務：樂園怪蛋事件》",
+   "category": "outdoor",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-17",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "臺北市政大樓親子劇場",
+     "address": "臺北市信義區市府路1號2樓"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2092172422094131201",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-ecea67f2a0d0",
+   "title": "極致藝術《海象莫雷的漂流日誌》親子音樂劇",
+   "category": "festival",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-17",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "北區",
+     "venue": "臺中市中山堂",
+     "address": "臺中市北區學士路98號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2087017782302437377",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1894,7 +1958,265 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IZW53R",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-560b6e3b849d",
+   "title": "《聲之響宴:宮崎駿動畫音樂會》",
+   "category": "outdoor",
+   "start_date": "2027-01-30",
+   "end_date": "2027-01-30",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "臺北市政大樓親子劇場",
+     "address": "臺北市信義區市府路1號2樓"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2120050459817664513",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-24594f19372c",
+   "title": "《聲動漫:ACG音樂祭》",
+   "category": "outdoor",
+   "start_date": "2027-01-30",
+   "end_date": "2027-01-30",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "臺北市政大樓親子劇場",
+     "address": "臺北市信義區市府路1號2樓"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2120346747393937409",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-0fdd3f1f18b9",
+   "title": "第53屆Yamaha 兒童創作曲全國發表會",
+   "category": "outdoor",
+   "start_date": "2027-01-30",
+   "end_date": "2027-01-30",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "南港區",
+     "venue": "台北生技園區多功能廳",
+     "address": "臺北市南港區忠孝東路七段508號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2124097829039013889",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f25d2c6a035f",
+   "title": "小羊圍爐｜2027臺灣戲曲中心年節活動",
+   "category": "outdoor",
+   "start_date": "2027-01-30",
+   "end_date": "2027-01-31",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "士林區",
+     "venue": "臺灣戲曲中心臺灣音樂館B1視聽室",
+     "address": "臺北市士林區文林路751號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2121084985763876864",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-0f80eaf3c3e5",
+   "title": "2027聽孩子在唱歌 米可吉他親子音樂會",
+   "category": "outdoor",
+   "start_date": "2027-02-13",
+   "end_date": "2027-02-13",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院中劇院",
+     "address": "臺中市西屯區惠來路二段101號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2107720856465080321",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-46b0d8509a6a",
+   "title": "成長文教基金會附設鞋子兒童實驗劇團《老鼠娶親》",
+   "category": "outdoor",
+   "start_date": "2027-02-19",
+   "end_date": "2027-02-21",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "文山區",
+     "venue": "文山劇場",
+     "address": "臺北市文山區景文街32號，捷運景美站1號出口"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2125501494958161921",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-d446f60d8610",
+   "title": "銀河谷音劇團《屁屁偵探》南方島嶼的神秘遺跡",
+   "category": "festival",
+   "start_date": "2027-03-06",
+   "end_date": "2027-03-07",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "臺北市政大樓親子劇場",
+     "address": "臺北市信義區市府路1號2樓"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2086734015886159873",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-1863bbd1245c",
+   "title": "移動故事屋《故事歷險記》沉浸式互動體感親子劇場─演員演出場",
+   "category": "outdoor",
+   "start_date": "2027-02-20",
+   "end_date": "2027-03-14",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "士林區",
+     "venue": "D.D.Box 劇場（Date Day Box）",
+     "address": "臺北市士林區承德路五段55號（兒童新樂園裡面）"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2133042702819745792",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-2d7bcb7203ea",
+   "title": "移動故事屋《故事歷險記》沉浸式互動體感親子劇場─動畫體驗場",
+   "category": "outdoor",
+   "start_date": "2027-02-24",
+   "end_date": "2027-03-19",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "士林區",
+     "venue": "D.D.Box 劇場（Date Day Box）",
+     "address": "臺北市士林區承德路五段55號（兒童新樂園裡面）"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2133388220431294465",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-331926fc708f",
+   "title": "文山劇場2027年《親子玩藝》活動系列",
+   "category": "outdoor",
+   "start_date": "2027-01-09",
+   "end_date": "2027-03-20",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "文山區",
+     "venue": "文山劇場",
+     "address": "臺北市文山區景文街32號，捷運景美站1號出口"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2120402465031839745",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-10f2932e782a",
+   "title": "艸創心演擊樂場《沒有耳朵的獅子？！》",
+   "category": "outdoor",
+   "start_date": "2027-03-26",
+   "end_date": "2027-03-28",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "文山區",
+     "venue": "文山劇場",
+     "address": "臺北市文山區景文街32號，捷運景美站1號出口"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2130221039289917441",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-e7c0e19574a0",
+   "title": "賦格親子音樂劇場：森林嬉遊曲",
+   "category": "outdoor",
+   "start_date": "2027-03-13",
+   "end_date": "2027-04-10",
+   "locations": [
+    {
+     "county": "新北市",
+     "town": "新莊區",
+     "venue": "新莊文化藝術中心演藝廳",
+     "address": "新北市新莊區中平路133號"
+    },
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院中劇院",
+     "address": "臺中市西屯區惠來路二段101號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2130915251407732737",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1928,7 +2250,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P0WAULDW",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1950,7 +2272,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P19QK265",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1972,7 +2294,7 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GUY38Z",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -1994,7 +2316,766 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IWY82L",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-1a3480b3127e",
+   "title": "屏東演藝廳《沙龍音樂會》",
+   "category": "festival",
+   "start_date": "2027-01-10",
+   "end_date": "2027-02-21",
+   "locations": [
+    {
+     "county": "屏東縣",
+     "town": "屏東市",
+     "venue": "屏東演藝廳音樂廳 大廳",
+     "address": "屏東縣屏東市民生路4-17號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2013173153050226689",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-7b1212e9f194",
+   "title": "狂美《宮崎駿動畫配樂II》交響音樂會-2026暖心巡演",
+   "category": "festival",
+   "start_date": "2026-12-28",
+   "end_date": "2026-12-29",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "士林區",
+     "venue": "臺北表演藝術中心 大劇院",
+     "address": "臺北市士林區劍潭路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2013099814073860097",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-8e2923041757",
+   "title": "【2026 TSO 室內沙龍】交織的語言：歐洲室內樂的對話",
+   "category": "festival",
+   "start_date": "2026-12-28",
+   "end_date": "2026-12-28",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2030931388949524481",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-2eff4634715b",
+   "title": "2026 陳品任低音提琴獨奏會",
+   "category": "festival",
+   "start_date": "2026-12-31",
+   "end_date": "2026-12-31",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2072980781115437057",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-2a670b5b9836",
+   "title": "富邦世紀音樂盛宴：NSO歲末饗宴《法蘭西群星》",
+   "category": "festival",
+   "start_date": "2026-12-30",
+   "end_date": "2026-12-30",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2072648619043909632",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-6b77b684f6fe",
+   "title": "《一千零一夜》博雷科、諏訪內晶子與NSO",
+   "category": "festival",
+   "start_date": "2027-02-25",
+   "end_date": "2027-02-25",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2072957490703167489",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-5c1d86e05b3e",
+   "title": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《舞韻世代》",
+   "category": "festival",
+   "start_date": "2027-01-07",
+   "end_date": "2027-01-07",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2073781841937625089",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f4f4203d1971",
+   "title": "富邦世紀音樂盛宴：NSO歲末饗宴《璀璨維也納》",
+   "category": "festival",
+   "start_date": "2026-12-31",
+   "end_date": "2026-12-31",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2074101653195931649",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-364dda21401d",
+   "title": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《傳承．蕭斯塔科維契透視》",
+   "category": "festival",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-09",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2074384200694501377",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f79a4be0b6ab",
+   "title": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《浪漫迴廊》",
+   "category": "festival",
+   "start_date": "2027-01-10",
+   "end_date": "2027-01-10",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2074385131019624448",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-efe76815a496",
+   "title": "饗樂三重奏《秋光．樂想》",
+   "category": "festival",
+   "start_date": "2027-03-13",
+   "end_date": "2027-03-13",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2076871515728048129",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f95c217d4399",
+   "title": "NTSO水藍，庄司紗矢香與國臺交",
+   "category": "festival",
+   "start_date": "2027-03-06",
+   "end_date": "2027-03-07",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "臺北市中山堂中正廳",
+     "address": "臺北市中正區延平南路98號"
+    },
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2078482062961602561",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f7f8b8c34ded",
+   "title": "NTSO吳曜宇，斯特凡．席利與國臺交",
+   "category": "festival",
+   "start_date": "2027-03-26",
+   "end_date": "2027-03-26",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2078508164126580737",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-67d60ddc822c",
+   "title": "NTSO榮光與信念-水藍，蔣啟真與國臺交",
+   "category": "festival",
+   "start_date": "2027-01-08",
+   "end_date": "2027-01-09",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    },
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院大劇院",
+     "address": "臺中市西屯區惠來路二段101號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2079143354259632129",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-77771899328a",
+   "title": "NTSO大衛．胡斯與國臺交",
+   "category": "festival",
+   "start_date": "2027-03-13",
+   "end_date": "2027-03-13",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "北區",
+     "venue": "臺中市中山堂",
+     "address": "臺中市北區學士路98號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2079200061178986497",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f62807fcaf88",
+   "title": "NTSO波希米亞隨想",
+   "category": "festival",
+   "start_date": "2027-03-20",
+   "end_date": "2027-03-20",
+   "locations": [
+    {
+     "county": "彰化縣",
+     "town": "員林市",
+     "venue": "彰化縣文化局員林演藝廳表演廳",
+     "address": "彰化縣員林市員林大道二段99號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2079207431066738689",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-eedc8a31b079",
+   "title": "2026年三秀園雅集-聽風藝術節《冬之旅》",
+   "category": "festival",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-09",
+   "locations": [
+    {
+     "county": "雲林縣",
+     "town": "大埤鄉",
+     "venue": "雲林縣三秀園",
+     "address": "雲林縣大埤鄉怡然村怡然路26號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2077295238766981121",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-4901d72c65dc",
+   "title": "樂韻飛揚-郭勇德 & TCO",
+   "category": "festival",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-09",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "臺北市中山堂中正廳",
+     "address": "臺北市中正區延平南路98號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2077605060833861633",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-29d90253f29d",
+   "title": "無界．旅人Ⅵ -莊東杰 & TCO",
+   "category": "festival",
+   "start_date": "2027-01-23",
+   "end_date": "2027-01-23",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "臺北市中山堂中正廳",
+     "address": "臺北市中正區延平南路98號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2077606379895627776",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-6bd5f5ce8e7a",
+   "title": "國樂尋音－TCO市民國樂團音樂會",
+   "category": "festival",
+   "start_date": "2027-01-30",
+   "end_date": "2027-01-30",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "臺北市中山堂中正廳",
+     "address": "臺北市中正區延平南路98號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2087113618239275009",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f16ae161c505",
+   "title": "法蘭西之聲",
+   "category": "festival",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-09",
+   "locations": [
+    {
+     "county": "新北市",
+     "town": "蘆洲區",
+     "venue": "功學社音樂廳",
+     "address": "新北市蘆洲區中山二路162號2樓"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2089635907721334784",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-bb4e656c852e",
+   "title": "WJSO新年音樂會",
+   "category": "festival",
+   "start_date": "2026-12-28",
+   "end_date": "2026-12-28",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2078394381216837633",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-8c71c80006cb",
+   "title": "雙子二重奏《初心》",
+   "category": "festival",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-16",
+   "locations": [
+    {
+     "county": "宜蘭縣",
+     "town": "宜蘭市",
+     "venue": "宜蘭演藝廳",
+     "address": "宜蘭縣宜蘭市中山路二段482號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2089266667219144705",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-ef9c02ebda54",
+   "title": "巔峰重逢 柴一與貝九",
+   "category": "festival",
+   "start_date": "2027-01-02",
+   "end_date": "2027-01-02",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院大劇院",
+     "address": "臺中市西屯區惠來路二段101號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2082346375042473985",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-2ee62fa96c2f",
+   "title": "《萬國漫遊》--歐柏林格與柯夫勒的風羽之境",
+   "category": "festival",
+   "start_date": "2027-02-13",
+   "end_date": "2027-02-14",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "北區",
+     "venue": "臺中市中山堂",
+     "address": "臺中市北區學士路98號"
+    },
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2091786934656536577",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-1a193a7b5e32",
+   "title": "《大河劇神曲再現》",
+   "category": "festival",
+   "start_date": "2027-02-28",
+   "end_date": "2027-02-28",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "南港區",
+     "venue": "台北生技園區多功能廳",
+     "address": "臺北市南港區忠孝東路七段508號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2092907934253748225",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-2e18f201406f",
+   "title": "《意識與表象的遊樂園》薩克斯風、笙與電聲的聲響幻域",
+   "category": "festival",
+   "start_date": "2027-01-03",
+   "end_date": "2027-01-03",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院實驗劇場",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2064954960502607873",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-1c09e4f3ff23",
+   "title": "《戀戀40─陳明章現場作品四十年》新年音樂會",
+   "category": "festival",
+   "start_date": "2027-01-01",
+   "end_date": "2027-01-01",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2085334193336229889",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-1c14af8b64ee",
+   "title": "莫札特《唐．喬萬尼》歌劇音樂會",
+   "category": "festival",
+   "start_date": "2027-02-19",
+   "end_date": "2027-02-19",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2087529148804542465",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-96c5e004a7e1",
+   "title": "《瘋迷24蕭邦》",
+   "category": "festival",
+   "start_date": "2027-02-20",
+   "end_date": "2027-02-21",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    },
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2089992529550589953",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-034c2b92aa87",
+   "title": "《瘋迷24蕭邦》PLUS橫山幸雄加碼場",
+   "category": "festival",
+   "start_date": "2027-02-21",
+   "end_date": "2027-02-21",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2092545579254595585",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-50703177924d",
+   "title": "2027國際大師鋼琴藝術節大師系列-海老彰子鋼琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-01-29",
+   "end_date": "2027-01-29",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2089559719403778048",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-3a70706840b3",
+   "title": "2027國際大師鋼琴藝術節大師系列-莊雅斐鋼琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-01-25",
+   "end_date": "2027-01-25",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2089644197911773184",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-0acd424de71c",
+   "title": "2027國際大師鋼琴藝術節大師系列-帕維爾．納塞西安鋼琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-01-31",
+   "end_date": "2027-01-31",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2089674844780937217",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-7761f1ad2fd9",
+   "title": "爵士吉他的跨界聲響",
+   "category": "festival",
+   "start_date": "2027-02-20",
+   "end_date": "2027-02-20",
+   "locations": [
+    {
+     "county": "雲林縣",
+     "town": "西螺鎮",
+     "venue": "聲泊廳",
+     "address": "雲林縣西螺鎮中山路229巷12號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2097849738568175617",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -2016,63 +3097,1192 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1FSW8QU",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
-   "id": "c-moc-9e94d1b9d749",
-   "title": "「拾」品樂十週年音樂會",
+   "id": "c-moc-72f2f9ae5939",
+   "title": "璞玉含光系列－林秉寬鋼琴獨奏會",
    "category": "festival",
-   "start_date": "2026-12-27",
-   "end_date": "2026-12-27",
+   "start_date": "2027-01-02",
+   "end_date": "2027-01-02",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2097888985266294785",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-d9a34c2c627a",
+   "title": "《好年》新年音樂會",
+   "category": "festival",
+   "start_date": "2027-01-17",
+   "end_date": "2027-01-17",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "大東文化藝術中心",
+     "address": "高雄市鳳山區光遠路161號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2100525514221658113",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f8a56ea15506",
+   "title": "狂美《璀璨經典百老匯》交響音樂會-2027震撼再現",
+   "category": "festival",
+   "start_date": "2027-01-02",
+   "end_date": "2027-04-30",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    },
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院大劇院",
+     "address": "臺中市西屯區惠來路二段101號"
+    },
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2099675200914427904",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-5987c99e00d5",
+   "title": "郭肜肜 個人揚琴音樂會",
+   "category": "festival",
+   "start_date": "2027-01-31",
+   "end_date": "2027-01-31",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2099744597423132673",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-067ff1568d35",
+   "title": "金采合唱團「風聲水起」十一週年公益關懷音樂會",
+   "category": "festival",
+   "start_date": "2027-02-27",
+   "end_date": "2027-02-27",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "南港區",
+     "venue": "台北生技園區多功能廳",
+     "address": "臺北市南港區忠孝東路七段508號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2100799903336443905",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-948dafd9008e",
+   "title": "台灣獨奏家交響樂團－2027新年音樂會",
+   "category": "festival",
+   "start_date": "2027-01-03",
+   "end_date": "2027-01-10",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    },
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    },
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院大劇院",
+     "address": "臺中市西屯區惠來路二段101號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2101892767593082880",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-5af1b8c77996",
+   "title": "《被遺忘的浪漫：新世界》2026 蔡宗言小提琴演奏會",
+   "category": "festival",
+   "start_date": "2026-12-29",
+   "end_date": "2026-12-29",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2101997879263174657",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-ced647f08e4e",
+   "title": "星耀百老匯",
+   "category": "festival",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-09",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2100532931097804801",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-d10b9a183f65",
+   "title": "2026聖采琪聯合弦樂團巡迴音樂會",
+   "category": "festival",
+   "start_date": "2026-12-29",
+   "end_date": "2026-12-29",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2105120900576104449",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-2e9928d53996",
+   "title": "老歌神韻風華再現音樂會",
+   "category": "festival",
+   "start_date": "2026-12-30",
+   "end_date": "2026-12-30",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2105958106013474816",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-352edc42ea0d",
+   "title": "《我是狗蟻你是花》臺灣作曲家林育伶作品專場音樂會",
+   "category": "festival",
+   "start_date": "2027-01-17",
+   "end_date": "2027-01-27",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院小劇場",
+     "address": "臺中市西屯區惠來路二段101號"
+    },
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2108084077468188672",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-caea1dffdc2d",
+   "title": "《迴響》陳品樺薩克斯風獨奏會",
+   "category": "festival",
+   "start_date": "2027-01-10",
+   "end_date": "2027-01-10",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2102676808717668353",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-4a0a701c734a",
+   "title": "為愛而生",
+   "category": "festival",
+   "start_date": "2026-12-28",
+   "end_date": "2026-12-28",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2104822363661111297",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-27ae4e5fdc49",
+   "title": "十鼓藝術季-2027韓國亂打秀 NANTA Highlight Show",
+   "category": "festival",
+   "start_date": "2027-02-06",
+   "end_date": "2027-02-14",
+   "locations": [
+    {
+     "county": "臺南市",
+     "town": "仁德區",
+     "venue": "十鼓文創園區 夢糖劇場",
+     "address": "臺南市仁德區文華路二段326號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2107747027374047233",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-7368a6f47c49",
+   "title": "音樂方程式",
+   "category": "festival",
+   "start_date": "2026-12-30",
+   "end_date": "2027-01-02",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院小劇場",
+     "address": "臺中市西屯區惠來路二段101號"
+    },
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2105917797508464641",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-e5262cfa8348",
+   "title": "2026許志瑜鋼琴獨奏會",
+   "category": "festival",
+   "start_date": "2026-12-28",
+   "end_date": "2026-12-28",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2108030035545325569",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f714c88f69bd",
+   "title": "2026 NTT歲末音樂會《那麼派-動靜皆宜樂舞派對》",
+   "category": "festival",
+   "start_date": "2026-12-31",
+   "end_date": "2026-12-31",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院大劇院",
+     "address": "臺中市西屯區惠來路二段101號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2100846261949403137",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-6a242da66861",
+   "title": "向貝多芬致敬｜吉爾特伯格 × TSO I",
+   "category": "festival",
+   "start_date": "2027-01-06",
+   "end_date": "2027-01-06",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2089260297614872577",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-e307a1e16875",
+   "title": "向貝多芬致敬｜吉爾特伯格 × TSO II",
+   "category": "festival",
+   "start_date": "2027-01-08",
+   "end_date": "2027-01-08",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2089980031975464960",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-449044115534",
+   "title": "藝聲家《千秋管弦之夜》2027夢想啟航",
+   "category": "festival",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-31",
+   "locations": [
+    {
+     "county": "新北市",
+     "town": "蘆洲區",
+     "venue": "功學社音樂廳",
+     "address": "新北市蘆洲區中山二路162號2樓"
+    },
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "臺北市中山堂中正廳",
+     "address": "臺北市中正區延平南路98號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2105869345880174593",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-b9644afa58b4",
+   "title": "《雙城樂章》虹韻新春音樂會",
+   "category": "festival",
+   "start_date": "2027-02-27",
+   "end_date": "2027-02-27",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2107728173323550721",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-77a5e0bbe2bd",
+   "title": "蔡珂宜Chloe Chua－2027亞洲巡迴音樂會台灣首演",
+   "category": "festival",
+   "start_date": "2027-01-02",
+   "end_date": "2027-01-10",
    "locations": [
     {
      "county": "高雄市",
      "town": "鹽埕區",
-     "venue": "高雄市音樂館演奏廳",
+     "venue": "高雄市音樂館",
+     "address": "高雄市鹽埕區河西路99號"
+    },
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    },
+    {
+     "county": "桃園市",
+     "town": "中壢區",
+     "venue": "中壢藝術館音樂廳",
+     "address": "桃園市中壢區中美路16號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2108010089152028673",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f4c1db6a43c0",
+   "title": "孫小媚大提琴獨奏會《羅斯托波維奇委託創作大提琴作品》",
+   "category": "festival",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-09",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2108023234678923264",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-36dc50b94cdd",
+   "title": "【奧影流光】高雄之音管樂團第54場定期音樂會",
+   "category": "festival",
+   "start_date": "2027-01-02",
+   "end_date": "2027-01-02",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2108036054516785153",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-3b7a0198aaf8",
+   "title": "《致斯拉瓦》詹書婷2026大提琴獨奏會",
+   "category": "festival",
+   "start_date": "2026-12-30",
+   "end_date": "2026-12-30",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2109585817105657856",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-cf808a96a94b",
+   "title": "劉宜學鋼琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-09",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2105876911001059329",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-3541b9464788",
+   "title": "激情義大利 -- 與李斯特同遊",
+   "category": "festival",
+   "start_date": "2027-01-08",
+   "end_date": "2027-01-08",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2112397802711756801",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-3b62f2e1965d",
+   "title": "《天織星光2》和諧之聲歌手新年音樂會",
+   "category": "festival",
+   "start_date": "2027-01-01",
+   "end_date": "2027-01-01",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2112446898907934721",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-222b02a80435",
+   "title": "柏林愛樂中提琴首席梅第揚 全本巴赫無伴奏大提琴組曲",
+   "category": "festival",
+   "start_date": "2027-01-25",
+   "end_date": "2027-01-25",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2109220205655908353",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-93c0252bef65",
+   "title": "瓦洛金2027鋼琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-03-15",
+   "end_date": "2027-03-15",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2109223228739743745",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f4ab431d37d5",
+   "title": "路易沙達2027鋼琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-03-23",
+   "end_date": "2027-03-25",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    },
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2109225538266103809",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-26c54c69cbc8",
+   "title": "《樂舞－貓・武藏・小次郎》",
+   "category": "festival",
+   "start_date": "2027-02-21",
+   "end_date": "2027-06-05",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院中劇院",
+     "address": "臺中市西屯區惠來路二段101號"
+    },
+    {
+     "county": "高雄市",
+     "town": "苓雅區",
+     "venue": "高雄市文化中心至善廳",
+     "address": "高雄市苓雅區五福一路67號"
+    },
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "水源劇場",
+     "address": "臺北市中正區羅斯福路四段92號10樓"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2112418844367187968",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-6a4f96c01f46",
+   "title": "愛與命定的形塑-古諾《羅密歐與茱麗葉》歌劇選粹",
+   "category": "festival",
+   "start_date": "2027-01-12",
+   "end_date": "2027-01-12",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "南港區",
+     "venue": "台北生技園區多功能廳",
+     "address": "臺北市南港區忠孝東路七段508號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2112448938955415553",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-8da255f05ede",
+   "title": "《四季》2026台北青管系列音樂會",
+   "category": "festival",
+   "start_date": "2026-12-29",
+   "end_date": "2026-12-29",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2112038520336478209",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-6d10a52d474d",
+   "title": "行過山河 ‧ 遇見星空",
+   "category": "festival",
+   "start_date": "2027-01-07",
+   "end_date": "2027-01-07",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2114001967207419904",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-c211a9ca12d3",
+   "title": "福爾摩沙指揮選粹系列II-脈動Pulse",
+   "category": "festival",
+   "start_date": "2027-01-02",
+   "end_date": "2027-01-02",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "大東文化藝術中心",
+     "address": "高雄市鳳山區光遠路161號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2110639893261393921",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-13b4c8857943",
+   "title": "【骰子】劉泑汝揚琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-01-30",
+   "end_date": "2027-01-30",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2112009007235543040",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-717bbcfabbe9",
+   "title": "It’s Musical Time",
+   "category": "festival",
+   "start_date": "2027-01-03",
+   "end_date": "2027-01-03",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "北區",
+     "venue": "臺中市中山堂",
+     "address": "臺中市北區學士路98號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2113186316375109633",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-3df12f00e71b",
+   "title": "鋼琴三重奏",
+   "category": "festival",
+   "start_date": "2027-01-30",
+   "end_date": "2027-01-30",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2087515566622605313",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-e6b33d754fd4",
+   "title": "詩與歌",
+   "category": "festival",
+   "start_date": "2027-01-07",
+   "end_date": "2027-01-07",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院小劇場",
+     "address": "臺中市西屯區惠來路二段101號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2098318032117485569",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-60d2235b4103",
+   "title": "2027鑼鼓齊鳴慶豐收音樂會",
+   "category": "festival",
+   "start_date": "2027-02-14",
+   "end_date": "2027-02-14",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2110924648752168960",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f4a8898a2dec",
+   "title": "媽咪住的地方UKE音樂會",
+   "category": "festival",
+   "start_date": "2027-01-25",
+   "end_date": "2027-01-25",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2112377334473117696",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f1ed557f5d1a",
+   "title": "NSO黃俊文與好朋友們《浪漫迴廊》 (雲林場)",
+   "category": "festival",
+   "start_date": "2027-01-08",
+   "end_date": "2027-01-08",
+   "locations": [
+    {
+     "county": "雲林縣",
+     "town": "西螺鎮",
+     "venue": "聲泊廳",
+     "address": "雲林縣西螺鎮中山路229巷12號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2116094886586388481",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-9b4d46ec99f3",
+   "title": "【ESO大師精選】命運迴旋--梵志登與ESO",
+   "category": "festival",
+   "start_date": "2027-01-22",
+   "end_date": "2027-01-23",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2115013521218473985",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-1922d5c6cffa",
+   "title": "2027路耀祖小提琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-02-14",
+   "end_date": "2027-02-14",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2109856372308971521",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-22a099bd9499",
+   "title": "《傳承．希望．愛》Unicque Taiwan 慈善音樂百老匯",
+   "category": "festival",
+   "start_date": "2027-01-23",
+   "end_date": "2027-01-23",
+   "locations": [
+    {
+     "county": "屏東縣",
+     "town": "屏東市",
+     "venue": "屏東演藝廳音樂廳",
+     "address": "屏東縣屏東市民生路4-17號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2112102874435055617",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-8ca9d7b5c410",
+   "title": "【十載弦音】巫采蓉胡琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-09",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鹽埕區",
+     "venue": "高雄市音樂館",
      "address": "高雄市鹽埕區河西路99號"
     }
    ],
-   "ticket": "paid",
-   "price": "500",
-   "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GIUBEO",
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2114896588664922112",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
-   "id": "c-moc-aa63daa562d9",
-   "title": "2026 鄭晟河x金永所 台灣巡迴演奏會",
+   "id": "c-moc-cdb23a42d440",
+   "title": "林佳田男高音獻聲衛武營",
    "category": "festival",
-   "start_date": "2026-12-27",
-   "end_date": "2026-12-27",
+   "start_date": "2027-02-03",
+   "end_date": "2027-02-03",
    "locations": [
     {
-     "address": "高雄市鹽埕區河西路99號",
      "county": "高雄市",
-     "town": "鹽埕區",
-     "venue": "高雄市音樂館演奏廳"
-    },
-    {
-     "address": "臺中市北區金龍街112號",
-     "county": "臺中市",
-     "town": "北區",
-     "venue": "新民高中藝術中心音樂廳"
-    },
-    {
-     "address": "臺北市新生南路三段30號2樓",
-     "county": "臺北市",
-     "town": "大安區",
-     "venue": "福華國際文教會館卓越堂"
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
     }
    ],
-   "ticket": "paid",
-   "price": "2200、1800、1400、1000",
-   "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GRIMGD",
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2115665451293696001",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-4f12a30ff3c3",
+   "title": "義聲璀璨II - 女高音羅心汝及男中音李仁傑歌劇選粹音樂會",
+   "category": "festival",
+   "start_date": "2027-01-22",
+   "end_date": "2027-01-22",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2115683243310223361",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f9c122821d5e",
+   "title": "憶起巴洛克V：笛聲悠悠的浪漫",
+   "category": "festival",
+   "start_date": "2027-01-24",
+   "end_date": "2027-01-24",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2115708065185161216",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-de49b9ab2c88",
+   "title": "一場單純的音樂會",
+   "category": "festival",
+   "start_date": "2027-01-24",
+   "end_date": "2027-01-24",
+   "locations": [
+    {
+     "county": "臺南市",
+     "town": "中西區",
+     "venue": "涴莎藝術展演中心-藝術館A",
+     "address": "臺南市中西區永華一街59號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2117510514034548737",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-7646b8901ecc",
+   "title": "《人聲壯遊VII琥珀个歌》台北愛樂青年合唱團",
+   "category": "festival",
+   "start_date": "2027-01-10",
+   "end_date": "2027-01-10",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2117135115734577153",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-6536f7aa197d",
+   "title": "金色童年，弦音飛揚-麗澤弦樂團音樂會",
+   "category": "festival",
+   "start_date": "2027-01-23",
+   "end_date": "2027-01-23",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鹽埕區",
+     "venue": "高雄市音樂館",
+     "address": "高雄市鹽埕區河西路99號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2110697033891254273",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -2094,7 +4304,139 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I5ROJP",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-d8d048762a8f",
+   "title": "2027 許凱閔室內音樂會『音樂旅行』",
+   "category": "festival",
+   "start_date": "2027-01-10",
+   "end_date": "2027-01-10",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2095784978943721473",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-9117ce44130a",
+   "title": "《探戈的六種凝望》｜ 四重奏之夜",
+   "category": "festival",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-09",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中山區",
+     "venue": "禾禾文化空間",
+     "address": "臺北市中山區南京東路三段9號4樓"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2116103638126772225",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-a1db64c89c5e",
+   "title": "《探戈的午後述說》｜ 人聲與班多鈕",
+   "category": "festival",
+   "start_date": "2027-01-10",
+   "end_date": "2027-01-10",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中山區",
+     "venue": "禾禾文化空間",
+     "address": "臺北市中山區南京東路三段9號4樓"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2116108060006703105",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-99e587a1cd5d",
+   "title": "心之所向Beyond the Compass──李承晏2027鋼琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-16",
+   "locations": [
+    {
+     "county": "臺南市",
+     "town": "中西區",
+     "venue": "涴莎藝術展演中心-藝術館A",
+     "address": "臺南市中西區永華一街59號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2117101107033649153",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-835c177defa1",
+   "title": "宜蘭搖擺到紐約!-蘭燈爵士團新年音樂會",
+   "category": "festival",
+   "start_date": "2027-01-03",
+   "end_date": "2027-01-03",
+   "locations": [
+    {
+     "county": "宜蘭縣",
+     "town": "宜蘭市",
+     "venue": "宜蘭演藝廳",
+     "address": "宜蘭縣宜蘭市中山路二段482號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2117445150397403136",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-da74998f3ba2",
+   "title": "台大合唱團 2027 冬季音樂會《水之敘嶼》",
+   "category": "festival",
+   "start_date": "2027-01-22",
+   "end_date": "2027-01-24",
+   "locations": [
+    {
+     "county": "苗栗縣",
+     "town": "竹南鎮",
+     "venue": "苗北藝文中心演藝廳",
+     "address": "苗栗縣竹南鎮公園路206號"
+    },
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2117517393538945025",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -2116,7 +4458,733 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I73209",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-21415ccd19f8",
+   "title": "「創樂者」點亮百老匯 創樂者藝術～下午茶音樂篇",
+   "category": "festival",
+   "start_date": "2027-01-30",
+   "end_date": "2027-01-31",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "臺北市中山堂光復廳",
+     "address": "臺北市中正區延平南路98號-秀山門入場"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2094335257330524161",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-5c62c420ea64",
+   "title": "迴響千年：從素歌到靈歌的生命足跡",
+   "category": "festival",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-09",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "南港區",
+     "venue": "台北生技園區多功能廳",
+     "address": "臺北市南港區忠孝東路七段508號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2114980087484833793",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-6177300c07de",
+   "title": "朱宗慶打擊樂團《動能∞無限》",
+   "category": "festival",
+   "start_date": "2027-01-23",
+   "end_date": "2027-01-23",
+   "locations": [
+    {
+     "county": "雲林縣",
+     "town": "斗六市",
+     "venue": "國立雲林科技大學-雲泰表演廳",
+     "address": "雲林縣斗六市大學路三段123號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2117869085123653633",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-76d49a4fe7ea",
+   "title": "跟著琴鍵去旅行－顏竹君&顏齊慧雙鋼琴音樂會",
+   "category": "festival",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-09",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2118170040822145025",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-ab9e259956fb",
+   "title": "陽光20-200貝多芬 總監嚴選‧琴聲‧情深",
+   "category": "festival",
+   "start_date": "2027-01-22",
+   "end_date": "2027-01-22",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "臺北市中山堂中正廳",
+     "address": "臺北市中正區延平南路98號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2115357988349140993",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-1b3a6edb7ecf",
+   "title": "金車2027獨奏之夜 - 陸逸軒鋼琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-01-02",
+   "end_date": "2027-01-02",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2114340307123310592",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-8d8999fe0140",
+   "title": "狂美《宮崎駿動畫配樂II》交響音樂會-2027燦爛續作、封箱倒數",
+   "category": "festival",
+   "start_date": "2027-02-26",
+   "end_date": "2027-04-11",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "北區",
+     "venue": "臺中市中山堂",
+     "address": "臺中市北區學士路98號"
+    },
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    },
+    {
+     "county": "桃園市",
+     "town": "桃園區",
+     "venue": "桃園展演中心展演廳",
+     "address": "桃園市桃園區中正路1188號"
+    },
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院大劇院",
+     "address": "臺中市西屯區惠來路二段101號"
+    },
+    {
+     "county": "臺北市",
+     "town": "士林區",
+     "venue": "臺北表演藝術中心 大劇院",
+     "address": "臺北市士林區劍潭路1號"
+    },
+    {
+     "county": "苗栗縣",
+     "town": "竹南鎮",
+     "venue": "苗北藝文中心演藝廳",
+     "address": "苗栗縣竹南鎮公園路206號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2112827249197789184",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-7bd89f2fdda4",
+   "title": "《半夜場｜跨線 禾禾×半線2027跨年音樂會》",
+   "category": "festival",
+   "start_date": "2026-12-31",
+   "end_date": "2027-01-01",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中山區",
+     "venue": "禾禾文化空間",
+     "address": "臺北市中山區南京東路三段9號4樓"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2118599006344454145",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-b76e551cc12c",
+   "title": "絢麗系列 - 馬洛費耶夫鋼琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-01-05",
+   "end_date": "2027-01-05",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2116506394101301249",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-98b48117ce73",
+   "title": "CUBE BAND 2027當代作曲家專場《Coalesce》",
+   "category": "festival",
+   "start_date": "2027-01-29",
+   "end_date": "2027-01-30",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院實驗劇場",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2117080588855042049",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-2e4123e19331",
+   "title": "Flutopia 長笛六重奏音樂會",
+   "category": "festival",
+   "start_date": "2026-12-30",
+   "end_date": "2026-12-30",
+   "locations": [
+    {
+     "county": "新北市",
+     "town": "蘆洲區",
+     "venue": "功學社音樂廳",
+     "address": "新北市蘆洲區中山二路162號2樓"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2117508823277613056",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-3627f1cf4555",
+   "title": "政大管樂團115學年上學期期末公演《未竟之光》",
+   "category": "festival",
+   "start_date": "2027-01-07",
+   "end_date": "2027-01-07",
+   "locations": [
+    {
+     "county": "新北市",
+     "town": "蘆洲區",
+     "venue": "功學社音樂廳",
+     "address": "新北市蘆洲區中山二路162號2樓"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2118198201363218433",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-54280a5eb34b",
+   "title": "《從詩到歌：男高音的聲音旅程》",
+   "category": "festival",
+   "start_date": "2026-12-30",
+   "end_date": "2026-12-30",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鹽埕區",
+     "venue": "高雄市音樂館",
+     "address": "高雄市鹽埕區河西路99號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2118601205040037889",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-d89e6f1ce740",
+   "title": "《滿城花事》桃園市國樂團2027臺灣歌劇",
+   "category": "festival",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-16",
+   "locations": [
+    {
+     "county": "桃園市",
+     "town": "中壢區",
+     "venue": "中壢藝術館音樂廳",
+     "address": "桃園市中壢區中美路16號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2119370738373636096",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-6f22d8ac6d80",
+   "title": "《和鳴・迎春》桃園市國樂團新春音樂會",
+   "category": "festival",
+   "start_date": "2027-02-20",
+   "end_date": "2027-02-20",
+   "locations": [
+    {
+     "county": "桃園市",
+     "town": "中壢區",
+     "venue": "中壢藝術館音樂廳",
+     "address": "桃園市中壢區中美路16號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2120153352416075777",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-9ae3cc73a227",
+   "title": "《青鋒初鳴》桃園之星．芽綠迎風 VIII",
+   "category": "festival",
+   "start_date": "2027-03-28",
+   "end_date": "2027-03-28",
+   "locations": [
+    {
+     "county": "桃園市",
+     "town": "中壢區",
+     "venue": "中壢藝術館音樂廳",
+     "address": "桃園市中壢區中美路16號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2120161491588341761",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-d8a50f6159de",
+   "title": "十鼓藝術季-2027魔法夜祭二 神之島",
+   "category": "festival",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-16",
+   "locations": [
+    {
+     "county": "臺南市",
+     "town": "仁德區",
+     "venue": "十鼓文創園區 夢糖劇場",
+     "address": "臺南市仁德區文華路二段326號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2118227745058304001",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-60c260c3bfab",
+   "title": "當貝森朵夫遇見胡琴－維也納鋼琴、大提琴與二胡三重奏",
+   "category": "festival",
+   "start_date": "2027-02-18",
+   "end_date": "2027-02-25",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    },
+    {
+     "county": "新竹市",
+     "town": "東區",
+     "venue": "國立清華大學台積館孫運璿演講廳",
+     "address": "新竹市東區寶山路621號"
+    },
+    {
+     "county": "臺中市",
+     "town": "西區",
+     "venue": "臺中市立大墩文化中心演講廳",
+     "address": "臺中市西區英才路600號"
+    },
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    },
+    {
+     "county": "臺南市",
+     "town": "仁德區",
+     "venue": "奇美博物館奇美廳",
+     "address": "臺南市仁德區文華路二段66號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2112449348419219457",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-c401507637fb",
+   "title": "德奧靈魂與斯拉夫之春－帕維爾．卡奇諾夫鋼琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-02-19",
+   "end_date": "2027-02-28",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    },
+    {
+     "county": "新竹市",
+     "town": "東區",
+     "venue": "國立清華大學台積館孫運璿演講廳",
+     "address": "新竹市東區寶山路621號"
+    },
+    {
+     "county": "臺南市",
+     "town": "仁德區",
+     "venue": "奇美博物館奇美廳",
+     "address": "臺南市仁德區文華路二段66號"
+    },
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    },
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院小劇場",
+     "address": "臺中市西屯區惠來路二段101號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2115286399485198336",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-7ae840a7ac4b",
+   "title": "管樂奇幻之旅 - 張佳韻與谷韻室內樂集",
+   "category": "festival",
+   "start_date": "2027-01-17",
+   "end_date": "2027-01-17",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西區",
+     "venue": "國立臺中教育大學寶成演藝廳",
+     "address": "臺中市西區民生路227號-英才校區"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2120039012702593025",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-25de1d4161f0",
+   "title": "就是愛炫5－華韻流彩",
+   "category": "festival",
+   "start_date": "2027-01-10",
+   "end_date": "2027-01-10",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "大東文化藝術中心",
+     "address": "高雄市鳳山區光遠路161號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2120799522899263489",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-9a715b3a3695",
+   "title": "交響．命運之聲",
+   "category": "festival",
+   "start_date": "2027-01-24",
+   "end_date": "2027-01-24",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "大東文化藝術中心",
+     "address": "高雄市鳳山區光遠路161號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2120804577930952705",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-037359a3f76d",
+   "title": "《新境》Dr. Blue 口琴音樂會",
+   "category": "festival",
+   "start_date": "2027-01-13",
+   "end_date": "2027-01-13",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "中正紀念堂演藝廳",
+     "address": "臺北市中正區中山南路21號，藍白建築1樓"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2117090876064763905",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-371f6ac5ab6a",
+   "title": "2027 安寧鋼琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-02-13",
+   "end_date": "2027-02-14",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    },
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院中劇院",
+     "address": "臺中市西屯區惠來路二段101號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2117913779421556737",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-6f132b949fe6",
+   "title": "2027 瑞光樂集《潮記》",
+   "category": "festival",
+   "start_date": "2027-01-16",
+   "end_date": "2027-02-17",
+   "locations": [
+    {
+     "county": "臺南市",
+     "town": "新營區",
+     "venue": "臺南新營文化中心演藝廳",
+     "address": "臺南市新營區中正路23號"
+    },
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院小劇場",
+     "address": "臺中市西屯區惠來路二段101號"
+    },
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2111026550069465089",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-832f0ade4f39",
+   "title": "大師系列 - 席夫：未竟之路 - 賦格的藝術",
+   "category": "festival",
+   "start_date": "2027-02-04",
+   "end_date": "2027-02-04",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2119436667967721473",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-e03715397d5d",
+   "title": "力晶2027藝文饗宴-率性與神祕：席夫爵士鋼琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-02-03",
+   "end_date": "2027-02-03",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2120062000470761473",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-c42a30140e52",
+   "title": "【2027衛武營小時光】恐龍的皮《恐龍木乃伊之復活の小時光》",
+   "category": "festival",
+   "start_date": "2027-02-17",
+   "end_date": "2027-02-17",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2115613410584772608",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-963cc4d94ff8",
+   "title": "【2027衛武營小時光】明和電機《開箱啦！社長與他的造音好朋友》",
+   "category": "festival",
+   "start_date": "2027-03-17",
+   "end_date": "2027-03-17",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2117235334010728448",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-12968445d385",
+   "title": "2027齊瑪曼鋼琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-03-16",
+   "end_date": "2027-03-17",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2118601152183934977",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -2138,7 +5206,49 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IL6U7T",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-ddbac36fc596",
+   "title": "《號角齊鳴》",
+   "category": "festival",
+   "start_date": "2027-02-03",
+   "end_date": "2027-02-03",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "苓雅區",
+     "venue": "高雄市文化中心至善廳",
+     "address": "高雄市苓雅區五福一路67號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2122569332918222849",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-e233678de8a7",
+   "title": "史詩與交響-TCO學院國樂團音樂會",
+   "category": "festival",
+   "start_date": "2027-03-27",
+   "end_date": "2027-03-27",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "臺北市中山堂中正廳",
+     "address": "臺北市中正區延平南路98號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2117196416535519232",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -2160,7 +5270,1027 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOQV6P",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-179b28a6dc78",
+   "title": "巴黎之吻 2027雅卓藝術長笛團音樂會",
+   "category": "festival",
+   "start_date": "2027-03-28",
+   "end_date": "2027-03-28",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2114958895218429953",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-bca50316a35f",
+   "title": "《六迴・間奏 The 6th Intermezzi》",
+   "category": "festival",
+   "start_date": "2027-01-31",
+   "end_date": "2027-01-31",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "誠品表演廳",
+     "address": "臺北市信義區菸廠路88號B1"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2121161903505502208",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-7a284dee72f0",
+   "title": "喣春聞笛-楊智越長笛演奏會",
+   "category": "festival",
+   "start_date": "2027-01-03",
+   "end_date": "2027-01-03",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2117165466034515968",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-b04fa6156081",
+   "title": "【TCO】墨染絲弦-2027臺北市傳統藝術季開幕音樂會",
+   "category": "festival",
+   "start_date": "2027-03-24",
+   "end_date": "2027-03-24",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2117187674823401472",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-48ae143284e9",
+   "title": "2027探索管風琴音樂《與管風琴初次相遇》－舞台零距離體驗場",
+   "category": "festival",
+   "start_date": "2027-02-24",
+   "end_date": "2027-02-24",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2120063569081012224",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-5f5e04835eac",
+   "title": "武營鬆一下自由移動體驗場《日光漫步曲》",
+   "category": "festival",
+   "start_date": "2027-03-24",
+   "end_date": "2027-03-24",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2120075889075359745",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-fff37dc7d31a",
+   "title": "【歌行】以樂相知，以歌同行",
+   "category": "festival",
+   "start_date": "2027-01-06",
+   "end_date": "2027-01-06",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "臺北市中山堂中正廳",
+     "address": "臺北市中正區延平南路98號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2110634685822369793",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-9030e4614ea8",
+   "title": "樂在途中",
+   "category": "festival",
+   "start_date": "2027-01-31",
+   "end_date": "2027-01-31",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "豐原區",
+     "venue": "臺中市葫蘆墩文化中心演奏廳",
+     "address": "臺中市豐原區圓環東路782號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2116015245426507777",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-7db996e82bd2",
+   "title": "【2027新藝術樂季 I】 『雋永・生命之歌』理查・史特勞斯與當代之聲",
+   "category": "festival",
+   "start_date": "2027-02-22",
+   "end_date": "2027-02-22",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2117173703681126401",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-4c81ac254b9f",
+   "title": "廖昶智2027短笛獨奏會《Piccolo Connections》",
+   "category": "festival",
+   "start_date": "2027-01-17",
+   "end_date": "2027-01-17",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "士林區",
+     "venue": "東吳大學松怡廳",
+     "address": "臺北市士林區臨溪路70號第二教研大樓二樓"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2120412865517821953",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-fb41be5e0183",
+   "title": "桐樂管樂團年度音樂會",
+   "category": "festival",
+   "start_date": "2027-01-10",
+   "end_date": "2027-01-10",
+   "locations": [
+    {
+     "county": "新北市",
+     "town": "樹林區",
+     "venue": "樹林藝文中心演藝廳",
+     "address": "新北市樹林區樹新路40-8號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2122938463649124352",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-96209cbc53a7",
+   "title": "2027 穆貝爾鋼琴獨奏會：莫札特 X 史克里亞賓",
+   "category": "festival",
+   "start_date": "2027-01-10",
+   "end_date": "2027-03-07",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院小劇場",
+     "address": "臺中市西屯區惠來路二段101號"
+    },
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2122169001320763393",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-cfc8dd09f5e6",
+   "title": "紀頌恩木琴獨奏會《遇見荷蘭》",
+   "category": "festival",
+   "start_date": "2026-12-29",
+   "end_date": "2026-12-29",
+   "locations": [
+    {
+     "county": "新北市",
+     "town": "蘆洲區",
+     "venue": "功學社音樂廳",
+     "address": "新北市蘆洲區中山二路162號2樓"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2122521925360144385",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-fedb64d1e0ad",
+   "title": "狂美十週年系列音樂會II《漫旅地平線》",
+   "category": "festival",
+   "start_date": "2027-02-23",
+   "end_date": "2027-02-23",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院大劇院",
+     "address": "臺中市西屯區惠來路二段101號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2109585753516732417",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-4d3a366c9f93",
+   "title": "2027 NTT Arts NOVA Max Cooper 3D/AV沉浸音像《Feeling Is Structure》",
+   "category": "festival",
+   "start_date": "2027-03-27",
+   "end_date": "2027-03-27",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院大劇院",
+     "address": "臺中市西屯區惠來路二段101號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2114991814943182849",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-772a7facef36",
+   "title": "2027 NTT Arts NOVA 電音狂想╳超維度╳江戶未來世《電電樂》",
+   "category": "festival",
+   "start_date": "2027-03-27",
+   "end_date": "2027-03-28",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院中劇院",
+     "address": "臺中市西屯區惠來路二段101號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2118235458161700865",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-e8cc1366baa1",
+   "title": "Give Me FIve - 基隆少年合唱團五周年團慶音樂會",
+   "category": "festival",
+   "start_date": "2027-01-03",
+   "end_date": "2027-01-03",
+   "locations": [
+    {
+     "county": "基隆市",
+     "town": "中正區",
+     "venue": "基隆表演藝術中心演藝廳",
+     "address": "基隆市中正區信一路181號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2121121356337750017",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f01f9c8fc0da",
+   "title": "跨樂鋼琴三重奏 跨樂知音II",
+   "category": "festival",
+   "start_date": "2027-01-23",
+   "end_date": "2027-01-23",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2122208767293202433",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-ac44069c8d40",
+   "title": "日月光藝文饗宴 史蒂芬．伊瑟利斯 ╳ 臺灣名家室內樂",
+   "category": "festival",
+   "start_date": "2027-03-05",
+   "end_date": "2027-03-05",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2106008774544355329",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-5e004c9400fa",
+   "title": "2027TIFA 史蒂芬．伊瑟利斯 大提琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-03-06",
+   "end_date": "2027-03-06",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2106009544354365440",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-5bdd802efc9b",
+   "title": "力晶2027藝文饗宴 齊瑪曼鋼琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-03-12",
+   "end_date": "2027-03-13",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2107074370242961409",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-b4ddbaabaa17",
+   "title": "2027TIFA 聲影如詩－侯孝賢的音樂紀行",
+   "category": "festival",
+   "start_date": "2027-03-27",
+   "end_date": "2027-03-27",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2107079727252262913",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-afd7cd8e1231",
+   "title": "2027TIFA 假聲男高音雅各．奧林斯基《#LetsBaRock》",
+   "category": "festival",
+   "start_date": "2027-02-20",
+   "end_date": "2027-02-20",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2107086391514165249",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-650c4b3216f0",
+   "title": "《銀色天鵝》桃園室內合唱團2027冬季音樂會",
+   "category": "festival",
+   "start_date": "2027-01-25",
+   "end_date": "2027-01-25",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2121077124891594753",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-79925791959c",
+   "title": "臺灣國樂團《聲動．無界》",
+   "category": "festival",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-16",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "士林區",
+     "venue": "臺灣戲曲中心大表演廳",
+     "address": "臺北市士林區文林路751號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2121158493177040897",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-9b4a15ff8971",
+   "title": "臺灣國樂團《雙管齊鳴》",
+   "category": "festival",
+   "start_date": "2027-02-19",
+   "end_date": "2027-02-19",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2121165397441429505",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-db7a9d2cfd80",
+   "title": "2027 汪奕聞鋼琴獨奏會 ─ 貝多芬逝世200週年系列",
+   "category": "festival",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-09",
+   "locations": [
+    {
+     "county": "臺南市",
+     "town": "中西區",
+     "venue": "涴莎藝術展演中心-藝術館A",
+     "address": "臺南市中西區永華一街59號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2125863999089233921",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-60d82d4a6e24",
+   "title": "2027國際大師鋼琴藝術節明日之星音樂會暨選拔賽",
+   "category": "festival",
+   "start_date": "2027-01-31",
+   "end_date": "2027-02-01",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2112393151347453953",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-8902c4d05912",
+   "title": "碎影．海聲．人間",
+   "category": "festival",
+   "start_date": "2027-01-23",
+   "end_date": "2027-01-23",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "大東文化藝術中心",
+     "address": "高雄市鳳山區光遠路161號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2121132543939026945",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-afe02557e950",
+   "title": "新北市交響樂團《金色樂章：維也納之夜》",
+   "category": "festival",
+   "start_date": "2026-12-31",
+   "end_date": "2026-12-31",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2122609284295954433",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-c8a66e4fe875",
+   "title": "胡志瑋與蘇孟風 長笛與吉他室內樂音樂會",
+   "category": "festival",
+   "start_date": "2027-02-22",
+   "end_date": "2027-02-22",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2122880813390893057",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f49f0741bfb2",
+   "title": "力晶2027藝文饗宴：馬太受難曲三百年-萊比錫布商大廈管絃樂團與聖多馬少年合唱團",
+   "category": "festival",
+   "start_date": "2027-03-17",
+   "end_date": "2027-03-17",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2124784896723058688",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-ab522d1df0d0",
+   "title": "陣頭劇場《守破離》",
+   "category": "festival",
+   "start_date": "2027-01-02",
+   "end_date": "2027-01-03",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院小劇場",
+     "address": "臺中市西屯區惠來路二段101號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2125767392604741633",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-fb46dbe3318d",
+   "title": "2027鹿鳴弦耕古琴音樂會",
+   "category": "festival",
+   "start_date": "2027-02-27",
+   "end_date": "2027-03-06",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院小劇場",
+     "address": "臺中市西屯區惠來路二段101號"
+    },
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2109478593695903745",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-ece0985256ed",
+   "title": "八手交響 ．四十指間",
+   "category": "festival",
+   "start_date": "2027-02-21",
+   "end_date": "2027-03-01",
+   "locations": [
+    {
+     "county": "桃園市",
+     "town": "桃園區",
+     "venue": "桃園市政府文化局演藝廳",
+     "address": "桃園市桃園區縣府路21號"
+    },
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院小劇場",
+     "address": "臺中市西屯區惠來路二段101號"
+    },
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2112816460867366913",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-597849e43e7d",
+   "title": "心的旅程",
+   "category": "festival",
+   "start_date": "2027-02-28",
+   "end_date": "2027-02-28",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院中劇院",
+     "address": "臺中市西屯區惠來路二段101號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2117824475371233281",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-af454551906f",
+   "title": "《頂尖對決X》陳冠宇＆陳文婉 2027四手聯彈音樂會",
+   "category": "festival",
+   "start_date": "2027-01-23",
+   "end_date": "2027-01-23",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2118190479046057985",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-9e85750d683c",
+   "title": "2027中華國樂團新年音樂會",
+   "category": "festival",
+   "start_date": "2027-02-15",
+   "end_date": "2027-02-15",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2118238909658841089",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f4ccd91095c0",
+   "title": "2027傑優青少年打擊樂團年度音樂會《擊次方》",
+   "category": "festival",
+   "start_date": "2027-03-06",
+   "end_date": "2027-04-25",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "北區",
+     "venue": "臺中市中山堂",
+     "address": "臺中市北區學士路98號"
+    },
+    {
+     "county": "桃園市",
+     "town": "桃園區",
+     "venue": "桃園展演中心展演廳",
+     "address": "桃園市桃園區中正路1188號"
+    },
+    {
+     "county": "新北市",
+     "town": "新莊區",
+     "venue": "新莊文化藝術中心演藝廳",
+     "address": "新北市新莊區中平路133號"
+    },
+    {
+     "county": "新北市",
+     "town": "板橋區",
+     "venue": "臺藝表演廳",
+     "address": "新北市板橋區大觀路一段59號"
+    },
+    {
+     "county": "高雄市",
+     "town": "小港區",
+     "venue": "高雄市立社會教育館演藝廳",
+     "address": "高雄市小港區學府路115號"
+    },
+    {
+     "county": "臺南市",
+     "town": "歸仁區",
+     "venue": "臺南歸仁文化中心演藝廳",
+     "address": "臺南市歸仁區信義南路78號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2123253505472794625",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-ff999665ff2c",
+   "title": "《光的樣貌》2027王冠傑單簧管獨奏會",
+   "category": "festival",
+   "start_date": "2027-01-08",
+   "end_date": "2027-01-08",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2125771824423436289",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-fa26cd131773",
+   "title": "《Entre nous》未完之序",
+   "category": "festival",
+   "start_date": "2027-03-28",
+   "end_date": "2027-03-28",
+   "locations": [
+    {
+     "county": "臺南市",
+     "town": "中西區",
+     "venue": "涴莎藝術展演中心-藝術館A",
+     "address": "臺南市中西區永華一街59號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2126200085372665857",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-d0aeab792336",
+   "title": "在光中前行 花蓮黎明50週年感恩音樂會",
+   "category": "festival",
+   "start_date": "2027-03-13",
+   "end_date": "2027-03-13",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "大安區",
+     "venue": "台北福華國際文教會館卓越堂",
+     "address": "臺北市大安區新生南路三段30號2樓"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2115351178943098881",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-4f9ba7050c85",
+   "title": "薩氏夫妻 -【光境・四季】 陳力鋒、黃珮涵的聲影詩篇",
+   "category": "festival",
+   "start_date": "2027-02-13",
+   "end_date": "2027-02-13",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2126141164560220161",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-7f97b41fee48",
+   "title": "烈焰與幻影 - 黃佳瑩鋼琴獨奏會",
+   "category": "festival",
+   "start_date": "2026-12-29",
+   "end_date": "2026-12-29",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院小劇場",
+     "address": "臺中市西屯區惠來路二段101號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2125781856103006209",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-9562e0e6820d",
+   "title": "木石共鳴 演奏會",
+   "category": "festival",
+   "start_date": "2026-12-29",
+   "end_date": "2026-12-29",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中山區",
+     "venue": "NOKE忠泰樂生活 3樓大階梯",
+     "address": "臺北市中山區金泰里樂群三路200號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2127967757282078721",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-3b413cdbf453",
+   "title": "2027臺灣貝斯音樂節｜臺荷共製｜享象╳忠泰樂生活",
+   "category": "festival",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-17",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中山區",
+     "venue": "NOKE忠泰樂生活 3樓大階梯",
+     "address": "臺北市中山區金泰里樂群三路200號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2125148215066382337",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -2182,7 +6312,49 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1J7BZWS",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-114766fa1cff",
+   "title": "【2027 TSO 首席指揮】里柏瑞契、阿布杜萊默夫與TSO",
+   "category": "festival",
+   "start_date": "2027-03-19",
+   "end_date": "2027-03-19",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "臺北市中山堂中正廳",
+     "address": "臺北市中正區延平南路98號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2122620797158326272",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-7edf4e54057e",
+   "title": "【2027 TSO 名家系列】艾爾茲、莫瑟與TSO",
+   "category": "festival",
+   "start_date": "2027-03-13",
+   "end_date": "2027-03-13",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "臺北市中山堂中正廳",
+     "address": "臺北市中正區延平南路98號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2123354658994851840",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -2204,7 +6376,935 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JAG0MK",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-d3bcb9ea356f",
+   "title": "悠然弦樂團2027冬季音樂會【就是愛經典】",
+   "category": "festival",
+   "start_date": "2027-01-17",
+   "end_date": "2027-01-17",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鹽埕區",
+     "venue": "高雄市音樂館",
+     "address": "高雄市鹽埕區河西路99號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2117864584484851713",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-6d0ff685ba22",
+   "title": "百年回聲 -向史蒂芬·福斯特致敬-",
+   "category": "festival",
+   "start_date": "2027-01-10",
+   "end_date": "2027-01-10",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "南港區",
+     "venue": "台北生技園區多功能廳",
+     "address": "臺北市南港區忠孝東路七段508號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2125837326865162241",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-d0262ae79acc",
+   "title": "巴迪好拾光-巴迪2027年度公演I",
+   "category": "festival",
+   "start_date": "2027-01-01",
+   "end_date": "2027-01-01",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "南港區",
+     "venue": "台北生技園區多功能廳",
+     "address": "臺北市南港區忠孝東路七段508號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2090705365525647360",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f0b041b1124d",
+   "title": "來自美國辛辛那提交響樂團的樂音-小提琴、大提琴、鋼琴三重奏",
+   "category": "festival",
+   "start_date": "2027-01-29",
+   "end_date": "2027-01-31",
+   "locations": [
+    {
+     "county": "臺南市",
+     "town": "中西區",
+     "venue": "涴莎藝術展演中心-藝術館A",
+     "address": "臺南市中西區永華一街59號"
+    },
+    {
+     "county": "臺中市",
+     "town": "北區",
+     "venue": "新民高中藝術中心音樂廳",
+     "address": "臺中市北區金龍街112號"
+    },
+    {
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "誠品表演廳",
+     "address": "臺北市信義區菸廠路88號B1"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2125122693187174401",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-5155fc303332",
+   "title": "楓聆女聲2027年度音樂會《楓告訴我》",
+   "category": "festival",
+   "start_date": "2027-01-24",
+   "end_date": "2027-01-24",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "南港區",
+     "venue": "台北生技園區多功能廳",
+     "address": "臺北市南港區忠孝東路七段508號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2125141129494147073",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-35291bdb24fd",
+   "title": "2027女高音王秋雯獨唱會 | 世紀末的餘韻 -跨世紀的義式詠嘆",
+   "category": "festival",
+   "start_date": "2027-02-20",
+   "end_date": "2027-02-20",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2126228395618832385",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-3b1623d208c1",
+   "title": "力晶2027藝文饗宴 - 北德廣播易北愛樂樂團",
+   "category": "festival",
+   "start_date": "2027-02-18",
+   "end_date": "2027-02-18",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2127690908586717185",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-7147486179df",
+   "title": "台新銀行經典饗宴 - 北德廣播易北愛樂樂團",
+   "category": "festival",
+   "start_date": "2027-02-17",
+   "end_date": "2027-02-17",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2128039137048248321",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-62abf24c18b2",
+   "title": "李承育薩克斯風 獨奏會 ｜爵士鬧元宵",
+   "category": "festival",
+   "start_date": "2027-02-20",
+   "end_date": "2027-02-20",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2112807762577281025",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-fad2c1946419",
+   "title": "李承育薩克斯風 獨奏會 ｜古典的搖擺篇章",
+   "category": "festival",
+   "start_date": "2027-03-04",
+   "end_date": "2027-03-04",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2122541482163834881",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-e94138143195",
+   "title": "《璀璨新星》児玉隼人與高雄市管樂團",
+   "category": "festival",
+   "start_date": "2027-03-27",
+   "end_date": "2027-03-27",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2127316666197835777",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-c8cb45a6db55",
+   "title": "2027吳奇叡首場創作音樂會",
+   "category": "festival",
+   "start_date": "2027-02-20",
+   "end_date": "2027-02-20",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "誠品表演廳",
+     "address": "臺北市信義區菸廠路88號B1"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2115283923164205057",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-0aa5e20867ba",
+   "title": "台大交響樂團2027冬季公演《暗夜晨光》",
+   "category": "festival",
+   "start_date": "2027-02-21",
+   "end_date": "2027-02-21",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2127613880251867137",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-6ec12025ef31",
+   "title": "KSAF《當是貝多芬III：晴光之境》",
+   "category": "festival",
+   "start_date": "2027-03-21",
+   "end_date": "2027-03-21",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "大東文化藝術中心",
+     "address": "高雄市鳳山區光遠路161號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2127730866382942209",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-25791930e5dd",
+   "title": "KSAF《山河．長歌》柯容軒&高雄市國樂團",
+   "category": "festival",
+   "start_date": "2027-03-28",
+   "end_date": "2027-03-28",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2127737790930202624",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-4c730584dc80",
+   "title": "KSAF 《馴龍高手2》電影草地音樂會",
+   "category": "festival",
+   "start_date": "2027-03-06",
+   "end_date": "2027-03-07",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鼓山區",
+     "venue": "高美館草坡",
+     "address": "高雄市鼓山區美術館路80號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2128009918010650625",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-6633acee4717",
+   "title": "KSAF《麻雀變公主》電影草地音樂會",
+   "category": "festival",
+   "start_date": "2027-03-13",
+   "end_date": "2027-03-14",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鼓山區",
+     "venue": "高美館草坡",
+     "address": "高雄市鼓山區美術館路80號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2128065636324192257",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-3c3c244a79fa",
+   "title": "時之迴響-弦樂室內樂音樂會",
+   "category": "festival",
+   "start_date": "2027-01-10",
+   "end_date": "2027-01-10",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "誠品表演廳",
+     "address": "臺北市信義區菸廠路88號B1"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2128371150787457024",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-8484a89031c2",
+   "title": "2027富瑜室內樂集《繁花三稜鏡》",
+   "category": "festival",
+   "start_date": "2027-03-27",
+   "end_date": "2027-03-27",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2126202155173961729",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-338f3c207f43",
+   "title": "《巾幗樂章》-2027台北愛樂少年管樂團定期音樂會",
+   "category": "festival",
+   "start_date": "2027-01-21",
+   "end_date": "2027-01-21",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "臺北市中山堂中正廳",
+     "address": "臺北市中正區延平南路98號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2128424154873999361",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-5b109f0d1c60",
+   "title": "《走進配樂森林》夢幻交響音樂會",
+   "category": "festival",
+   "start_date": "2027-02-14",
+   "end_date": "2027-02-14",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "臺北市中山堂光復廳",
+     "address": "臺北市中正區延平南路98號-秀山門入場"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2130283291750363137",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-2ff892f73749",
+   "title": "當我們一起走過",
+   "category": "festival",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-09",
+   "locations": [
+    {
+     "county": "屏東縣",
+     "town": "屏東市",
+     "venue": "屏東演藝廳音樂廳",
+     "address": "屏東縣屏東市民生路4-17號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2130591376126324736",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-0ba3be7f0b79",
+   "title": "2027春夏樂季《曉》陳美安與ESO",
+   "category": "festival",
+   "start_date": "2027-03-19",
+   "end_date": "2027-03-21",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院大劇院",
+     "address": "臺中市西屯區惠來路二段101號"
+    },
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2130551732023906305",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-05f9c3e8b3c7",
+   "title": "《新世界號角》王濟揚法國號獨奏會",
+   "category": "festival",
+   "start_date": "2027-02-01",
+   "end_date": "2027-02-01",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2125483689462870017",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-9c277b3510b2",
+   "title": "Sailing with Music 與音樂同航",
+   "category": "festival",
+   "start_date": "2027-01-23",
+   "end_date": "2027-01-23",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "南港區",
+     "venue": "台北生技園區多功能廳",
+     "address": "臺北市南港區忠孝東路七段508號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2129792307380662273",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-08b6dba4cef0",
+   "title": "《探戈小酒館》阿根廷探戈音樂 X 舞蹈",
+   "category": "festival",
+   "start_date": "2027-03-20",
+   "end_date": "2027-03-20",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "臺北市客家音樂戲劇中心二樓劇場",
+     "address": "臺北市中正區汀州路三段2號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2130140036444590080",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-08a6502d41bc",
+   "title": "2027高雄管樂節",
+   "category": "festival",
+   "start_date": "2027-02-01",
+   "end_date": "2027-02-03",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2127693840785715201",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-39e3f4f7a957",
+   "title": "「聽你 聽我」台北世紀合唱團創團四十週年團慶音樂會",
+   "category": "festival",
+   "start_date": "2027-01-24",
+   "end_date": "2027-01-24",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "臺北市中山堂中正廳",
+     "address": "臺北市中正區延平南路98號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2127949730034880513",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-c772b896ee1a",
+   "title": "【貝多芬200系列-誠品室內樂節】《音樂家的無聊人生-貝多芬與他的維也納「哥兒們」》",
+   "category": "festival",
+   "start_date": "2027-03-14",
+   "end_date": "2027-03-14",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "誠品表演廳",
+     "address": "臺北市信義區菸廠路88號B1"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2130125295848574977",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-276eca04afee",
+   "title": "台北愛樂＆灣聲樂團",
+   "category": "festival",
+   "start_date": "2027-02-14",
+   "end_date": "2027-02-14",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2130491546967580673",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-d50efafbba5f",
+   "title": "小巨人絲竹室內樂系列【 絲弦情 LXXVI 】",
+   "category": "festival",
+   "start_date": "2027-03-17",
+   "end_date": "2027-03-17",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2121577100754407424",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f9b29033d3af",
+   "title": "小巨人絲竹樂團-青年演奏家系列【 綻放 XX 】",
+   "category": "festival",
+   "start_date": "2027-03-18",
+   "end_date": "2027-03-18",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "organizer": "文化部",
+   "source_url": "https://www.opentix.life/program/2121596134416351233",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-2179ef581974",
+   "title": "《共響》2027欣築樂系統 × 校際直笛合奏團聯合音樂會",
+   "category": "festival",
+   "start_date": "2027-01-06",
+   "end_date": "2027-01-06",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2132385576023711745",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-ddf97184429e",
+   "title": "2027富內爾鋼琴獨奏會臺灣首演",
+   "category": "festival",
+   "start_date": "2027-03-15",
+   "end_date": "2027-03-16",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    },
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2131222525745807361",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-71c3048a80c3",
+   "title": "風景無界",
+   "category": "festival",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-09",
+   "locations": [
+    {
+     "county": "新北市",
+     "town": "蘆洲區",
+     "venue": "功學社音樂廳",
+     "address": "新北市蘆洲區中山二路162號2樓"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2131286463430504449",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-d1102c86a13f",
+   "title": "鼓童One Earth Tour 2027：Luminance台灣ツアー",
+   "category": "festival",
+   "start_date": "2027-02-24",
+   "end_date": "2027-02-24",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2131319581344448513",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-c625fd0ce577",
+   "title": "【2027 TSO推廣系列】第16屆明日之星優勝者音樂會",
+   "category": "festival",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-16",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "臺北市中山堂中正廳",
+     "address": "臺北市中正區延平南路98號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2130909505752645633",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-5ab5556a4736",
+   "title": "致音樂 - 台灣舒伯緹爺首創音樂饗宴",
+   "category": "festival",
+   "start_date": "2027-01-23",
+   "end_date": "2027-01-23",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "國泰世華藝術中心",
+     "address": "臺北市信義區信義路五段108號B1"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2130852817686892545",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-6613d84a018a",
+   "title": "三缺一薩克斯風四重奏音樂會【大聲點！聽不見～】",
+   "category": "festival",
+   "start_date": "2027-02-21",
+   "end_date": "2027-02-21",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2130945746523111425",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-a02be98a8245",
+   "title": "2027年臺大管樂團冬季公演音樂會《星祈日》",
+   "category": "festival",
+   "start_date": "2027-01-10",
+   "end_date": "2027-01-10",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "臺北市中山堂中正廳",
+     "address": "臺北市中正區延平南路98號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2123268647635849217",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-c51934460436",
+   "title": "《那些ＯＯ沒說的話》",
+   "category": "festival",
+   "start_date": "2027-03-07",
+   "end_date": "2027-03-07",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院小劇場",
+     "address": "臺中市西屯區惠來路二段101號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2122865922053967873",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-220e40403198",
+   "title": "聲聲不息，樂活青春-2027師友聯合音樂會",
+   "category": "festival",
+   "start_date": "2027-01-17",
+   "end_date": "2027-01-17",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "南港區",
+     "venue": "台北生技園區多功能廳",
+     "address": "臺北市南港區忠孝東路七段508號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2133115911394484224",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-9f621ac26fde",
+   "title": "高雄市青少年交響樂團國中團/高雄市立新興高中音樂班2027年度音樂會",
+   "category": "festival",
+   "start_date": "2027-02-22",
+   "end_date": "2027-02-22",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2131338862893805569",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -2226,7 +7326,298 @@
    "source_url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1K11JIJ",
    "source_name": "文化部文化資料開放服務網",
    "source_type": "official",
-   "verified_on": "2026-12-27",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-8d0a946a2f6b",
+   "title": "小巨人絲竹樂團-經典系列【詩舞．初心】",
+   "category": "festival",
+   "start_date": "2027-02-16",
+   "end_date": "2027-02-16",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2121238989653049345",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-32fadbf78306",
+   "title": "少年國樂魔法師屏東藝遊Ⅲ-TCO少年國樂團2027屏東巡迴音樂會",
+   "category": "festival",
+   "start_date": "2027-01-30",
+   "end_date": "2027-01-30",
+   "locations": [
+    {
+     "county": "屏東縣",
+     "town": "屏東市",
+     "venue": "屏東演藝廳音樂廳",
+     "address": "屏東縣屏東市民生路4-17號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2128428174397390848",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-e6c8b3bfb104",
+   "title": "2027朱宗慶打擊樂團第一季音樂會《聲之所向：穿越時光的脈動》",
+   "category": "festival",
+   "start_date": "2027-03-07",
+   "end_date": "2027-03-19",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家音樂廳",
+     "address": "臺北市中正區中山南路21-1號，信義路側"
+    },
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院大劇院",
+     "address": "臺中市西屯區惠來路二段101號"
+    },
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心音樂廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2132747265509875713",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-dbe9990a10e1",
+   "title": "2027男中音丁一憲獨唱會",
+   "category": "festival",
+   "start_date": "2027-01-30",
+   "end_date": "2027-01-30",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2132402190702043137",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-2d2a68b11eb3",
+   "title": "弓弦之音 林天吉陳倩芬二重奏",
+   "category": "festival",
+   "start_date": "2027-03-27",
+   "end_date": "2027-03-27",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2133391811708891137",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-f673599dbdb9",
+   "title": "2027黃韶緹鋼琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-03-13",
+   "end_date": "2027-03-13",
+   "locations": [
+    {
+     "county": "臺中市",
+     "town": "西屯區",
+     "venue": "臺中國家歌劇院小劇場",
+     "address": "臺中市西屯區惠來路二段101號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2110205973949997056",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-079d601420d7",
+   "title": "MEn菲律賓男聲重唱團2027台灣音樂會",
+   "category": "festival",
+   "start_date": "2027-02-21",
+   "end_date": "2027-02-23",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    },
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2129209631979446272",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-9e82ccf9571e",
+   "title": "走進宮崎駿音樂世界",
+   "category": "festival",
+   "start_date": "2027-02-14",
+   "end_date": "2027-02-14",
+   "locations": [
+    {
+     "county": "南投縣",
+     "town": "南投市",
+     "venue": "南投縣政府文化局演藝廳",
+     "address": "南投縣南投市建國路135號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2133768060501721088",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-0c55deb9f27a",
+   "title": "2027「聽見屏東的聲音Ⅲ」音樂會",
+   "category": "festival",
+   "start_date": "2027-03-21",
+   "end_date": "2027-03-21",
+   "locations": [
+    {
+     "county": "屏東縣",
+     "town": "屏東市",
+     "venue": "屏東演藝廳音樂廳",
+     "address": "屏東縣屏東市民生路4-17號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2135269286479544321",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-e22871870598",
+   "title": "【一鳴津人】梁寧津大提琴獨奏會",
+   "category": "festival",
+   "start_date": "2027-03-02",
+   "end_date": "2027-03-02",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "國家兩廳院演奏廳",
+     "address": "臺北市中正區中山南路21-1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2130154221993652225",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-fa6aae948b65",
+   "title": "爵士禾聲09《爵士圍爐：金音獎音樂人的歲末聚首》",
+   "category": "festival",
+   "start_date": "2027-01-23",
+   "end_date": "2027-01-23",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中山區",
+     "venue": "禾禾文化空間",
+     "address": "臺北市中山區南京東路三段9號4樓"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2134843991928811520",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-ee77aad62de3",
+   "title": "李怡璇小提琴獨奏會 ~爵士、法式與浪漫派的小提琴光譜",
+   "category": "festival",
+   "start_date": "2027-03-12",
+   "end_date": "2027-03-12",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鳳山區",
+     "venue": "衛武營國家藝術文化中心表演廳",
+     "address": "高雄市鳳山區三多一路1號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2134901632648495105",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-moc-ecce63a6a9e8",
+   "title": "《微光成星河》高雄中學校友管樂團第四屆室內樂音樂會",
+   "category": "festival",
+   "start_date": "2027-01-31",
+   "end_date": "2027-01-31",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "鹽埕區",
+     "venue": "高雄市音樂館",
+     "address": "高雄市鹽埕區河西路99號"
+    }
+   ],
+   "ticket": "unknown",
+   "source_url": "https://www.opentix.life/program/2135909488239722497",
+   "source_name": "文化部文化資料開放服務網",
+   "source_type": "official",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -2322,75 +7713,6 @@
    "crawled": true
   },
   {
-   "id": "c-acc-1479fe4f5d53",
-   "title": "⭐高雄義享時尚廣場⭐2026 誠品禮物市集貓步漫遊⬛",
-   "category": "market",
-   "start_date": "2026-12-03",
-   "end_date": "2026-12-27",
-   "locations": [
-    {
-     "county": "高雄市",
-     "town": "鼓山區",
-     "venue": "高雄義享時尚廣場 4F中庭廣場",
-     "address": "台灣高雄市鼓山區龍子里大順一路115號"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "「挑耶誕禮物來義享禮物市集！」創意禮品｜質感文具｜親子用品｜熱門桌遊⬛南部唯一禮物市集，千件禮物耶誕來尋寶",
-   "organizer": "誠品書店",
-   "source_url": "https://www.accupass.com/event/2611260748418102767120",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-11-27",
-   "crawled": true
-  },
-  {
-   "id": "c-acc-81efabfa7b5c",
-   "title": "埔基小教堂藝術光雕投影&好時光聖誕市集",
-   "category": "market",
-   "start_date": "2026-12-23",
-   "end_date": "2026-12-27",
-   "locations": [
-    {
-     "county": "南投縣",
-     "town": "埔里鎮",
-     "venue": "埔基醫院對面 小教堂",
-     "address": "台灣南投縣埔里鎮鐵山路1號"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "守護山城七十年，今年聖誕，埔里基督教醫院「因愛發光」聖誕活動將於12月23日至27日每晚18:00至21:00在埔基小教堂前廣場免費登場。",
-   "organizer": "埔基醫療財團法人埔里基督教醫院",
-   "source_url": "https://www.accupass.com/event/2612160145431796087791",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-12-21",
-   "crawled": true
-  },
-  {
-   "id": "c-acc-98fb6e29ce4f",
-   "title": "離線市集 Offline Market // 承德路二段1巷29號2樓(捷運中山站 5 號出口旁)",
-   "category": "market",
-   "start_date": "2026-12-19",
-   "end_date": "2026-12-27",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "大同區",
-     "venue": "承德路二段1巷29號2樓",
-     "address": "台灣台北市大同區承德路二段1巷29號2樓"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "生活總是匆匆忙忙，偶爾也要留一點時間， 好好享受生活的小美好！ 離線市集座落於捷運中山站 5 號出口旁， 藏身於赤峰街巷弄中的全新室內二樓空間， 不受天氣影響，讓你隨時都能自在逛市集！",
-   "organizer": "愛手創 ISHANDS",
-   "source_url": "https://www.accupass.com/event/2612020302422139896917",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-12-18",
-   "crawled": true
-  },
-  {
    "id": "c-acc-307b0d796c07",
    "title": "村裡鬧元宵｜四四南村",
    "category": "market",
@@ -2414,72 +7736,118 @@
    "crawled": true
   },
   {
-   "id": "c-acc-7f7187ca3e7b",
-   "title": "好好過聖誕｜2026 冬日老屋市集｜A Sogood Xmas｜打狗好好橋 ︎ ˚ ༘ ⋆｡",
+   "id": "c-acc-0aa75f076e89",
+   "title": "村裡迎新春｜四四南村免費寫春聯",
    "category": "market",
-   "start_date": "2026-12-24",
-   "end_date": "2026-12-27",
-   "locations": [
-    {
-     "county": "高雄市",
-     "town": "三民區",
-     "venue": "打狗好好橋老屋",
-     "address": "台灣高雄市三民區自強一路207巷12號"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "把日子過成喜歡的樣子 ︎ 今年冬天，打狗好好橋再次邀請大家， 一起來老屋過聖誕。 從聖誕夜到週末， 連續四天，每天都有不同的品牌輪番上陣， 有手作、有生活選物、有好吃好玩的， 很多是平時不會跑市集的寶藏品牌， 在好好橋等著大家來挖寶。",
-   "organizer": "打狗好好橋",
-   "source_url": "https://www.accupass.com/event/2611261117112031138997",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-12-27",
-   "crawled": true
-  },
-  {
-   "id": "c-acc-6629b5352903",
-   "title": "2026第三屆貓樂園專屬貓奴和風文創市集",
-   "category": "market",
-   "start_date": "2026-12-26",
-   "end_date": "2026-12-27",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-17",
    "locations": [
     {
      "county": "臺北市",
-     "town": "中正區",
-     "venue": "華山1914文化創意園區",
-     "address": "台灣台北市中正區八德路一段1號（忠孝東路與八德路交叉口，光華商場旁）"
+     "town": "信義區",
+     "venue": "四四南村中央廣場",
+     "address": "台灣台北市信義區松勤街50號"
     }
    ],
    "ticket": "unknown",
-   "summary": "2024年12月，貓樂園和眾多品牌完成了一場療癒且熱鬧的貓樂園市集。 2025年12月，以冬日和風為主題，添加日本祭典感。 2026年12月，擴大舉辦，持續打造全台獨一無二專屬貓奴文創市集。",
-   "organizer": "貓樂園_專屬貓奴的創意市集",
-   "source_url": "https://www.accupass.com/event/2607160338071803913088",
+   "summary": "過年之前，來四四南村寫一張春聯，也挑一份想帶回家的好物。邀請手作職人、原創設計與風格選物品牌，帶著你為新年挑好的作品，在四四南村中央廣場一起迎春。可以是一只想在年夜飯上用的碗、一張送給朋友的賀卡，或是一盒全家圍坐時拆開的點心。",
+   "organizer": "好日市集",
+   "source_url": "https://www.accupass.com/event/2611110026328574077900",
    "source_name": "Accupass 活動通",
    "source_type": "media",
-   "verified_on": "2026-10-03",
+   "verified_on": "2026-11-11",
    "crawled": true
   },
   {
-   "id": "c-acc-0a1126970f0e",
-   "title": "圓山花博市集 |聖誕夜未眠 市集活動 | GoodShare 好享市集",
+   "id": "c-acc-dd86daad4384",
+   "title": "聖誕開航~~ expo肖年頭家耶誕市集＿南西場【築夢飛行所】｜誠品生活文創平台expo",
    "category": "market",
-   "start_date": "2026-12-25",
-   "end_date": "2026-12-27",
+   "start_date": "2026-12-08",
+   "end_date": "2026-12-29",
    "locations": [
     {
      "county": "臺北市",
      "town": "中山區",
-     "venue": "圓山花博環形廣場",
-     "address": "台灣台北市中山區圓山里玉門街1號"
+     "venue": "誠品生活南西－4F 小聚場 The Avenue",
+     "address": "台灣台北市中山區南京西路14號4樓"
     }
    ],
    "ticket": "unknown",
-   "summary": "當城市逐漸入夜，聖誕的魔法才正要開始！「聖誕夜未眠」以星光、燈飾與冬日夜晚為主題，集結特色美食、風格選物、文創手作及節慶好物，打造充滿驚喜的聖誕夜間市集。",
-   "organizer": "GoodShare 好享市集",
-   "source_url": "https://www.accupass.com/event/2611170659351538387184",
+   "summary": "致力於培育與推廣新創文化設計品牌及設計師的「誠品生活文創平台expo」，將於2026/12/08~12/29舉辦為期22天的第15屆肖年頭家耶誕市集_南西場，這次的市集主題「築夢飛行所」，邀請各位肖年頭家來到「築夢飛行所」，一起讓夢想起航！",
+   "organizer": "誠品生活文創平台expo",
+   "source_url": "https://www.accupass.com/event/2605110945261830943004",
    "source_name": "Accupass 活動通",
    "source_type": "media",
-   "verified_on": "2026-12-16",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-acc-89778b94f2df",
+   "title": "田邊的兌夢人書市集Diy(活字印刷、藏書票)",
+   "category": "market",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-10",
+   "locations": [
+    {
+     "county": "高雄市",
+     "town": "大寮區",
+     "venue": "大寮山仔頂水圳步道(老楊牛肉麵對面)",
+     "address": "台灣高雄市大寮區中正路68巷1號對面"
+    }
+   ],
+   "ticket": "unknown",
+   "summary": "體驗活字印刷：親手感受傳統印刷工藝的文字魅力。 製作藏書票：為自己的書留下專屬閱讀印記。 閱讀儀式感：從紙張、印刷到收藏，感受滿滿書香氛圍。 逛特色攤位：現場可逛獨立書店與文創商品攤位。",
+   "organizer": "初冊文化",
+   "source_url": "https://www.accupass.com/event/2612250424409764392330",
+   "source_name": "Accupass 活動通",
+   "source_type": "media",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-acc-c8c5371e2726",
+   "title": "【身心靈市集】新年・心願・新可能",
+   "category": "market",
+   "start_date": "2027-01-09",
+   "end_date": "2027-01-09",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "大安區",
+     "venue": "龍門國中對面",
+     "address": "台灣台北市大安區建國南路二段231號"
+    }
+   ],
+   "ticket": "unknown",
+   "summary": "在新的一年，為自己留一段探索身心靈的美好時光！ 【身心靈市集】以「新年・心願・新可能」為主題，集結水晶療癒、塔羅占卜、星盤解讀、漢方養生、印度彩繪、頌缽調頻等多元身心靈體驗，邀請您透過不同的療癒方式，探索內在能量，感受身心平衡。",
+   "organizer": "中國文化大學推廣部 身心靈中心",
+   "source_url": "https://www.accupass.com/event/2611040545538648444910",
+   "source_name": "Accupass 活動通",
+   "source_type": "media",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-acc-dda66afa3d5a",
+   "title": "【2026齊東繪本之森】歡迎大小朋友一起來玩！1/16(六)【小動物的冬日市集】Maruco 繪本主題展分享會《茶茶和可可的聖誕市集》來囉！聽故事、聊創作、手作小動物立體拼貼畫，還有作者簽書喔！",
+   "category": "market",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-16",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中正區",
+     "venue": "台北市中正區齊東街76號",
+     "address": "台灣台北市中正區齊東街76號"
+    }
+   ],
+   "ticket": "unknown",
+   "summary": "透過溫馨的故事與豐富的冬季場景，帶領孩子感受聖誕佳節的歡樂，體會感謝與分享的美好，也發現互助合作的力量。",
+   "organizer": "繪本之森Bookstore",
+   "source_url": "https://www.accupass.com/event/2612080213011010382925",
+   "source_name": "Accupass 活動通",
+   "source_type": "media",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -2552,26 +7920,26 @@
    "crawled": true
   },
   {
-   "id": "c-acc-7ab78f8cebda",
-   "title": "【2027 攝影展覽】時差重疊--那些不被職業定義的我們",
-   "category": "exhibit",
+   "id": "c-acc-e05e83ba1bb4",
+   "title": "田邊的兌夢人書市集DIY(稻草人、紅包袋、手抄紙)",
+   "category": "market",
    "start_date": "2027-01-09",
-   "end_date": "2027-02-13",
+   "end_date": "2027-01-10",
    "locations": [
     {
-     "county": "臺北市",
-     "town": "中山區",
-     "venue": "台北市中山區中山北路一段66號7樓",
-     "address": "台灣台北市中山區中山北路一段66號7樓"
+     "county": "高雄市",
+     "town": "大寮區",
+     "venue": "大寮山仔頂水圳步道(老楊牛肉麵對面)",
+     "address": "台灣高雄市大寮區中正路68巷1號對面"
     }
    ],
    "ticket": "unknown",
-   "summary": "在日常裡，工作佔據了我們大半的時間。當日子逐漸變得單一，只剩下被標籤化的職稱與待辦事項；總有些時候，我們想暫時抽離，將鏡頭轉向工作之外的生活，為自己留下一段安靜的獨白。",
-   "organizer": "露西森林・名日文化",
-   "source_url": "https://www.accupass.com/event/2612030949401261468656",
+   "summary": "1.田邊手作體驗：在水圳邊、陽光與微風下享受 DIY 樂趣。 2.多元 DIY 活動：體驗稻草人、紅包袋、手抄紙等創作內容。 3.特色書市集：集結全省獨立書店與文創單位，一次逛好逛滿。 4.參加活動集點：現場參與活動即可取得兌夢卡。",
+   "organizer": "初冊文化",
+   "source_url": "https://www.accupass.com/event/2612242333301854362882",
    "source_name": "Accupass 活動通",
    "source_type": "media",
-   "verified_on": "2026-12-09",
+   "verified_on": "2026-12-28",
    "crawled": true
   },
   {
@@ -2595,29 +7963,6 @@
    "source_name": "Accupass 活動通",
    "source_type": "media",
    "verified_on": "2026-10-03",
-   "crawled": true
-  },
-  {
-   "id": "c-acc-91d68f46fac2",
-   "title": "二〇七巷！巷仔內的手路 好好過聖誕市集｜三塊厝展覽 + 12/27導覽｜打狗好好橋 ︎ ˚ ༘ ⋆｡",
-   "category": "market",
-   "start_date": "2026-12-24",
-   "end_date": "2026-12-27",
-   "locations": [
-    {
-     "county": "高雄市",
-     "town": "三民區",
-     "venue": "打狗好好橋老屋",
-     "address": "台灣高雄市三民區自強一路207巷12號"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "台語裡有個詞叫做「手路」，不只是一門技藝，也是一個人在時間裡慢慢累積的經驗、習慣與生活智慧。 走進三塊厝的巷仔內，有人用一針一線繡出細緻的圖樣，有人熬煮著熟悉的青草茶，也有人用雙手搓出一顆顆圓潤的湯圓。",
-   "organizer": "打狗好好橋",
-   "source_url": "https://www.accupass.com/event/2612200237231431056900",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-12-21",
    "crawled": true
   },
   {
@@ -2667,6 +8012,52 @@
    "crawled": true
   },
   {
+   "id": "c-acc-1a1b1105c189",
+   "title": "南院藝術第十六期展覽《生生-朱振南的生命與形色》",
+   "category": "exhibit",
+   "start_date": "2026-10-23",
+   "end_date": "2027-02-02",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "大安區",
+     "venue": "台北市大安區新生南路一段97巷29號1樓",
+     "address": "台灣台北市大安區新生南路一段97巷29號1樓"
+    }
+   ],
+   "ticket": "unknown",
+   "summary": "【2026 ART TAIPEI 藝文響應】南院藝術第十六期展覽《生生-朱振南的生命與形色》 《易經》言：「生生之謂易。」藝術家朱振南以「無意合拍」、「無所為而為」的從容心境，將山水與光影化為自由流動的形色節奏。",
+   "organizer": "南院藝術 NAN ART",
+   "source_url": "https://www.accupass.com/event/2610280942011128860951",
+   "source_name": "Accupass 活動通",
+   "source_type": "media",
+   "verified_on": "2026-12-28",
+   "crawled": true
+  },
+  {
+   "id": "c-acc-7ab78f8cebda",
+   "title": "【2027 攝影展覽】時差重疊--那些不被職業定義的我們",
+   "category": "exhibit",
+   "start_date": "2027-01-09",
+   "end_date": "2027-02-13",
+   "locations": [
+    {
+     "county": "臺北市",
+     "town": "中山區",
+     "venue": "台北市中山區中山北路一段66號7樓",
+     "address": "台灣台北市中山區中山北路一段66號7樓"
+    }
+   ],
+   "ticket": "unknown",
+   "summary": "在日常裡，工作佔據了我們大半的時間。當日子逐漸變得單一，只剩下被標籤化的職稱與待辦事項；總有些時候，我們想暫時抽離，將鏡頭轉向工作之外的生活，為自己留下一段安靜的獨白。",
+   "organizer": "露西森林・名日文化",
+   "source_url": "https://www.accupass.com/event/2612030949401261468656",
+   "source_name": "Accupass 活動通",
+   "source_type": "media",
+   "verified_on": "2026-12-09",
+   "crawled": true
+  },
+  {
    "id": "c-acc-513205e879ec",
    "title": "CHEN KT 個人藝術展_【光之生成：自然的祕語與微觀的宇宙】藝集11周年畫展二部曲",
    "category": "exhibit",
@@ -2713,29 +8104,6 @@
    "crawled": true
   },
   {
-   "id": "c-acc-8e308dc0d881",
-   "title": "2027 彰化月影燈季 ｜ miffy聯名活動",
-   "category": "festival",
-   "start_date": "2027-02-01",
-   "end_date": "2027-02-28",
-   "locations": [
-    {
-     "county": "彰化縣",
-     "town": "彰化市",
-     "venue": "八卦山大佛風景區",
-     "address": "台灣彰化縣彰化市卦山里溫泉路31號"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "2027彰化月影燈季以「miffy 的雲朵旅行」為主題，於八卦山大佛風景區打造充滿童趣與想像力的夢幻燈區，結合大型藝術燈組、主燈展演、特色拍照裝置及主題快閃店，邀請大小朋友跟著 miffy 展開奇幻旅程，探索彰化的城市魅力。",
-   "organizer": "理想派企業有限公司",
-   "source_url": "https://www.accupass.com/event/2612151706251634482458",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-12-25",
-   "crawled": true
-  },
-  {
    "id": "c-acc-e23341b7e490",
    "title": "昨日未竟，明日將來，而我們必然相遇",
    "category": "exhibit",
@@ -2753,52 +8121,6 @@
    "summary": "獨立策展人蔡家榛與吳虹霏共同策劃，匯聚台灣、日本、韓國九組當代藝術家與團隊，凝視東亞戰後未竟歷史，以及當代地緣政治震盪下的集體創傷與生存焦慮。策展人蔡家榛從祖母名字中的古字「誾」（音同銀）出發，將私密的家族記憶視為宏觀地緣歷史的縮影。",
    "organizer": "鳳甲美術館",
    "source_url": "https://www.accupass.com/event/2612091750241317227361",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-12-10",
-   "crawled": true
-  },
-  {
-   "id": "c-acc-945c64c5d251",
-   "title": "【卡司．蒂菈樂園 聖誕節快閃限定】 早鳥限定好禮",
-   "category": "outdoor",
-   "start_date": "2026-12-25",
-   "end_date": "2026-12-27",
-   "locations": [
-    {
-     "county": "桃園市",
-     "town": "蘆竹區",
-     "venue": "桃園市蘆竹區大竹北路90-66號",
-     "address": "台灣桃園市蘆竹區大竹北路90-66號"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "聖誕快閃活動 聖誕節不只交換禮物，還要一起動手做出專屬的聖誕回憶！ 即日起至12/23(三)，搶先登記報名12/25-27任一堂330元DIY課程送 比利時蛋糕一片",
-   "organizer": "金格觀光工廠 ｜卡司．蒂菈樂園",
-   "source_url": "https://www.accupass.com/event/2612220639051777909541",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-12-23",
-   "crawled": true
-  },
-  {
-   "id": "c-acc-cab185d32f9e",
-   "title": "府中大戲院．戲劇導覽",
-   "category": "outdoor",
-   "start_date": "2026-12-27",
-   "end_date": "2026-12-27",
-   "locations": [
-    {
-     "county": "新北市",
-     "town": "板橋區",
-     "venue": "府中15",
-     "address": "台灣新北市府中路15號"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "這一天，「府中大戲院」將在展場隆重開演！戲劇角色會突然現身快閃，把電影院的記憶搬到你眼前。邀請你跟著慾望劇團的演員走進戲裡，重回熱鬧滾滾的老時光，搶先感受電影院的日常魔法。",
-   "organizer": "府中15",
-   "source_url": "https://www.accupass.com/event/2612070738162113697348",
    "source_name": "Accupass 活動通",
    "source_type": "media",
    "verified_on": "2026-12-10",
@@ -2825,29 +8147,6 @@
    "source_name": "Accupass 活動通",
    "source_type": "media",
    "verified_on": "2026-12-13",
-   "crawled": true
-  },
-  {
-   "id": "c-acc-0aa75f076e89",
-   "title": "村裡迎新春｜四四南村免費寫春聯",
-   "category": "market",
-   "start_date": "2027-01-16",
-   "end_date": "2027-01-17",
-   "locations": [
-    {
-     "county": "臺北市",
-     "town": "信義區",
-     "venue": "四四南村中央廣場",
-     "address": "台灣台北市信義區松勤街50號"
-    }
-   ],
-   "ticket": "unknown",
-   "summary": "過年之前，來四四南村寫一張春聯，也挑一份想帶回家的好物。邀請手作職人、原創設計與風格選物品牌，帶著你為新年挑好的作品，在四四南村中央廣場一起迎春。可以是一只想在年夜飯上用的碗、一張送給朋友的賀卡，或是一盒全家圍坐時拆開的點心。",
-   "organizer": "好日市集",
-   "source_url": "https://www.accupass.com/event/2611110026328574077900",
-   "source_name": "Accupass 活動通",
-   "source_type": "media",
-   "verified_on": "2026-11-11",
    "crawled": true
   }
  ]
