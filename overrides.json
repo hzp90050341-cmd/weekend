@@ -190,6 +190,10 @@
   "hidden": true,
   "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
  },
+ "c-acc-ae7aef352178": {
+  "hidden": true,
+  "note": "與文化部 c-moc-3b413cdbf453 臺灣貝斯音樂節重複"
+ },
  "c-acc-b27642121562": {
   "note": "臺中市文心南路一段395號位於南區",
   "town": "南區"
@@ -230,6 +234,10 @@
  "c-acc-db1786dd562f": {
   "hidden": true,
   "note": "展覽推廣導覽與工作坊（課程類），展覽本身另計"
+ },
+ "c-acc-dda66afa3d5a": {
+  "category": "outdoor",
+  "note": "繪本分享會與親子手作，非市集"
  },
  "c-acc-e1e33e291fe6": {
   "hidden": true,

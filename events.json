@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-27",
+ "generated_at": "2026-12-28",
  "meta": {
   "added": 2,
-  "last_checked_at": "2026-12-27T10:50:00+08:00",
-  "next_focus": "週一查臺北、新北、基隆元旦連假活動；澎湖 2027 跨年官方公告；日月潭跨年煙火正式秒數；馬祖南竿跨年官方確認；2027 年 1 月百貨新春檔期與滿額禮（統一時代、DREAM PLAZA 新春檔期）；宜蘭映像節聖誕樹結束日；今日結束的東興圳、Global Mall、華山/森之市/二空/屏花漾/青埔/台茂市集明日自動過期刪除。",
-  "removed": 0,
-  "summary": "GitHub Actions 爬蟲 12/27 09:00 產出：觀光署 77、文化部 41、Accupass 28 筆皆 ok，離線重套修正檔後 119 筆，已上傳並刪除舊檔；新增修正 9 筆（隱藏 5 筆與人工資料或同場重複：雄嗨趴、水湳跨年、阿里山日出音樂會、彰化月影燈季、打狗好好橋；臺灣國際蘭展改 exhibit、八卦山賞鷹改 outdoor；暨大櫻花季、九族櫻花祭補正式場館名）。無投稿。無過期 events。週日全台補漏：新增 2027 元旦登七星山（陽管處）、KBS OPEN 高爾夫嘉年華（1/22-24 嘉義番路棕梠湖，免費）。大新竹跨年改引中央社並補齊卡司、接駁。複查最舊 10 筆（夢時代、義享、統一時代、東興圳、Global Mall 桃園 A8/A19、台茂、宜蘭映像節、公館聖誕季、新竹FUN聖誕）無延期取消；宜蘭映像節聖誕樹結束日各來源不一（1/3 或 1/12）。澎湖 2027 跨年仍未見公告；日月潭煙火秒數仍不一；2027 新春百貨滿額禮未公布。無颱風警報。",
-  "updated": 11
+  "last_checked_at": "2026-12-28T10:55:00+08:00",
+  "next_focus": "週二查桃竹苗元旦連假與 1 月活動；澎湖 2027 跨年官方公告；日月潭跨年煙火正式秒數；馬祖南竿跨年官方確認（場地、卡司）；2027 年 1 月百貨新春檔期與滿額禮；台北世貿年貨大展官網確認；今日結束的遠東 Garden City 感謝慶明日自動過期刪除。",
+  "removed": 11,
+  "summary": "GitHub Actions 爬蟲 12/28 09:28 產出：觀光署 70、文化部 297、Accupass 25 筆皆 ok，離線重套修正檔後 362 筆（觀光署 56、文化部 284、Accupass 22），已上傳並刪除舊檔；新增修正 2 筆（隱藏 Accupass 貝斯音樂節與文化部重複；齊東繪本之森改 outdoor）。無投稿。刪除 12/27 結束的 11 筆（宏匯聖誕、華山愛手創、中友聖誕檔、森之市台南、二空、屏花漾聖誕、青埔、台茂市集、東興圳、Global Mall A8/A19）。週一查北北基：新增 2027 台北世貿年貨大展（1/15-18，預約免費）、2027 台北國際書展（2/16-21）。複查 7 筆（山谷燈光節、青草湖、臺北耶誕愛無限、繽紛耶誕玩台北、迪化街年貨大街、基隆跨年、日月潭煙火）無延期取消。澎湖 2027 跨年仍未見公告；日月潭煙火秒數仍不一（180 秒或 4 分鐘）；南竿跨年僅見懶人包待確認；2027 新春百貨滿額禮未公布。無颱風警報。",
+  "updated": 7
  },
  "events": [
   {
@@ -220,47 +220,6 @@
    "title": "《寶可夢》30週年主題快閃店（中友百貨）",
    "verified_on": "2026-12-23",
    "id": "2026-chungyo-pokemon-30th-popup"
-  },
-  {
-   "booking_required": false,
-   "category": "festival",
-   "end_date": "2026-12-27",
-   "highlights": [
-    "九件大型光藝作品",
-    "臨暗亭、光聚點、花河岸、光花島四展區",
-    "週末主題市集",
-    "12/19-20 親子主題「光童樂」",
-    "12/25-27 光影聖誕市集"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "新竹縣竹北市文興路",
-     "county": "新竹縣",
-     "town": "竹北市",
-     "venue": "東興圳公園"
-    }
-   ],
-   "organizer": "新竹縣政府",
-   "price": "免門票",
-   "source_name": "食尚玩家",
-   "source_type": "aggregator",
-   "source_url": "https://supertaste.tvbs.com.tw/travel/362808",
-   "start_date": "2026-12-05",
-   "subtype": "燈節",
-   "summary": "新竹縣政府在竹北東興圳公園舉辦的夜間光藝展，九件大型裝置分四個展區。",
-   "tags": [
-    "免費",
-    "拍照",
-    "夜景",
-    "親子"
-   ],
-   "ticket": "free",
-   "time_text": "每日 17:30-21:30 點燈",
-   "tips": "資料來自搜尋摘要，週末市集日期與內容出發前請再確認。",
-   "title": "2026東興圳光藝節",
-   "verified_on": "2026-12-27",
-   "id": "2026-dongxingzun-light-art-festival"
   },
   {
    "booking_required": false,
@@ -613,7 +572,7 @@
    "time_text": "12/31 晚間起；煙火 1/1 00:00（約 6 分鐘）",
    "tips": "跨年夜卡司尚未見官方公告，僅見媒體搜尋摘要；煙火可能因天候調整，出發前請再確認。",
    "title": "2027 基隆跨年",
-   "verified_on": "2026-12-21",
+   "verified_on": "2026-12-28",
    "id": "2026-keelung-new-year-party"
   },
   {
@@ -796,227 +755,6 @@
    "title": "真鍋大度個展《關係時態—超越模擬的生命形式》",
    "verified_on": "2026-12-20",
    "id": "2026-manabe-daito-taichung-art-museum"
-  },
-  {
-   "category": "market",
-   "end_date": "2026-12-27",
-   "highlights": [
-    "特色美食、飾品、陶藝木作、DIY 手作攤商",
-    "聖誕老公公氣模、薑餅屋佈置、打卡牆",
-    "投影互動與燈光音樂結合的光雕秀"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "臺南市仁德區保仁路20號",
-     "county": "臺南市",
-     "town": "仁德區",
-     "venue": "二空新村"
-    }
-   ],
-   "source_name": "cpok（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://cpok.tw/74856",
-   "start_date": "2026-12-25",
-   "subtype": "聖誕市集",
-   "summary": "仁德二空新村眷村裡的聖誕市集，有美食、手作攤位和光雕投影秀。",
-   "tags": [
-    "美食",
-    "手作",
-    "拍照",
-    "親子"
-   ],
-   "ticket": "unknown",
-   "time_text": "14:00-20:00",
-   "tips": "資料只見活動整理網站的搜尋摘要，未見主辦公告；出發前請再確認。",
-   "title": "二空光影聖誕市集",
-   "verified_on": "2026-12-25",
-   "id": "2026-market-ershuang-christmas"
-  },
-  {
-   "category": "market",
-   "end_date": "2026-12-27",
-   "highlights": [
-    "35 個以上文創手作、選物與甜點品牌",
-    "聖誕樹與打卡點",
-    "DIY 體驗與街頭表演"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "",
-     "county": "臺北市",
-     "town": "中正區",
-     "venue": "華山1914文化創意產業園區"
-    }
-   ],
-   "organizer": "愛手創",
-   "source_name": "Marie Claire、食尚玩家（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://www.marieclaire.com.tw/lifestyle/whats-hot/97648",
-   "start_date": "2026-12-24",
-   "subtype": "文創市集",
-   "summary": "華山劇場與金八廣場的聖誕手作市集，有文創、選物與甜點品牌，今年免費入場。",
-   "tags": [
-    "免費",
-    "文創",
-    "手作",
-    "美食",
-    "拍照"
-   ],
-   "ticket": "free",
-   "time_text": "11:00-19:00",
-   "tips": "只看到媒體整理的搜尋摘要，出發前請再確認。",
-   "title": "華山愛手創聖誕市集「冬日森之集」",
-   "verified_on": "2026-12-23",
-   "id": "2026-market-huashan-love-handmade-christmas"
-  },
-  {
-   "category": "market",
-   "end_date": "2026-12-27",
-   "highlights": [
-    "報導稱超過 300 組台灣、日本及海外創作者",
-    "插畫紙品、陶藝器物、咖啡甜點",
-    "東京繪本音樂團體四天共 12 場免費演出"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "",
-     "county": "臺南市",
-     "town": "南區",
-     "venue": "水交社文化園區"
-    }
-   ],
-   "organizer": "森之市",
-   "source_name": "Bella儂儂（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://www.bella.tw/articles/travel&foodies/61770/2026-tainan-christmas-market-mori-market",
-   "start_date": "2026-12-24",
-   "subtype": "文創市集",
-   "summary": "森之市年度壓軸的聖誕市集，在水交社文化園區戶外園區舉行，免費入場。",
-   "tags": [
-    "文創",
-    "手作",
-    "美食",
-    "免費",
-    "聖誕",
-    "拍照"
-   ],
-   "ticket": "free",
-   "time_text": "每日 14:00-20:00",
-   "tips": "只看到媒體搜尋摘要，品牌數以主辦公告為準；周邊道路可能交通管制，室內展館開放時間另計，出發前請再確認。",
-   "title": "2026 森のクリスマス・森誕小村（森之市台南場）",
-   "verified_on": "2026-12-24",
-   "id": "2026-market-mori-christmas-tainan"
-  },
-  {
-   "category": "market",
-   "end_date": "2026-12-27",
-   "highlights": [
-    "約百攤特色品牌",
-    "12 月至 2 月連辦聖誕、新春、櫻花三場主題市集"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "",
-     "county": "屏東縣",
-     "town": "屏東市",
-     "venue": "萬倉街旁臺鐵橋下廊道（貓洞）"
-    }
-   ],
-   "organizer": "屏東縣政府",
-   "source_name": "yam 天空部落（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://travel.yam.com/post/2607",
-   "start_date": "2026-12-25",
-   "subtype": "文創市集",
-   "summary": "屏東市萬倉街鐵道橋下的品牌市集，聖誕主題場連辦三天，約百攤。",
-   "tags": [
-    "文創",
-    "美食",
-    "拍照"
-   ],
-   "ticket": "unknown",
-   "time_text": "晚上 9 點收攤（開始時間未見）",
-   "tips": "建議搭火車到屏東站或停在臺鐵周邊步行前往；各來源日期不一（另有報導寫 12/26-28，疑為去年場次），出發前請再確認。",
-   "title": "屏花漾市集 聖誕主題場",
-   "verified_on": "2026-12-25",
-   "id": "2026-market-pinghuayang-christmas"
-  },
-  {
-   "category": "market",
-   "end_date": "2026-12-27",
-   "highlights": [
-    "聖誕主題攤位",
-    "週末限定，共 5 檔",
-    "中午到晚上 8 點"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "",
-     "county": "桃園市",
-     "town": "中壢區",
-     "venue": "桃園置地廣場"
-    }
-   ],
-   "organizer": "外星人市集",
-   "source_name": "台灣市集網（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://www.twmarket.tw/2026-11-212026-12-27-%E6%A1%83%E5%9C%92%E5%B8%82-%E6%A1%83%E5%9C%92%E7%BD%AE%E5%9C%B0%E5%BB%A3%E5%A0%B4-%E9%9D%92%E5%9F%94%E8%81%96%E8%AA%95%E4%B8%8D%E6%96%B7%E9%9B%BBchristmas-market%E5%A4%96/",
-   "start_date": "2026-11-21",
-   "subtype": "聖誕市集",
-   "summary": "青埔桃園置地廣場 2 樓天橋的聖誕主題週末市集，共 5 個週末檔。",
-   "tags": [
-    "文創",
-    "美食",
-    "拍照"
-   ],
-   "ticket": "unknown",
-   "time_text": "11/21-22、11/28-29、12/5-6、12/19-20、12/25-27，12:00-20:00",
-   "tips": "資訊僅見市集整理網站；12/25 複查仍查無主辦或場館公告，場地與日期出發前請再確認。",
-   "title": "青埔聖誕不斷電 Christmas Market 外星人市集",
-   "verified_on": "2026-12-25",
-   "id": "2026-market-qingpu-christmas-alien"
-  },
-  {
-   "booking_required": false,
-   "category": "market",
-   "end_date": "2026-12-27",
-   "highlights": [
-    "約 30 家攤商",
-    "美食、點心、文創商品",
-    "台茂聖誕樹點燈與音樂會等活動 11/12～1/3"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "桃園市蘆竹區南崁路一段112號",
-     "county": "桃園市",
-     "town": "蘆竹區",
-     "venue": "台茂購物中心"
-    }
-   ],
-   "organizer": "台茂購物中心",
-   "price": "免費入場",
-   "source_name": "yam 天空部落（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://travel.yam.com/article/141758",
-   "start_date": "2026-12-26",
-   "subtype": "聖誕市集",
-   "summary": "台茂戶外公園聖誕市集，約 30 家攤商，有美食、飲料、點心與文創商品。",
-   "tags": [
-    "美食",
-    "文創",
-    "親子"
-   ],
-   "ticket": "free",
-   "tips": "12/25 複查：媒體報導仍為 12/26-27 戶外公園約 30 家攤商；未見台茂官網公告，出發前請再確認。",
-   "title": "台茂購物中心聖誕市集",
-   "verified_on": "2026-12-25",
-   "id": "2026-market-taimall-christmas"
   },
   {
    "category": "exhibit",
@@ -1286,7 +1024,7 @@
    "time_text": "每晚 18:00 點燈",
    "tips": "「光湖作用」為系列活動，部分展區已階段性結束；目前接續的「2026青草湖光影藝術節」至 11/22（每日 17:00-22:00，假日湖上水舞），12 月另有新裝置。各來源日期不一，假日 16:30-21:00 有免費接駁，出發前請再確認。",
    "title": "青草湖「光湖作用」",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-28",
    "id": "2026-qingcao-lake-light"
   },
   {
@@ -1326,41 +1064,6 @@
    "title": "坂本龍一｜觀音．聽時",
    "verified_on": "2026-12-26",
    "id": "2026-sakamoto-ryuichi-tfam"
-  },
-  {
-   "category": "mall",
-   "end_date": "2026-12-27",
-   "highlights": [
-    "全館滿 3,000 元贈 600 點",
-    "化妝品單筆滿 2,000 元贈 400 點",
-    "名品、珠寶及大家電滿 5,000 元贈 1,000 點",
-    "APP 會員消費抽獎，壓軸抽 iPhone",
-    "館內 Pingu Home、PICOCICI 展覽展至 2027/1/3"
-   ],
-   "indoor": true,
-   "locations": [
-    {
-     "address": "臺中市北區三民路三段161號",
-     "county": "臺中市",
-     "town": "北區",
-     "venue": "中友百貨"
-    }
-   ],
-   "organizer": "中友百貨",
-   "source_name": "旺得富理財網（中時）",
-   "source_type": "aggregator",
-   "source_url": "https://wantrich.chinatimes.com/news/20261213900122-420101",
-   "subtype": "滿額禮",
-   "summary": "中友百貨聖誕檔期全館滿額贈中友家族點數，首四日另有超級品牌日加碼與 APP 抽獎。",
-   "tags": [
-    "購物",
-    "聖誕"
-   ],
-   "ticket": "free",
-   "tips": "報導寫「即日起至 12/27」，開始日未明；只看到媒體搜尋摘要，實際條件以中友官網或 APP 為準，出發前請再確認。",
-   "title": "中友百貨 2026 聖誕檔期",
-   "verified_on": "2026-12-23",
-   "id": "2026-sale-chungyo-christmas"
   },
   {
    "category": "mall",
@@ -1433,111 +1136,6 @@
    "title": "遠東Garden City 感謝慶",
    "verified_on": "2026-12-20",
    "id": "2026-sale-garden-city"
-  },
-  {
-   "booking_required": false,
-   "category": "mall",
-   "end_date": "2026-12-27",
-   "highlights": [
-    "iMall 會員持中信 Global Mall 聯名卡當日單筆滿 3,000 元贈 200 元電子禮券",
-    "當日累計滿 15,000 元贈 1,200 元",
-    "星級會員有機會抽小家電"
-   ],
-   "indoor": true,
-   "locations": [
-    {
-     "address": "桃園市中壢區高鐵北路一段6號",
-     "county": "桃園市",
-     "town": "中壢區",
-     "venue": "環球購物中心 桃園A19"
-    }
-   ],
-   "organizer": "環球購物中心",
-   "source_name": "中時新聞網（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://chinatimes.com/realtimenews/20261117004059-260405",
-   "start_date": "2026-11-19",
-   "subtype": "滿額禮",
-   "summary": "環球購物中心耶誕檔期，iMall 會員持中信 Global Mall 聯名卡當日消費滿額贈電子禮券。",
-   "tags": [
-    "購物"
-   ],
-   "ticket": "free",
-   "tips": "滿額禮限會員與聯名卡，細節以官方公告為準，出發前請再確認。",
-   "title": "Global Mall 桃園A19 耶誕嘉年華",
-   "verified_on": "2026-12-27",
-   "id": "2026-sale-globalmall-taoyuan-a19"
-  },
-  {
-   "booking_required": false,
-   "category": "mall",
-   "end_date": "2026-12-27",
-   "highlights": [
-    "iMall 會員持中信 Global Mall 聯名卡當日單筆滿 3,000 元贈 200 元電子禮券",
-    "當日累計滿 15,000 元贈 1,200 元",
-    "星級會員有機會抽小家電"
-   ],
-   "indoor": true,
-   "locations": [
-    {
-     "address": "桃園市龜山區復興一路8號",
-     "county": "桃園市",
-     "town": "龜山區",
-     "venue": "環球購物中心 桃園A8"
-    }
-   ],
-   "organizer": "環球購物中心",
-   "source_name": "中時新聞網（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://chinatimes.com/realtimenews/20261117004059-260405",
-   "start_date": "2026-11-19",
-   "subtype": "滿額禮",
-   "summary": "環球購物中心耶誕檔期，iMall 會員持中信 Global Mall 聯名卡當日消費滿額贈電子禮券。",
-   "tags": [
-    "購物"
-   ],
-   "ticket": "free",
-   "tips": "滿額禮限會員與聯名卡，細節以官方公告為準，出發前請再確認。",
-   "title": "Global Mall 桃園A8 耶誕嘉年華",
-   "verified_on": "2026-12-27",
-   "id": "2026-sale-globalmall-taoyuan-a8"
-  },
-  {
-   "booking_required": false,
-   "category": "mall",
-   "end_date": "2026-12-27",
-   "highlights": [
-    "週五至週日全館滿 3,000 送 200",
-    "名品單筆滿 8,000 送 500",
-    "週一至週四滿 2,000 送 100 元餐飲抵用券",
-    "週一至週五單筆滿 2,500 換聖誕限定來店禮",
-    "6 米聖誕樹"
-   ],
-   "indoor": true,
-   "locations": [
-    {
-     "address": "新北市新莊區新北大道四段3號",
-     "county": "新北市",
-     "town": "新莊區",
-     "venue": "宏匯廣場"
-    }
-   ],
-   "organizer": "宏匯廣場",
-   "source_name": "三立新聞網",
-   "source_type": "aggregator",
-   "source_url": "https://www.setn.com/news/1942423",
-   "start_date": "2026-11-19",
-   "subtype": "滿額禮",
-   "summary": "宏匯廣場聖誕購物檔期，平日與週末滿額回饋不同，並設 6 米聖誕樹。",
-   "tags": [
-    "聖誕",
-    "拍照"
-   ],
-   "ticket": "free",
-   "tips": "12/20 複查仍查無 2026 年官方公告或新聞報導，僅見早期搜尋摘要，出發前請再確認。",
-   "title": "宏匯廣場「與你共度幸福聖誕」",
-   "verified_on": "2026-12-20",
-   "id": "2026-sale-hongwell-christmas"
   },
   {
    "category": "mall",
@@ -1879,7 +1477,7 @@
    "time_text": "每日17:00-22:00亮燈",
    "tips": "資料來自搜尋摘要，出發前請再確認",
    "title": "2026臺北耶誕愛無限",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-28",
    "id": "2026-taipei-christmas-love"
   },
   {
@@ -1917,7 +1515,7 @@
    "time_text": "市集 16:00-21:00",
    "tips": "目前僅見媒體整理的 2026 日期，各來源日期不一，出發前請再確認；信義區假日人潮多建議搭捷運。",
    "title": "2026繽紛耶誕玩台北",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-28",
    "id": "2026-taipei-xmas-xinyi"
   },
   {
@@ -1951,7 +1549,7 @@
    "time_text": "梨山場每晚 17:00-21:00 點燈",
    "tips": "谷關場已於 11/1 結束，梨山場 12/5-2027/1/3；山路夜間行車注意安全，出發前查台8線路況，出發前請再確認。",
    "title": "山谷燈光節",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-28",
    "id": "2026-valley-light-festival"
   },
   {
@@ -2280,7 +1878,7 @@
    "ticket": "free",
    "tips": "日期僅見 2026 年 11 月發布的預告性整理文章，尚無主辦官方公告；假日人潮多、建議搭捷運，出發前請再確認。",
    "title": "2027迪化街年貨大街",
-   "verified_on": "2026-12-20",
+   "verified_on": "2026-12-28",
    "id": "2027-market-dihua-new-year"
   },
   {
@@ -2457,8 +2055,78 @@
    "time_text": "1/1 00:00",
    "tips": "各來源施放秒數不一（180 秒或 4 分鐘），尚未見正式公告；環潭公路可能有停車管制。資料來自搜尋摘要，出發前請再確認。",
    "title": "2027日月潭跨年煙火",
-   "verified_on": "2026-12-26",
+   "verified_on": "2026-12-28",
    "id": "2027-sun-moon-lake-new-year-fireworks"
+  },
+  {
+   "category": "exhibit",
+   "end_date": "2027-02-21",
+   "highlights": [
+    "主賓國：捷克",
+    "展期六天"
+   ],
+   "indoor": true,
+   "locations": [
+    {
+     "address": "臺北市信義區信義路五段5號",
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "台北世貿一館"
+    }
+   ],
+   "organizer": "台北書展基金會",
+   "source_name": "台北國際書展官網（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://www.tibe.org.tw/en/news_detail/20/198",
+   "start_date": "2027-02-16",
+   "subtype": "書展",
+   "summary": "年度大型國際書展回到台北世貿一館，為期六天，主賓國為捷克。",
+   "tags": [
+    "文創",
+    "親子"
+   ],
+   "ticket": "unknown",
+   "tips": "票價與開放時間尚未公布；資料來自官網預告的搜尋摘要，出發前請再確認。",
+   "title": "2027台北國際書展",
+   "verified_on": "2026-12-28",
+   "id": "2027-taipei-international-book-exhibition"
+  },
+  {
+   "booking_required": true,
+   "category": "market",
+   "end_date": "2027-01-18",
+   "highlights": [
+    "近 500 家廠商參展",
+    "南北乾貨、日韓美食、伴手禮、年菜、春聯",
+    "預約可二選一領開運發財金或燙金紅包"
+   ],
+   "indoor": true,
+   "locations": [
+    {
+     "address": "臺北市信義區信義路五段5號",
+     "county": "臺北市",
+     "town": "信義區",
+     "venue": "台北世貿一館"
+    }
+   ],
+   "price": "上網預約即可免費入場",
+   "source_name": "cpok.tw 年貨大展整理（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://cpok.tw/76524",
+   "start_date": "2027-01-15",
+   "subtype": "年貨市集",
+   "summary": "春節前的室內年貨展，近 500 家廠商，南北乾貨、日韓美食、伴手禮、年菜與春聯一次買齊。",
+   "tags": [
+    "美食",
+    "年貨",
+    "免費"
+   ],
+   "ticket": "free",
+   "time_text": "10:00-18:00",
+   "tips": "需事先上網預約；資料來自年貨大街整理文章搜尋摘要，尚未讀到主辦官網原文，出發前請再確認。",
+   "title": "2027台北世貿年貨大展",
+   "verified_on": "2026-12-28",
+   "id": "2027-taipei-twtc-new-year-goods-expo"
   },
   {
    "booking_required": false,
