@@ -377,6 +377,10 @@
   "category": "festival",
   "note": "兒童劇場／親子演出，屬表演"
  },
+ "c-moc-331926fc708f": {
+  "category": "festival",
+  "note": "劇場親子演出系列，非戶外親子"
+ },
  "c-moc-335345da0227": {
   "category": "festival",
   "note": "兒童劇場／親子演出，屬表演"
@@ -473,6 +477,10 @@
   "note": "南海路47號（國立臺灣藝術教育館）位於中正區",
   "town": "中正區"
  },
+ "c-moc-743402ef0c76": {
+  "category": "festival",
+  "note": "室內親子音樂會，非戶外親子"
+ },
  "c-moc-749376008f47": {
   "category": "festival",
   "note": "室內親子劇（文化局演藝廳），屬表演非戶外"
@@ -547,6 +555,10 @@
  "c-moc-8b7c15a03fdd": {
   "category": "festival",
   "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-8b9b0a37f7ac": {
+  "category": "festival",
+  "note": "室內寶寶劇場演出，非戶外親子"
  },
  "c-moc-8c54476e118f": {
   "hidden": true,
