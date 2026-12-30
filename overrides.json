@@ -260,9 +260,17 @@
   "hidden": true,
   "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
  },
+ "c-acc-e6d09bfeb866": {
+  "note": "承德路三段位於大同區",
+  "town": "大同區"
+ },
  "c-acc-e7de423cf578": {
   "category": "festival",
   "note": "聖誕慶典活動，非市集"
+ },
+ "c-acc-eb238bdef55f": {
+  "note": "地址為新莊公園路",
+  "town": "新莊區"
  },
  "c-acc-f5025ff30cf3": {
   "hidden": true,
@@ -1098,6 +1106,10 @@
   "category": "outdoor",
   "note": "馬拉松"
  },
+ "c-tour-72cf97747b52": {
+  "category": "exhibit",
+  "note": "個展，非節慶"
+ },
  "c-tour-75ef3611449e": {
   "hidden": true,
   "note": "已於 2026-10-05 結束；來源連不上，沿用舊資料中的過期活動"
@@ -1131,6 +1143,10 @@
  "c-tour-85a87734bdc8": {
   "hidden": true,
   "note": "客家歌唱比賽徵選"
+ },
+ "c-tour-86d3dcda5918": {
+  "category": "exhibit",
+  "note": "木工展覽，非節慶"
  },
  "c-tour-884063762dcc": {
   "hidden": true,
