@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-30",
+ "generated_at": "2026-12-31",
  "meta": {
-  "added": 3,
-  "last_checked_at": "2026-12-30T11:00:00+08:00",
-  "next_focus": "週四查嘉義、台南 1 月活動與年貨市集；中友寶可夢快閃店台中站展期確認；基隆瓶中船特展、國巨典藏展複查；澎湖 2027 跨年；日月潭跨年煙火秒數；2027 新春百貨滿額禮；彰化市春節市集與雲林年貨大街日期。",
+  "added": 5,
+  "last_checked_at": "2026-12-31T11:10:00+08:00",
+  "next_focus": "週五查高雄、屏東、澎湖 1 月活動與左營眷村年貨大街；高雄 SKM Park 寶可夢快閃店（1月中旬）日期；嘉義市、嘉義縣 2027 年貨大街；2027 新春百貨滿額禮；彰化市春節市集與雲林年貨大街日期；跨年活動 1/1 後自動過期。",
   "removed": 0,
-  "summary": "GitHub Actions 爬蟲今日 12/30 10:02 正常產出：觀光署 77、文化部 286、Accupass 27 筆皆 ok，離線重套修正檔後 360 筆，已上傳並刪除舊檔；新增修正 4 筆（新北藝文中心木工展、鶯歌陶博館王裔婷個展改 exhibit；Taipei Social Club 補大同區、新莊鄉林寵物造型秀補新莊區）。無投稿、無過期資料。週三查中彰投雲：新增田中斑馬熊讚購物節（高鐵彰化站 12/31-1/3）、審計新村冬日禮物村（至 1/10）、2027百工百業博覽會（臺中國際會展中心 1/15-18，單一來源）；日月潭櫻花季已由爬蟲涵蓋。彰化市 2027 春節市集、雲林年貨大街、2027 新春百貨滿額禮均未公布日期。複查 9 筆：嘉義市跨年補完整卡司與地址；清境銀河跨年、屏東跨年、南投花卉嘉年華、勤美聖誕村（至 1/4）、屏東聖誕節、彰化米飛聖誕樹（至 1/10）無延期取消；中友寶可夢快閃店台中站查無確切資訊，未更新。無颱風警報。",
-  "updated": 7
+  "summary": "GitHub Actions 爬蟲今日 12/31 09:50 正常產出：觀光署 78、文化部 283、Accupass 28 筆皆 ok，離線重套修正檔後 358 筆，已上傳並刪除舊檔；新增修正 1 筆（青田藝集長笛音樂會補大安區）。無投稿、無過期資料。週四查嘉義、臺南：新增台南眷村年貨大街（市立棒球場 1/14-18）、新化年貨大街（1/29-2/4，暫定）、新光三越台南西門新天地寶可夢30週年快閃店（12/23-2/22）、故宮南院元旦免費參觀與新春開筆（1/1）、故宮南院郵票展（至 1/10）；皆為媒體摘要。嘉義市、嘉義縣 2027 年貨大街與 2027 新春百貨滿額禮未公布。複查 10 筆：中友寶可夢快閃店確認 12/19-1/18、B棟13樓；基隆瓶中船、國巨典藏展、各地跨年（高雄、台中、台南、劍湖山、六福村）、龍崎光節、雲林聖誕月無延期取消。無颱風警報。",
+  "updated": 10
  },
  "events": [
   {
@@ -218,9 +218,10 @@
     "拍照"
    ],
    "ticket": "unknown",
-   "tips": "只看到媒體搜尋摘要，樓層與營業時間未明，出發前請再確認。",
+   "time_text": "B棟13樓文化大廳（營業時間依百貨公告）",
+   "tips": "兩則媒體摘要日期一致（12/19-1/18，B棟13樓文化大廳）；贈品數量有限，出發前請再確認。",
    "title": "《寶可夢》30週年主題快閃店（中友百貨）",
-   "verified_on": "2026-12-23",
+   "verified_on": "2026-12-31",
    "id": "2026-chungyo-pokemon-30th-popup"
   },
   {
@@ -423,7 +424,7 @@
    "time_text": "12/31 遊樂設施 10:30-22:00；跨年大秀 23:54 起 888 秒",
    "tips": "資料來自媒體整理之搜尋摘要，票價與時間出發前請再確認。",
    "title": "2027 劍湖山跨年",
-   "verified_on": "2026-12-25",
+   "verified_on": "2026-12-31",
    "id": "2026-jianhushan-new-year"
   },
   {
@@ -499,7 +500,7 @@
    "time_text": "12/31 19:00 起",
    "tips": "只看到媒體與懶人包的搜尋摘要；各來源卡司更新程度不一，交通管制與煙火資訊以高雄市政府公告為準，出發前請再確認。",
    "title": "2027「雄嗨趴」高雄跨年晚會",
-   "verified_on": "2026-12-24",
+   "verified_on": "2026-12-31",
    "id": "2026-kaohsiung-new-year-party"
   },
   {
@@ -534,7 +535,7 @@
    "time_text": "週二至週日 10:00-18:00（《瓶中船》）",
    "tips": "週一休館；只看到搜尋摘要，《島中海》展期與開放時間未見原文，出發前請再確認。",
    "title": "流動的港口・世界的基隆 系列特展（《瓶中船》《島中海》）",
-   "verified_on": "2026-12-22",
+   "verified_on": "2026-12-31",
    "id": "2026-keelung-museum-port-400"
   },
   {
@@ -611,7 +612,7 @@
    "time_text": "1/1 00:00 施放 300 秒煙火",
    "tips": "各來源開場時間不一（19:00 或 20:00）；資料來自搜尋摘要，出發前請再確認。",
    "title": "六福村樂園跨年YA!派對",
-   "verified_on": "2026-12-25",
+   "verified_on": "2026-12-31",
    "id": "2026-leofoo-new-year"
   },
   {
@@ -720,7 +721,7 @@
    "time_text": "週四至週日 18:00-22:00（21:00 最後入場），除夕休展，初一至初五照常",
    "tips": "會場無停車位、禁止私人車輛進場，請到文衡殿搭免費接駁車；山區夜間偏冷。資料為媒體搜尋摘要，各來源名稱不一，出發前請再確認。",
    "title": "龍崎光節—空山祭《山息共鳴》",
-   "verified_on": "2026-12-24",
+   "verified_on": "2026-12-31",
    "id": "2026-longci-light-festival"
   },
   {
@@ -918,6 +919,38 @@
    "title": "2026南投花卉嘉年華",
    "verified_on": "2026-12-30",
    "id": "2026-nantou-flower-carnival"
+  },
+  {
+   "category": "exhibit",
+   "end_date": "2027-01-10",
+   "highlights": [
+    "147 枚文物主題郵票",
+    "一樓大廳免費參觀"
+   ],
+   "indoor": true,
+   "locations": [
+    {
+     "address": "嘉義縣太保市故宮大道888號",
+     "county": "嘉義縣",
+     "town": "太保市",
+     "venue": "國立故宮博物院南部院區"
+    }
+   ],
+   "organizer": "國立故宮博物院",
+   "source_name": "中央社",
+   "source_type": "aggregator",
+   "source_url": "https://www.cna.com.tw/news/acul/202612270062.aspx",
+   "subtype": "藝術展",
+   "summary": "南院開館 11 週年，在一樓大廳展出 147 枚以院藏文物為主題的郵票。",
+   "tags": [
+    "免費",
+    "文化"
+   ],
+   "ticket": "free",
+   "tips": "只看到中央社搜尋摘要，開放時間未見原文，出發前請再確認。",
+   "title": "故宮南院 11 週年郵票展",
+   "verified_on": "2026-12-31",
+   "id": "2026-npm-southern-stamp-exhibition"
   },
   {
    "category": "festival",
@@ -1292,6 +1325,42 @@
    "id": "2026-sizhongxi-hot-spring-festival"
   },
   {
+   "category": "mall",
+   "end_date": "2027-02-22",
+   "highlights": [
+    "動畫回憶牆",
+    "皮卡丘、伊布等角色周邊",
+    "消費滿額禮（送完為止）"
+   ],
+   "indoor": true,
+   "locations": [
+    {
+     "address": "臺南市中西區西門路一段658號",
+     "county": "臺南市",
+     "town": "中西區",
+     "venue": "新光三越 台南西門新天地"
+    }
+   ],
+   "organizer": "",
+   "source_name": "TVBS 食尚玩家",
+   "source_type": "aggregator",
+   "source_url": "https://supertaste.tvbs.com.tw/hot/362578",
+   "start_date": "2026-12-23",
+   "subtype": "快閃店",
+   "summary": "全台 8 站接力的寶可夢 30 週年快閃店台南站，有動畫回憶牆與周邊商品。",
+   "tags": [
+    "親子",
+    "拍照",
+    "動漫"
+   ],
+   "ticket": "free",
+   "time_text": "本館6F C區文化館（營業時間依百貨公告）",
+   "tips": "資料來自媒體搜尋摘要；贈品數量有限，出發前請再確認。",
+   "title": "《寶可夢》30週年主題快閃店（新光三越台南西門新天地）",
+   "verified_on": "2026-12-31",
+   "id": "2026-skm-tainan-pokemon-30th-popup"
+  },
+  {
    "category": "festival",
    "end_date": "2027-01-03",
    "highlights": [
@@ -1371,9 +1440,9 @@
    ],
    "ticket": "unknown",
    "time_text": "12/31 19:00-01:00",
-   "tips": "只看到媒體搜尋摘要；交通管制、接駁與完整卡司以市府公告為準，出發前請再確認。",
+   "tips": "各媒體開場時間不一（18:00 或 19:00）；交通管制、接駁與完整卡司以市府公告為準，出發前請再確認。",
    "title": "2027 台中最強跨年夜",
-   "verified_on": "2026-12-24",
+   "verified_on": "2026-12-31",
    "id": "2026-taichung-new-year-party"
   },
   {
@@ -1444,7 +1513,7 @@
    "time_text": "12/31 18:00-24:30",
    "tips": "只看到媒體整理的搜尋摘要，各媒體卡司說法不一；以台南好Young官網為準，出發前請再確認。",
    "title": "2027台南好Young跨年晚會",
-   "verified_on": "2026-12-24",
+   "verified_on": "2026-12-31",
    "id": "2026-tainan-new-year-party"
   },
   {
@@ -1589,7 +1658,7 @@
    "time_text": "週二至週日 9:00-17:00，週六延長至 20:00",
    "tips": "週一休館；票價各報導不一，出發前請再確認",
    "title": "蠍子與青蛙：國巨基金會典藏展",
-   "verified_on": "2026-12-22",
+   "verified_on": "2026-12-31",
    "id": "2026-yageo-scorpion-and-frog"
   },
   {
@@ -1699,7 +1768,7 @@
    "ticket": "unknown",
    "tips": "斗南、虎尾各展區確切位置未見完整公告；資料僅見媒體搜尋摘要，出發前請再確認。",
    "title": "2026雲林Holy High聖誕月",
-   "verified_on": "2026-12-24",
+   "verified_on": "2026-12-31",
    "id": "2026-yunlin-holy-high-christmas"
   },
   {
@@ -1953,6 +2022,77 @@
    "id": "2027-market-pinghuayang-sakura"
   },
   {
+   "category": "market",
+   "end_date": "2027-01-18",
+   "highlights": [
+    "眷村美食",
+    "香腸、臘肉",
+    "南北年貨"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "臺南市南區健康路一段257號",
+     "county": "臺南市",
+     "town": "南區",
+     "venue": "臺南市立棒球場"
+    }
+   ],
+   "organizer": "",
+   "source_name": "遠見城市學 2027全台年貨大街懶人包",
+   "source_type": "aggregator",
+   "source_url": "https://city.gvm.com.tw/article/140284",
+   "start_date": "2027-01-14",
+   "subtype": "年貨大街",
+   "summary": "在臺南市立棒球場一帶擺攤的眷村年貨市集，有眷村美食、香腸、臘肉與南北年貨。",
+   "tags": [
+    "美食",
+    "免費",
+    "年貨"
+   ],
+   "ticket": "free",
+   "tips": "日期來自媒體懶人包，未見市府正式公告；營業時間未公布，出發前請再確認。",
+   "title": "台南眷村年貨大街",
+   "verified_on": "2026-12-31",
+   "id": "2027-market-tainan-military-village-new-year"
+  },
+  {
+   "category": "market",
+   "end_date": "2027-02-04",
+   "highlights": [
+    "百家攤商",
+    "祈福隧道",
+    "闖關、摸彩"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "臺南市新化區中正路",
+     "county": "臺南市",
+     "town": "新化區",
+     "venue": "新化老街"
+    }
+   ],
+   "organizer": "",
+   "source_name": "遠見城市學 2027全台年貨大街懶人包",
+   "source_type": "aggregator",
+   "source_url": "https://city.gvm.com.tw/article/140284",
+   "start_date": "2027-01-29",
+   "subtype": "年貨大街",
+   "summary": "新化老街的年貨大街，有百家攤商、祈福隧道、闖關和摸彩。",
+   "tags": [
+    "美食",
+    "免費",
+    "年貨",
+    "老街"
+   ],
+   "ticket": "free",
+   "tips": "日期為媒體懶人包所列，另有來源只寫「1月底」，未見市府正式公告；出發前請再確認。",
+   "title": "2027新化年貨大街",
+   "verified_on": "2026-12-31",
+   "id": "2027-market-xinhua-new-year"
+  },
+  {
    "category": "outdoor",
    "end_date": "2027-01-01",
    "highlights": [
@@ -1985,6 +2125,42 @@
    "title": "2027 微光馬祖 北竿壁山元旦迎晨曦",
    "verified_on": "2026-12-26",
    "id": "2027-matsu-beigan-new-year-sunrise"
+  },
+  {
+   "category": "exhibit",
+   "end_date": "2027-01-01",
+   "highlights": [
+    "元旦免門票",
+    "翠玉白菜在南院展出",
+    "大師新春開筆揮毫"
+   ],
+   "indoor": true,
+   "locations": [
+    {
+     "address": "嘉義縣太保市故宮大道888號",
+     "county": "嘉義縣",
+     "town": "太保市",
+     "venue": "國立故宮博物院南部院區"
+    }
+   ],
+   "organizer": "國立故宮博物院",
+   "source_name": "民報",
+   "source_type": "aggregator",
+   "source_url": "https://www.peoplenews.tw/articles/lifestyle/73994",
+   "start_date": "2027-01-01",
+   "subtype": "藝術展",
+   "summary": "元旦當天故宮南院免費開放，可看翠玉白菜，還有書法大師新春揮毫。",
+   "tags": [
+    "免費",
+    "親子",
+    "文化"
+   ],
+   "ticket": "free",
+   "time_text": "揮毫活動 1/1 10:50 起（博物館2樓大廳）",
+   "tips": "資料來自媒體搜尋摘要；元旦人潮多，出發前請再確認。",
+   "title": "故宮南院 2027 元旦免費參觀・大師新春開筆",
+   "verified_on": "2026-12-31",
+   "id": "2027-npm-southern-branch-new-year-day"
   },
   {
    "category": "festival",
