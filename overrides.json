@@ -178,6 +178,10 @@
   "hidden": true,
   "note": "甜點 DIY 手作課程"
  },
+ "c-acc-9a07ab41c804": {
+  "note": "原 venue 為說明文字，改用地址",
+  "venue": "承德路二段1巷29號2樓"
+ },
  "c-acc-9a23f63e85be": {
   "note": "松山文創園區，光復南路133號",
   "town": "信義區"
@@ -959,6 +963,10 @@
   "hidden": true,
   "note": "與 events 人工查證資料重複（池上秋收稻穗藝術節）"
  },
+ "c-tour-2fa155965c15": {
+  "note": "venue 精簡",
+  "venue": "高雄展覽館旁（輕軌高雄展覽館站C8）"
+ },
  "c-tour-30657e0b81c7": {
   "category": "exhibit",
   "note": "設計展"
@@ -1392,6 +1400,10 @@
  "c-tour-eb508a9f9dc3": {
   "hidden": true,
   "note": "與 events 2027-alishan-sunrise-concert 重複"
+ },
+ "c-tour-eb7554611d3b": {
+  "note": "原 venue 只有門牌",
+  "venue": "國立暨南國際大學"
  },
  "c-tour-ebb0de79ecde": {
   "category": "exhibit",

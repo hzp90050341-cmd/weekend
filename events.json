@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31",
+ "generated_at": "2027-01-01",
  "meta": {
-  "added": 5,
-  "last_checked_at": "2026-12-31T11:10:00+08:00",
-  "next_focus": "週五查高雄、屏東、澎湖 1 月活動與左營眷村年貨大街；高雄 SKM Park 寶可夢快閃店（1月中旬）日期；嘉義市、嘉義縣 2027 年貨大街；2027 新春百貨滿額禮；彰化市春節市集與雲林年貨大街日期；跨年活動 1/1 後自動過期。",
-  "removed": 0,
-  "summary": "GitHub Actions 爬蟲今日 12/31 09:50 正常產出：觀光署 78、文化部 283、Accupass 28 筆皆 ok，離線重套修正檔後 358 筆，已上傳並刪除舊檔；新增修正 1 筆（青田藝集長笛音樂會補大安區）。無投稿、無過期資料。週四查嘉義、臺南：新增台南眷村年貨大街（市立棒球場 1/14-18）、新化年貨大街（1/29-2/4，暫定）、新光三越台南西門新天地寶可夢30週年快閃店（12/23-2/22）、故宮南院元旦免費參觀與新春開筆（1/1）、故宮南院郵票展（至 1/10）；皆為媒體摘要。嘉義市、嘉義縣 2027 年貨大街與 2027 新春百貨滿額禮未公布。複查 10 筆：中友寶可夢快閃店確認 12/19-1/18、B棟13樓；基隆瓶中船、國巨典藏展、各地跨年（高雄、台中、台南、劍湖山、六福村）、龍崎光節、雲林聖誕月無延期取消。無颱風警報。",
-  "updated": 10
+  "added": 3,
+  "last_checked_at": "2027-01-01T10:55:00+08:00",
+  "next_focus": "週六查宜蘭、花蓮、臺東、金門、連江 1-2 月活動；三鳳中街、新樂街 2027 年貨大街正式日期；嘉義市、嘉義縣、彰化、雲林 2027 年貨大街；2027 新春百貨滿額禮與福袋；屏花漾櫻花場（2/26-28）再確認；元旦單日活動 1/2 自動過期。",
+  "removed": 6,
+  "summary": "GitHub Actions 爬蟲今日 1/1 10:00 正常產出：觀光署 68、文化部 270、Accupass 29 筆皆 ok，離線重套後 346 筆，已上傳並刪除舊檔；新增修正 3 筆（離線市集、皮克斯展、暨大櫻花季 venue）。無投稿。刪除過期 6 筆（公館聖誕季、新竹FUN聖誕、青草湖光湖作用、劍湖山跨年、高雄跨年、台南跨年）。週五查高雄、屏東、澎湖：新增左營眷村年貨大街（1/20-25）、屏東追星季出火觀星（1/2）、Pokémon GO Tour 高雄（2/19-21）。小小兵冬日遊樂園即爬蟲的 2027高雄燈會（1/23-2/14）不重複建檔。SKM Park 寶可夢快閃店查無 1 月資料（僅聖誕造景至 1/3）；澎湖 1 月無大型活動（花火節 5/3 起超出 90 天）；2027 新春百貨滿額禮未公布（新光三越 1 月為 APP 點數抽獎）。複查：坂本龍一展延至 4/11、法老展至 3/1、四重溪溫泉季、屏花漾新春場無異動；苗栗陶藝術節查無延期消息。無颱風警報。",
+  "updated": 5
  },
  "events": [
   {
@@ -186,7 +186,7 @@
    "time_text": "09:30-17:30（最後入場 16:30），週三與除夕休館",
    "tips": "展期已由 2027/1/10 延長至 2027/3/1；週三休館。資料來自搜尋摘要，出發前請再確認。",
    "title": "《埃及之王：法老》大展",
-   "verified_on": "2026-12-26",
+   "verified_on": "2027-01-01",
    "id": "2026-chimei-pharaoh"
   },
   {
@@ -261,95 +261,6 @@
    "id": "2026-eda-new-year"
   },
   {
-   "booking_required": false,
-   "category": "festival",
-   "end_date": "2026-12-31",
-   "highlights": [
-    "《威利在哪裡？》角色與荷蘭風車造景",
-    "史努比、糊塗塌客進駐園區",
-    "找威利立牌合照上傳社群可換每日限量小禮",
-    "12/25 聖誕市集與壓軸音樂會"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "臺北市中正區思源街1號",
-     "county": "臺北市",
-     "town": "中正區",
-     "venue": "臺北自來水園區"
-    }
-   ],
-   "organizer": "臺北自來水事業處",
-   "price": "12/5 開幕日、12/25 聖誕節當天免費入園；其他日門票請查園區公告",
-   "source_name": "民報",
-   "source_type": "aggregator",
-   "source_url": "https://www.peoplenews.tw/articles/lifestyle/71438",
-   "start_date": "2026-12-05",
-   "subtype": "聖誕燈飾",
-   "summary": "北水處第 15 年公館聖誕季，自來水園區以荷蘭風車、花卉與《威利在哪裡？》角色佈置成冬日花園，今年首度與 PEANUTS 合作。",
-   "tags": [
-    "親子",
-    "拍照",
-    "夜景"
-   ],
-   "ticket": "unknown",
-   "time_text": "週二至週四 09:00-20:00；週五至週日 09:00-21:00；週一休園",
-   "tips": "週一休園；資料來自媒體搜尋摘要，門票與活動時段出發前請再確認。",
-   "title": "2026公館聖誕季「誕願與你 奇遇水博」",
-   "verified_on": "2026-12-27",
-   "id": "2026-gongguan-christmas-season"
-  },
-  {
-   "booking_required": false,
-   "category": "festival",
-   "end_date": "2026-12-31",
-   "highlights": [
-    "新竹火車站、新竹州廳雙古蹟光雕",
-    "東門城 7 米皮卡丘打卡點",
-    "東門城．護城河畔連續四個週末聖誕市集",
-    "手作活動"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "新竹市東區中華路二段445號",
-     "county": "新竹市",
-     "town": "東區",
-     "venue": "新竹火車站"
-    },
-    {
-     "address": "新竹市北區中正路120號",
-     "county": "新竹市",
-     "town": "北區",
-     "venue": "新竹州廳"
-    },
-    {
-     "county": "新竹市",
-     "town": "東區",
-     "venue": "東門圓環"
-    }
-   ],
-   "organizer": "新竹市政府",
-   "source_name": "cpok 與 TVBS 新聞（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://cpok.tw/75115",
-   "start_date": "2026-12-05",
-   "subtype": "聖誕點燈",
-   "summary": "新竹市政府聖誕系列活動，以「雙子座流星雨」為發想，新竹火車站與新竹州廳兩座古蹟光雕展演，串聯東門圓環與護城河。",
-   "tags": [
-    "免費",
-    "拍照",
-    "夜景",
-    "親子"
-   ],
-   "ticket": "free",
-   "time_text": "燈飾每日 17:00 起點亮；新竹火車站光雕至 12/31，新竹州廳光雕至 12/29",
-   "tips": "護城河市集各週末日期未能從摘要確認，出發前請再確認；火車站周邊車多建議搭火車前往。",
-   "title": "2026新竹FUN聖誕",
-   "verified_on": "2026-12-27",
-   "id": "2026-hsinchu-fun-christmas"
-  },
-  {
    "category": "festival",
    "end_date": "2027-01-03",
    "highlights": [
@@ -389,45 +300,6 @@
    "id": "2026-huatai-christmas-wonderland"
   },
   {
-   "booking_required": false,
-   "category": "festival",
-   "end_date": "2026-12-31",
-   "highlights": [
-    "888 秒跨年煙火",
-    "柯南主題無人機燈光秀",
-    "跨年演唱會",
-    "遊樂設施延長至晚上 10 點"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "雲林縣古坑鄉永光村大湖底67號",
-     "county": "雲林縣",
-     "town": "古坑鄉",
-     "venue": "劍湖山世界主題遊樂園"
-    }
-   ],
-   "organizer": "劍湖山世界",
-   "price": "報導指出跨年夜現場購票 499 元，配戴領結或蝴蝶結 399 元；另有 VIP 套票",
-   "source_name": "民報",
-   "source_type": "aggregator",
-   "source_url": "https://www.peoplenews.tw/articles/lifestyle/71935",
-   "start_date": "2026-12-31",
-   "subtype": "煙火",
-   "summary": "劍湖山跨年夜結合煙火、名偵探柯南主題無人機秀與演唱會。",
-   "tags": [
-    "煙火",
-    "夜景",
-    "親子"
-   ],
-   "ticket": "paid",
-   "time_text": "12/31 遊樂設施 10:30-22:00；跨年大秀 23:54 起 888 秒",
-   "tips": "資料來自媒體整理之搜尋摘要，票價與時間出發前請再確認。",
-   "title": "2027 劍湖山跨年",
-   "verified_on": "2026-12-31",
-   "id": "2026-jianhushan-new-year"
-  },
-  {
    "category": "festival",
    "end_date": "2027-01-03",
    "highlights": [
@@ -465,43 +337,6 @@
    "title": "2026高雄聖誕生活節",
    "verified_on": "2026-12-29",
    "id": "2026-kaohsiung-christmas-life-festival"
-  },
-  {
-   "category": "festival",
-   "end_date": "2026-12-31",
-   "highlights": [
-    "日本搖滾樂團 FLOW 台灣跨年首秀，與 TRASH 合作演出",
-    "孫淑媚、許富凱、宇宙人、彭佳慧、畢書盡、閻奕格、Ozone 等",
-    "主持：黃偉晉、木木",
-    "地點夢時代前時代大道"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "高雄市前鎮區中華五路789號（時代大道）",
-     "county": "高雄市",
-     "town": "前鎮區",
-     "venue": "夢時代購物中心"
-    }
-   ],
-   "organizer": "高雄市政府",
-   "source_name": "聯合新聞網（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://udn.com/news/story/7327/9197548",
-   "start_date": "2026-12-31",
-   "subtype": "跨年晚會",
-   "summary": "高雄市政府主辦的跨年晚會，在夢時代前時代大道舉行，第一波卡司為孫淑媚、許富凱。",
-   "tags": [
-    "跨年",
-    "夜景",
-    "音樂"
-   ],
-   "ticket": "unknown",
-   "time_text": "12/31 19:00 起",
-   "tips": "只看到媒體與懶人包的搜尋摘要；各來源卡司更新程度不一，交通管制與煙火資訊以高雄市政府公告為準，出發前請再確認。",
-   "title": "2027「雄嗨趴」高雄跨年晚會",
-   "verified_on": "2026-12-31",
-   "id": "2026-kaohsiung-new-year-party"
   },
   {
    "category": "exhibit",
@@ -830,7 +665,7 @@
    "ticket": "unknown",
    "tips": "12/25 複查仍未找到其他 2026 年展期佐證；資料來自媒體報導搜尋摘要，開放時間與票價未確認，出發前請再確認。",
    "title": "2026苗栗陶藝術節",
-   "verified_on": "2026-12-25",
+   "verified_on": "2027-01-01",
    "id": "2026-miaoli-ceramics-art-festival"
   },
   {
@@ -1068,42 +903,9 @@
    "id": "2026-pingtung-new-year-party"
   },
   {
-   "category": "outdoor",
-   "end_date": "2026-12-31",
-   "highlights": [
-    "湖畔夜間光影裝置，主題「孕育之光」",
-    "週末有「光湖市集」與「光湖開演」藝文演出",
-    "可搭夜間天鵝船遊湖"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "county": "新竹市",
-     "town": "東區",
-     "venue": "青草湖"
-    }
-   ],
-   "source_name": "食尚玩家",
-   "source_type": "media",
-   "source_url": "https://supertaste.tvbs.com.tw/travel/361484",
-   "subtype": "光影藝術",
-   "summary": "夜間光影藝術點亮青草湖畔。",
-   "tags": [
-    "夜景",
-    "免費",
-    "散步"
-   ],
-   "ticket": "free",
-   "time_text": "每晚 18:00 點燈",
-   "tips": "「光湖作用」為系列活動，部分展區已階段性結束；目前接續的「2026青草湖光影藝術節」至 11/22（每日 17:00-22:00，假日湖上水舞），12 月另有新裝置。各來源日期不一，假日 16:30-21:00 有免費接駁，出發前請再確認。",
-   "title": "青草湖「光湖作用」",
-   "verified_on": "2026-12-28",
-   "id": "2026-qingcao-lake-light"
-  },
-  {
    "booking_required": true,
    "category": "exhibit",
-   "end_date": "2027-03-14",
+   "end_date": "2027-04-11",
    "highlights": [
     "7 組大型裝置作品",
     "與高谷史郎、真鍋大度、Carsten Nicolai、阿比查邦等藝術家的合作",
@@ -1133,9 +935,9 @@
     "拍照"
    ],
    "ticket": "paid",
-   "tips": "採網路預約，每日僅少量現場候補；出發前請再確認",
+   "tips": "展期延長至 2027/4/11；2/16-3/14 場次 1/5 10:00 開放預約，3/16-4/11 場次 2/16 開放。出發前請再確認。",
    "title": "坂本龍一｜觀音．聽時",
-   "verified_on": "2026-12-26",
+   "verified_on": "2027-01-01",
    "id": "2026-sakamoto-ryuichi-tfam"
   },
   {
@@ -1321,7 +1123,7 @@
    "time_text": "每晚 17:30-22:30 點燈",
    "tips": "各來源展區數不一（2 或 3 大展區）；下一檔溫泉市集 2027/1/9-1/10 15:00-21:00。官方尚未查到公告，出發前請再確認。",
    "title": "2026-2027 屏東四重溪溫泉季",
-   "verified_on": "2026-12-25",
+   "verified_on": "2027-01-01",
    "id": "2026-sizhongxi-hot-spring-festival"
   },
   {
@@ -1479,42 +1281,6 @@
    "title": "2026臺南藝術雙年展「迴圈.超展開」",
    "verified_on": "2026-12-29",
    "id": "2026-tainan-art-biennale"
-  },
-  {
-   "category": "festival",
-   "end_date": "2026-12-31",
-   "highlights": [
-    "卡司：Solar 頌樂、申原昊、玖壹壹、艾怡良、邱鋒澤、ARKis 等",
-    "煙火規劃尚未公布",
-    "好Young 耶誕跨年系列活動"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "臺南市安平區永華路二段6號",
-     "county": "臺南市",
-     "town": "安平區",
-     "venue": "永華市政中心"
-    }
-   ],
-   "organizer": "臺南市政府",
-   "source_name": "商業週刊（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://www.businessweekly.com.tw/style/blog/3023712",
-   "start_date": "2026-12-31",
-   "subtype": "跨年晚會",
-   "summary": "臺南市政府在永華市政中心西側廣場舉辦的免費跨年晚會。",
-   "tags": [
-    "跨年",
-    "音樂",
-    "夜景"
-   ],
-   "ticket": "free",
-   "time_text": "12/31 18:00-24:30",
-   "tips": "只看到媒體整理的搜尋摘要，各媒體卡司說法不一；以台南好Young官網為準，出發前請再確認。",
-   "title": "2027台南好Young跨年晚會",
-   "verified_on": "2026-12-31",
-   "id": "2026-tainan-new-year-party"
   },
   {
    "category": "festival",
@@ -1984,7 +1750,7 @@
    "ticket": "unknown",
    "tips": "資料來自媒體搜尋摘要，時間未公布，出發前請再確認。",
    "title": "屏花漾市集 新春主題場",
-   "verified_on": "2026-12-25",
+   "verified_on": "2027-01-01",
    "id": "2027-market-pinghuayang-new-year"
   },
   {
@@ -2093,6 +1859,41 @@
    "id": "2027-market-xinhua-new-year"
   },
   {
+   "category": "market",
+   "end_date": "2027-01-25",
+   "highlights": [
+    "麒麟踩街",
+    "馬戲團表演",
+    "親子遊樂設施"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "高雄市左營區海富路與實踐路口",
+     "county": "高雄市",
+     "town": "左營區",
+     "venue": "海富路與實踐路口"
+    }
+   ],
+   "organizer": "高雄市政府",
+   "source_name": "遠見雜誌（年貨大街懶人包）",
+   "source_type": "aggregator",
+   "source_url": "https://city.gvm.com.tw/article/140284",
+   "start_date": "2027-01-20",
+   "subtype": "年貨大街",
+   "summary": "高雄年度眷村主題年貨大街，眷村美食、年貨攤商與踩街表演。",
+   "tags": [
+    "美食",
+    "親子",
+    "免費"
+   ],
+   "ticket": "free",
+   "tips": "僅見媒體懶人包，主辦尚可能調整，出發前請再確認。",
+   "title": "左營眷村年貨大街",
+   "verified_on": "2027-01-01",
+   "id": "2027-market-zuoying-military-village-new-year"
+  },
+  {
    "category": "outdoor",
    "end_date": "2027-01-01",
    "highlights": [
@@ -2161,6 +1962,85 @@
    "title": "故宮南院 2027 元旦免費參觀・大師新春開筆",
    "verified_on": "2026-12-31",
    "id": "2027-npm-southern-branch-new-year-day"
+  },
+  {
+   "category": "outdoor",
+   "end_date": "2027-01-02",
+   "highlights": [
+    "專業星空導覽",
+    "象限儀座流星雨（極大期約 1/4 上午）",
+    "出火地質景觀"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "屏東縣恆春鎮山腳里恆東路",
+     "county": "屏東縣",
+     "town": "恆春鎮",
+     "venue": "出火地質公園"
+    }
+   ],
+   "organizer": "屏東縣政府",
+   "source_name": "中央社",
+   "source_type": "aggregator",
+   "source_url": "https://www.cna.com.tw/news/aloc/202612280079.aspx",
+   "start_date": "2027-01-02",
+   "subtype": "觀星",
+   "summary": "在恆春出火天然氣火焰旁，跟著星空導覽看冬季星座與象限儀座流星雨。",
+   "tags": [
+    "夜景",
+    "親子",
+    "拍照"
+   ],
+   "ticket": "unknown",
+   "time_text": "22:00-翌日01:00",
+   "tips": "深夜戶外風大請保暖、避免強光照明；園區有停車場。報名、費用、接駁未公布，出發前請再確認。",
+   "title": "屏東追星季「地火天星相輝映」",
+   "verified_on": "2027-01-01",
+   "id": "2027-pingtung-stargazing-hengchun-chuhuo"
+  },
+  {
+   "booking_required": true,
+   "category": "festival",
+   "end_date": "2027-02-21",
+   "highlights": [
+    "單日入場券可加購其他日加值包",
+    "夜間「究極之夜」加值",
+    "週六場曾傳售完"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "高雄市鹽埕區大勇路1號",
+     "county": "高雄市",
+     "town": "鹽埕區",
+     "venue": "駁二藝術特區"
+    },
+    {
+     "address": "",
+     "county": "高雄市",
+     "town": "苓雅區",
+     "venue": "愛河灣"
+    }
+   ],
+   "organizer": "Niantic／高雄市政府",
+   "price": "活動入場券 NT$818（單日）；究極之夜加值包 NT$529",
+   "source_name": "Pokémon GO 官方網站",
+   "source_type": "aggregator",
+   "source_url": "https://pokemongo.com/zh-Hant/gotour/kaohsiung",
+   "start_date": "2027-02-19",
+   "subtype": "遊戲活動",
+   "summary": "Pokémon GO 年度大型實體活動來到高雄，在愛河灣與駁二一帶抓寶。",
+   "tags": [
+    "拍照",
+    "親子"
+   ],
+   "ticket": "paid",
+   "time_text": "每日 09:00-17:00；究極之夜加值 17:00-19:00",
+   "tips": "需線上購票，週六票可能已售完；人潮多建議搭輕軌或捷運。出發前請再確認。",
+   "title": "Pokémon GO Tour：阿羅拉－高雄",
+   "verified_on": "2027-01-01",
+   "id": "2027-pokemon-go-tour-kaohsiung"
   },
   {
    "category": "festival",
