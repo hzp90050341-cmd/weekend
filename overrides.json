@@ -381,6 +381,10 @@
   "category": "festival",
   "note": "兒童交響音樂會，屬表演非戶外"
  },
+ "c-moc-2ca85509019c": {
+  "category": "festival",
+  "note": "兒童劇場演出，非戶外"
+ },
  "c-moc-2e18f201406f": {
   "category": "festival",
   "note": "音樂演出，非戶外"
@@ -655,6 +659,10 @@
   "hidden": true,
   "note": "圖書館主題書展，非外出活動"
  },
+ "c-moc-a88f63d5b115": {
+  "category": "festival",
+  "note": "室內兒童魔術劇，非戶外"
+ },
  "c-moc-aa63daa562d9": {
   "locations": [
    {
@@ -733,6 +741,10 @@
  "c-moc-c25ce8db3297": {
   "category": "festival",
   "note": "兒童劇場／親子演出，屬表演"
+ },
+ "c-moc-c37ccdfaae34": {
+  "hidden": true,
+  "note": "演唱會接駁專車票，與 c-moc-a4c00e175981 重複"
  },
  "c-moc-c3c1dde2787d": {
   "address": "南投縣埔里鎮中台路2號",
@@ -844,6 +856,10 @@
   "category": "outdoor",
   "note": "賞櫻花季屬戶外"
  },
+ "c-tour-07c62bd162d6": {
+  "category": "outdoor",
+  "note": "半程馬拉松"
+ },
  "c-tour-0ac69668e942": {
   "hidden": true,
   "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
@@ -851,6 +867,10 @@
  "c-tour-0c13959f3431": {
   "hidden": true,
   "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
+ },
+ "c-tour-0c4d37010ba2": {
+  "category": "outdoor",
+  "note": "鐵人三項賽事"
  },
  "c-tour-0dea1df7417d": {
   "hidden": true,
@@ -983,6 +1003,10 @@
   "hidden": true,
   "note": "與 events 2026-taichung-new-year-party（水湳跨年）重複"
  },
+ "c-tour-364af6b1bfc2": {
+  "hidden": true,
+  "note": "手作課程，非去逛去玩的活動"
+ },
  "c-tour-37f64685e574": {
   "hidden": true,
   "note": "與 events 2026-kaohsiung-new-year-party（雄嗨趴）重複"
@@ -1086,6 +1110,10 @@
   "hidden": true,
   "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
  },
+ "c-tour-63f851fe36d9": {
+  "category": "outdoor",
+  "note": "半程馬拉松"
+ },
  "c-tour-6a8136b65994": {
   "category": "festival",
   "note": "木雕藝術節"
@@ -1184,6 +1212,10 @@
   "hidden": true,
   "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
  },
+ "c-tour-8db723a30391": {
+  "category": "outdoor",
+  "note": "馬拉松"
+ },
  "c-tour-909516afc272": {
   "hidden": true,
   "note": "已於 2026-10-03 結束；來源連不上，沿用舊資料中的過期活動"
@@ -1191,6 +1223,10 @@
  "c-tour-90a96c5c32f1": {
   "hidden": true,
   "note": "與 events 人工查證資料重複（府中奇幻城）"
+ },
+ "c-tour-919287dd8538": {
+  "category": "exhibit",
+  "note": "當代陶藝展，屬展覽"
  },
  "c-tour-9329a22e180a": {
   "hidden": true,
@@ -1281,6 +1317,10 @@
   "hidden": true,
   "note": "與 c-tour-48bf9d7a8cbd 草嶺古道芒花季重複"
  },
+ "c-tour-ac5b5487e37f": {
+  "category": "outdoor",
+  "note": "落羽松賞景，戶外"
+ },
  "c-tour-b17b3c327581": {
   "hidden": true,
   "note": "已於 2026-10-04 結束；來源連不上，沿用舊資料中的過期活動"
@@ -1322,6 +1362,10 @@
   "note": "陶瓷雕塑聯展，應為展覽"
  },
  "c-tour-c3f2eb641657": {
+  "category": "outdoor",
+  "note": "馬拉松"
+ },
+ "c-tour-c59feca79841": {
   "category": "outdoor",
   "note": "馬拉松"
  },
