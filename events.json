@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01",
+ "generated_at": "2027-01-02",
  "meta": {
-  "added": 3,
-  "last_checked_at": "2027-01-01T10:55:00+08:00",
-  "next_focus": "週六查宜蘭、花蓮、臺東、金門、連江 1-2 月活動；三鳳中街、新樂街 2027 年貨大街正式日期；嘉義市、嘉義縣、彰化、雲林 2027 年貨大街；2027 新春百貨滿額禮與福袋；屏花漾櫻花場（2/26-28）再確認；元旦單日活動 1/2 自動過期。",
-  "removed": 6,
-  "summary": "GitHub Actions 爬蟲今日 1/1 10:00 正常產出：觀光署 68、文化部 270、Accupass 29 筆皆 ok，離線重套後 346 筆，已上傳並刪除舊檔；新增修正 3 筆（離線市集、皮克斯展、暨大櫻花季 venue）。無投稿。刪除過期 6 筆（公館聖誕季、新竹FUN聖誕、青草湖光湖作用、劍湖山跨年、高雄跨年、台南跨年）。週五查高雄、屏東、澎湖：新增左營眷村年貨大街（1/20-25）、屏東追星季出火觀星（1/2）、Pokémon GO Tour 高雄（2/19-21）。小小兵冬日遊樂園即爬蟲的 2027高雄燈會（1/23-2/14）不重複建檔。SKM Park 寶可夢快閃店查無 1 月資料（僅聖誕造景至 1/3）；澎湖 1 月無大型活動（花火節 5/3 起超出 90 天）；2027 新春百貨滿額禮未公布（新光三越 1 月為 APP 點數抽獎）。複查：坂本龍一展延至 4/11、法老展至 3/1、四重溪溫泉季、屏花漾新春場無異動；苗栗陶藝術節查無延期消息。無颱風警報。",
+  "added": 5,
+  "last_checked_at": "2027-01-02T10:50:00+08:00",
+  "next_focus": "週日全台補漏：嘉義市、嘉義縣、彰化、雲林 2027 年貨大街；新光三越、SOGO、遠百 2027 福袋與新春滿額禮；三鳳中街官方日期；1/3 結束的聖誕活動 1/4 自動過期；宜蘭大同櫻花季、臺東青山農場花季 2 月日期。",
+  "removed": 18,
+  "summary": "GitHub Actions 爬蟲今日 1/2 10:07 正常產出：觀光署 89、文化部 269、Accupass 30 筆皆 ok，離線重套後 367 筆，已上傳並刪除舊檔；新增修正 11 筆（馬拉松與鐵人 5 筆改戶外、鶯歌陶藝展改展覽、六甲落羽松改戶外、兒童劇 2 筆改節慶、漢餅手作課程與 T-ARA 專車隱藏）。無投稿。刪除過期 18 筆（跨年晚會、元旦日出、聖誕活動、嘉義管樂節等）。週六查宜蘭、花蓮、臺東、金門、連江：僅找到傳藝《齊天大聖嬉遊記》延長至 4/13；另新增柳營德元埤荷蘭村跨年迎新生活節（至 1/3）、三鳳中街年貨大街（1/23-2/4，官方未公告）、新樂街年貨市集（2/5-2/8）、微風 2027 福袋（2/6）。金門馬拉松 1/16-17 爬蟲已有。花東、馬祖 1 月無其他大型活動資訊。複查：宜蘭溫泉季、宜蘭映像節（聖誕樹日期各來源不一）、KBS 高爾夫嘉年華、屏花漾櫻花場、繽紛耶誕玩台北無異動。無颱風警報。",
   "updated": 5
  },
  "events": [
@@ -85,79 +85,6 @@
    "id": "2026-changhua-moonlight-lantern-festival"
   },
   {
-   "category": "festival",
-   "end_date": "2027-01-01",
-   "highlights": [
-    "12/19(六) 14:00-17:00 嘉義市區管樂踩街",
-    "國內外管樂團接力演出"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "county": "嘉義市",
-     "town": "東區",
-     "venue": "嘉義市區街道（管樂踩街）"
-    }
-   ],
-   "organizer": "嘉義市政府",
-   "source_name": "嘉義市政府文化局來文（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://www.klms.ntou.edu.tw/attachments/article/5640/嘉義市政府文化局來文.pdf",
-   "start_date": "2026-12-18",
-   "subtype": "音樂節",
-   "summary": "嘉義市年底的管樂盛會，國內外管樂團連續兩週演出，12/19 有市區管樂踩街。",
-   "tags": [
-    "音樂",
-    "親子"
-   ],
-   "ticket": "unknown",
-   "time_text": "管樂踩街 12/19(六) 14:00-17:00",
-   "tips": "只看到嘉義市政府文化局公文與簡章的搜尋摘要，12/15 複查無延期或取消消息；踩街路線尚未公告，出發前請再確認。",
-   "title": "2026 第34屆嘉義市國際管樂節",
-   "verified_on": "2026-12-29",
-   "id": "2026-chiayi-band-festival"
-  },
-  {
-   "category": "festival",
-   "end_date": "2027-01-01",
-   "highlights": [
-    "倒數壓軸 9m88，倒數後 U:NUS 唱新年第一首歌",
-    "羅時豐、梁文音、白安、張文綺、香蕉哥哥等 17 組藝人",
-    "主持：Sandy（前半）、陳明珠、劉傑中（後半）",
-    "現場美食市集與在地小吃",
-    "AMC 電影台、MOD 619 台與嘉義+1 We Chiayi 直播"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "嘉義市東區體育路2號",
-     "county": "嘉義市",
-     "town": "東區",
-     "venue": "嘉義市立體育場"
-    }
-   ],
-   "organizer": "嘉義市政府",
-   "source_name": "Smile Taiwan（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://smiletaiwan.cw.com.tw/article/9692",
-   "start_date": "2026-12-31",
-   "subtype": "跨年晚會",
-   "summary": "嘉義市年度跨年晚會，今年主題「綻放」，首波卡司已公布，現場也有美食市集。",
-   "tags": [
-    "跨年",
-    "音樂",
-    "親子",
-    "美食",
-    "免費"
-   ],
-   "ticket": "free",
-   "time_text": "18:00-00:30",
-   "tips": "只看到媒體整理的搜尋摘要，各來源卡司名單略有出入；以嘉義市政府公告為準，出發前請再確認。",
-   "title": "2027嘉義市跨年晚會",
-   "verified_on": "2026-12-30",
-   "id": "2026-chiayi-new-year-party"
-  },
-  {
    "category": "exhibit",
    "end_date": "2027-03-01",
    "highlights": [
@@ -223,42 +150,6 @@
    "title": "《寶可夢》30週年主題快閃店（中友百貨）",
    "verified_on": "2026-12-31",
    "id": "2026-chungyo-pokemon-30th-popup"
-  },
-  {
-   "booking_required": false,
-   "category": "festival",
-   "end_date": "2027-01-01",
-   "highlights": [
-    "2027/1/1 00:00 施放 999 秒跨年煙火，主題「璀璨千輪 繁花盛景」",
-    "12/31 23:52-23:59 無人機展演",
-    "另有歌手與小丑表演，摩天輪套票限量"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "高雄市大樹區學城路一段10號",
-     "county": "高雄市",
-     "town": "大樹區",
-     "venue": "義大遊樂世界"
-    }
-   ],
-   "organizer": "義大世界",
-   "source_name": "中央社（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://www.cna.com.tw/news/aloc/202612210169.aspx",
-   "start_date": "2026-12-31",
-   "subtype": "煙火",
-   "summary": "義大世界跨年施放 999 秒煙火，另有無人機展演。",
-   "tags": [
-    "煙火",
-    "夜景"
-   ],
-   "ticket": "unknown",
-   "time_text": "12/31 晚間起；煙火 1/1 00:00",
-   "tips": "12/31 20:00 起汽車進場管制、23:00 起全面管制汽機車，有免費接駁；詳情見義大世界跨年官網。資料來自搜尋摘要，出發前請再確認。",
-   "title": "2027 義大世界跨年煙火",
-   "verified_on": "2026-12-26",
-   "id": "2026-eda-new-year"
   },
   {
    "category": "festival",
@@ -372,119 +263,6 @@
    "title": "流動的港口・世界的基隆 系列特展（《瓶中船》《島中海》）",
    "verified_on": "2026-12-31",
    "id": "2026-keelung-museum-port-400"
-  },
-  {
-   "booking_required": false,
-   "category": "festival",
-   "end_date": "2027-01-01",
-   "highlights": [
-    "倒數後約 6 分鐘跨年煙火（虎仔山施放）",
-    "美食市集",
-    "推薦觀賞點：海洋廣場、國門廣場、微風東岸",
-    "海洋廣場 17 公尺聖誕樹"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "基隆市仁愛區港西街",
-     "county": "基隆市",
-     "town": "仁愛區",
-     "venue": "國門廣場"
-    }
-   ],
-   "organizer": "基隆市政府",
-   "source_name": "數位時代（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://www.bnext.com.tw/article/93390/2027-taiwan-new-year-eve-countdown",
-   "start_date": "2026-12-31",
-   "subtype": "跨年晚會",
-   "summary": "基隆市政府在國門廣場舉辦跨年活動，現場有美食市集，倒數後從虎仔山施放約 6 分鐘煙火。",
-   "tags": [
-    "跨年",
-    "免費",
-    "煙火",
-    "美食",
-    "夜景"
-   ],
-   "ticket": "free",
-   "time_text": "12/31 晚間起；煙火 1/1 00:00（約 6 分鐘）",
-   "tips": "跨年夜卡司尚未見官方公告，僅見媒體搜尋摘要；煙火可能因天候調整，出發前請再確認。",
-   "title": "2027 基隆跨年",
-   "verified_on": "2026-12-28",
-   "id": "2026-keelung-new-year-party"
-  },
-  {
-   "booking_required": true,
-   "category": "festival",
-   "end_date": "2027-01-01",
-   "highlights": [
-    "阿拉伯皇宮前 300 秒煙火",
-    "卡司含林凡、卓義峯、ELKIE 等",
-    "限量 10,000 張免費星光票（官網預約）"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "新竹縣關西鎮仁安里拱子溝60號",
-     "county": "新竹縣",
-     "town": "關西鎮",
-     "venue": "六福村主題遊樂園"
-    }
-   ],
-   "organizer": "六福村主題遊樂園",
-   "price": "午後票 399 元、全日票 599 元、星光票 399 元、VIP 套票 999 元、雙人套票 2027 元；限量免費星光票需官網預約",
-   "source_name": "民報",
-   "source_type": "aggregator",
-   "source_url": "https://www.peoplenews.tw/articles/lifestyle/71935",
-   "start_date": "2026-12-31",
-   "subtype": "煙火",
-   "summary": "六福村跨年派對，有演唱會卡司與阿拉伯皇宮前 300 秒煙火。",
-   "tags": [
-    "煙火",
-    "夜景"
-   ],
-   "ticket": "paid",
-   "time_text": "1/1 00:00 施放 300 秒煙火",
-   "tips": "各來源開場時間不一（19:00 或 20:00）；資料來自搜尋摘要，出發前請再確認。",
-   "title": "六福村樂園跨年YA!派對",
-   "verified_on": "2026-12-31",
-   "id": "2026-leofoo-new-year"
-  },
-  {
-   "category": "festival",
-   "end_date": "2027-01-01",
-   "highlights": [
-    "9 組卡司：孫淑媚、理想混蛋、icyball 冰球樂團、怕胖團、Karencici、F.F.O、PALLAS 帕拉斯等",
-    "午夜 300 秒高密度環狀煙火",
-    "「天空之夢」摩天輪燈光秀同步展演"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "麗寶樂園渡假區第二停車場",
-     "county": "臺中市",
-     "town": "后里區",
-     "venue": "麗寶樂園渡假區"
-    }
-   ],
-   "organizer": "麗寶樂園渡假區",
-   "source_name": "TVBS 新聞網（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://news.tvbs.com.tw/entertainment/music/4066165",
-   "start_date": "2026-12-31",
-   "subtype": "跨年晚會",
-   "summary": "麗寶樂園渡假區第二停車場的跨年演唱會，搭配 300 秒煙火與燈光展演。",
-   "tags": [
-    "跨年",
-    "音樂",
-    "煙火"
-   ],
-   "ticket": "free",
-   "time_text": "12/31 21:00-01:00",
-   "tips": "場地在第二停車場（戶外），不需購買樂園門票即可參加；白天入園須另購票。各來源開始時間與卡司不一（另有 19:00 開始、周湯豪壓軸之說），取較短時段；僅見媒體搜尋摘要，出發前請再確認。",
-   "title": "2027包你發麗寶跨年演唱會",
-   "verified_on": "2026-12-29",
-   "id": "2026-lihpao-new-year-concert"
   },
   {
    "booking_required": true,
@@ -756,6 +534,42 @@
    "id": "2026-nantou-flower-carnival"
   },
   {
+   "category": "festival",
+   "end_date": "2027-04-13",
+   "highlights": [
+    "每日兩場遊街演出",
+    "動線經魯班街、文昌街、廟埕廣場與臨水劇場",
+    "雨天改定點演出",
+    "展期延長至 2027/4/13"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "宜蘭縣五結鄉五濱路二段201號",
+     "county": "宜蘭縣",
+     "town": "五結鄉",
+     "venue": "國立傳統藝術中心宜蘭傳藝園區"
+    }
+   ],
+   "organizer": "國立傳統藝術中心",
+   "price": "園區全票 150 元（旅遊指南 2026/12 資訊）；大戲是否另購票未見說明",
+   "source_name": "yam 蕃薯藤旅遊（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://travel.yam.com/article/141972",
+   "subtype": "遊園戲劇",
+   "summary": "宜蘭傳藝園區的遊街大戲，齊天大聖沿魯班街、文昌街、廟埕廣場一路演出，已延長至 2027/4/13。",
+   "tags": [
+    "親子",
+    "拍照"
+   ],
+   "ticket": "paid",
+   "time_text": "每日 10:30、14:00 兩場；雨天改臨水劇場定點演出",
+   "tips": "資料來自媒體搜尋摘要，票價與場次出發前請再確認。",
+   "title": "《齊天大聖嬉遊記》駐園大戲",
+   "verified_on": "2027-01-02",
+   "id": "2026-ncfta-yilan-monkey-king-parade"
+  },
+  {
    "category": "exhibit",
    "end_date": "2027-01-10",
    "highlights": [
@@ -865,42 +679,6 @@
    "title": "2026屏東聖誕節",
    "verified_on": "2026-12-30",
    "id": "2026-pingtung-christmas"
-  },
-  {
-   "category": "festival",
-   "end_date": "2027-01-01",
-   "highlights": [
-    "共 16 組藝人：李聖傑、龍大Set（高爾宣OSN 等）、FEniX、閻奕格、曹雅雯、羅文裕等",
-    "主持：陳漢典、DJ凱莉",
-    "18:00 起仁愛路逾百攤美食文創市集"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "屏東縣屏東市勝利路9號",
-     "county": "屏東縣",
-     "town": "屏東市",
-     "venue": "屏東縣立體育館"
-    }
-   ],
-   "organizer": "屏東縣政府",
-   "source_name": "cpok.tw（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://cpok.tw/75678",
-   "start_date": "2026-12-31",
-   "subtype": "跨年晚會",
-   "summary": "屏東縣政府在縣立體育館前草地舉辦的跨年晚會，晚會前有百攤市集。",
-   "tags": [
-    "跨年",
-    "音樂",
-    "美食"
-   ],
-   "ticket": "unknown",
-   "time_text": "12/31 19:00-01/01 00:30；18:00 起仁愛路市集",
-   "tips": "只看到媒體整理的搜尋摘要；交通管制以縣府公告為準，出發前請再確認。",
-   "title": "2027 屏東跨年「歌舞昇屏 High歌之夜」",
-   "verified_on": "2026-12-30",
-   "id": "2026-pingtung-new-year-party"
   },
   {
    "booking_required": true,
@@ -1210,44 +988,6 @@
    "id": "2026-taichung-christmas-carnival"
   },
   {
-   "booking_required": false,
-   "category": "festival",
-   "end_date": "2027-01-01",
-   "highlights": [
-    "理想混蛋開場、周湯豪倒數前壓軸",
-    "1/1 00:00 煙火",
-    "三立都會台、台視、TBC 台中資訊台同步轉播",
-    "其餘卡司陸續公布"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "",
-     "county": "臺中市",
-     "town": "西屯區",
-     "venue": "水湳中央公園"
-    }
-   ],
-   "organizer": "臺中市政府",
-   "source_name": "NOWnews（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://www.nownews.com/news/6894038",
-   "start_date": "2026-12-31",
-   "subtype": "跨年晚會",
-   "summary": "臺中市政府在水湳中央公園舉辦的跨年晚會，長達 6 小時。",
-   "tags": [
-    "跨年",
-    "音樂",
-    "夜景"
-   ],
-   "ticket": "unknown",
-   "time_text": "12/31 19:00-01:00",
-   "tips": "各媒體開場時間不一（18:00 或 19:00）；交通管制、接駁與完整卡司以市府公告為準，出發前請再確認。",
-   "title": "2027 台中最強跨年夜",
-   "verified_on": "2026-12-31",
-   "id": "2026-taichung-new-year-party"
-  },
-  {
    "category": "exhibit",
    "end_date": "2027-03-01",
    "highlights": [
@@ -1281,43 +1021,6 @@
    "title": "2026臺南藝術雙年展「迴圈.超展開」",
    "verified_on": "2026-12-29",
    "id": "2026-tainan-art-biennale"
-  },
-  {
-   "category": "festival",
-   "end_date": "2027-01-01",
-   "highlights": [
-    "捷運站陽光大廳「時光之樹」",
-    "12/12 16:00-19:00 露天音樂台耶誕音樂會",
-    "12/12-12/13 11:00-19:00 國際耶誕文化嘉年華"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "",
-     "county": "臺北市",
-     "town": "大安區",
-     "venue": "大安森林公園"
-    }
-   ],
-   "organizer": "臺北市政府觀光傳播局",
-   "source_name": "臺北旅遊網（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://www.travel.taipei/zh-tw/event-calendar/details/66401",
-   "start_date": "2026-12-03",
-   "subtype": "聖誕燈節",
-   "summary": "臺北市觀傳局的耶誕燈飾活動，大安森林公園與捷運大安森林公園站陽光大廳點燈。",
-   "tags": [
-    "免費",
-    "拍照",
-    "夜景",
-    "親子"
-   ],
-   "ticket": "free",
-   "time_text": "每日17:00-22:00亮燈",
-   "tips": "資料來自搜尋摘要，出發前請再確認",
-   "title": "2026臺北耶誕愛無限",
-   "verified_on": "2026-12-28",
-   "id": "2026-taipei-christmas-love"
   },
   {
    "booking_required": false,
@@ -1354,7 +1057,7 @@
    "time_text": "市集 16:00-21:00",
    "tips": "目前僅見媒體整理的 2026 日期，各來源日期不一，出發前請再確認；信義區假日人潮多建議搭捷運。",
    "title": "2026繽紛耶誕玩台北",
-   "verified_on": "2026-12-28",
+   "verified_on": "2027-01-02",
    "id": "2026-taipei-xmas-xinyi"
   },
   {
@@ -1463,7 +1166,7 @@
    "time_text": "燈飾每日 18:00-23:00（報導資訊，出發前請再確認）",
    "tips": "各來源日期不一（另有報導寫 11/19 起），以光影展期 12/2-2/21 列出；出發前請再確認。",
    "title": "2026宜蘭冬戀蘭陽溫泉季",
-   "verified_on": "2026-12-26",
+   "verified_on": "2027-01-02",
    "id": "2026-yilan-hot-spring-festival"
   },
   {
@@ -1497,9 +1200,9 @@
    ],
    "ticket": "unknown",
    "time_text": "聖誕樹 12/3-2027/1/3 每日 17:00-22:00 亮燈；有料倉庫 12/10-2027/1/17 10:00-18:00（週三休館）；南榕廣場 12/10-2027/3/8 全日開放，17:00-22:00 亮燈",
-   "tips": "各展區展期不同；有料倉庫週三休館，戶外展區照常開放。聖誕樹結束日各來源日期不一（1/3 或 1/12），此處取較短的 1/3。資料來自搜尋摘要，出發前請再確認。",
+   "tips": "各展區展期不同；各來源日期不一：聖誕樹亮燈中央社寫至 1/3、旅遊媒體寫至 1/12，取較短的 1/3；有料倉庫週三休館。出發前請再確認。",
    "title": "2026宜蘭映像節《追光》",
-   "verified_on": "2026-12-27",
+   "verified_on": "2027-01-02",
    "id": "2026-yilan-image-festival"
   },
   {
@@ -1538,82 +1241,6 @@
    "id": "2026-yunlin-holy-high-christmas"
   },
   {
-   "booking_required": false,
-   "category": "festival",
-   "end_date": "2027-01-01",
-   "highlights": [
-    "卡司：陳勢安、理想混蛋、李千娜、蕭秉治、小男孩樂團、卓文萱、BK、阿跨面、李子森",
-    "主持：無尊、法比",
-    "約 210 秒跨年煙火"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "雲林縣斗六市公明路",
-     "county": "雲林縣",
-     "town": "斗六市",
-     "venue": "斗六膨鼠森林公園"
-    }
-   ],
-   "organizer": "雲林縣政府",
-   "source_name": "三立新聞網（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://www.setn.com/news/1947376",
-   "start_date": "2026-12-31",
-   "subtype": "跨年晚會",
-   "summary": "雲林縣政府主辦的免費跨年晚會，今年移到斗六膨鼠森林公園，午夜有煙火。",
-   "tags": [
-    "跨年",
-    "免費",
-    "音樂",
-    "煙火"
-   ],
-   "ticket": "free",
-   "time_text": "12/31 19:00-00:40",
-   "tips": "僅見媒體搜尋摘要，各來源卡司不完全一致；交通管制與接駁尚未公布，出發前請再確認。",
-   "title": "2027 音浪全開跨年夜",
-   "verified_on": "2026-12-29",
-   "id": "2026-yunlin-new-year-party"
-  },
-  {
-   "booking_required": true,
-   "category": "festival",
-   "end_date": "2027-01-01",
-   "highlights": [
-    "樂興之時管絃樂團、離譜樂團、小提琴家李齊接力演出",
-    "元旦清晨加開 21 班祝山觀日列車，共 7000 張",
-    "觀日列車 12/10 起分階段開放預約"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "",
-     "county": "嘉義縣",
-     "town": "阿里山鄉",
-     "venue": "阿里山國家森林遊樂區 祝山觀日平台"
-    }
-   ],
-   "organizer": "嘉義縣政府文化觀光局",
-   "source_name": "TVBS 新聞（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://news.tvbs.com.tw/life/4061343",
-   "start_date": "2027-01-01",
-   "subtype": "音樂會",
-   "summary": "連續第 25 年在阿里山祝山觀日平台迎接元旦第一道曙光的戶外音樂會。",
-   "tags": [
-    "跨年",
-    "音樂",
-    "日出",
-    "拍照"
-   ],
-   "ticket": "unknown",
-   "time_text": "元旦清晨 05:30 起，約 2 小時",
-   "tips": "觀日列車個人網路訂票 12/18-30（每人限購 6 張），首班 02:50 發車；未售完車票 1/1 02:20 起於阿里山車站 1 樓現場販售。山上清晨極冷請保暖。只看到媒體搜尋摘要，出發前請再確認。",
-   "title": "2027阿里山日出印象音樂會",
-   "verified_on": "2026-12-25",
-   "id": "2027-alishan-sunrise-concert"
-  },
-  {
    "category": "festival",
    "end_date": "2027-01-24",
    "highlights": [
@@ -1645,48 +1272,48 @@
    "ticket": "free",
    "tips": "演出場次與時間未見官方公告；資料來自工商時報等報導的搜尋摘要，出發前請再確認。",
    "title": "KBS OPEN 高爾夫嘉年華",
-   "verified_on": "2026-12-27",
+   "verified_on": "2027-01-02",
    "id": "2027-chiayi-kbs-open-golf-carnival"
   },
   {
    "booking_required": false,
    "category": "festival",
-   "end_date": "2027-01-01",
+   "end_date": "2027-01-03",
    "highlights": [
-    "主題「美好新竹 星耀未來」，蕭煌奇壓軸",
-    "呂士軒、Ozone、黃宇寒、陳華、鼓鼓呂思緯、郭家瑋、L!ght Girls、香蕉哥哥等",
-    "倒數後 300 秒音樂煙火秀",
-    "逾 100 攤美食市集",
-    "兩條免費接駁車路線，搭乘可獲限量手燈"
+    "入園免門票",
+    "湖畔市集連續四天",
+    "植物拓印體驗（1/1-1/3）",
+    "草地野營（預約制）"
    ],
    "indoor": false,
    "locations": [
     {
-     "address": "新竹縣竹北市光明六路10號",
-     "county": "新竹縣",
-     "town": "竹北市",
-     "venue": "新竹縣政府"
+     "address": "",
+     "county": "臺南市",
+     "town": "柳營區",
+     "venue": "德元埤荷蘭村"
     }
    ],
-   "organizer": "新竹縣政府、新竹市政府",
-   "source_name": "中央社（搜尋摘要）",
+   "organizer": "臺南市政府",
+   "price": "入園免門票；植物拓印每份 350 元；草地野營每帳每晚 500 元（預約制）",
+   "source_name": "新頭殼（搜尋摘要）",
    "source_type": "aggregator",
-   "source_url": "https://www.cna.com.tw/news/ahel/202612240196.aspx",
+   "source_url": "https://newtalk.tw/news/view/2026-12-30/1079353",
    "start_date": "2026-12-31",
-   "subtype": "跨年晚會",
-   "summary": "新竹縣市連續第四年合辦的跨年晚會，12/31 晚上 7 點在新竹縣政府前廣場及縣政六路登場，倒數後施放 300 秒音樂煙火。",
+   "subtype": "跨年迎新生活節",
+   "summary": "柳營德元埤荷蘭村四天跨年迎新活動，免費入園，有湖畔市集、植物拓印與露營。",
    "tags": [
-    "跨年",
-    "煙火",
+    "親子",
     "美食",
-    "夜景"
+    "手作",
+    "拍照"
    ],
-   "ticket": "unknown",
-   "time_text": "19:00-00:30；煙火 1/1 00:00（300 秒）",
-   "tips": "縣府周邊有交通管制，建議搭免費接駁車。各媒體卡司名單略有出入；資料來自中央社等報導的搜尋摘要，出發前請再確認。",
-   "title": "大新竹跨年晚會",
-   "verified_on": "2026-12-27",
-   "id": "2027-hsinchu-new-year-party"
+   "ticket": "partial",
+   "time_text": "湖畔市集四天皆有，各項目時段不同；植物拓印 1/1-1/3 每天兩梯次",
+   "tips": "資料來自媒體報導搜尋摘要，各項目名額與時段出發前請再確認；園區洽詢 06-6231896。",
+   "title": "2027相聚好Young｜跨年迎新生活節",
+   "verified_on": "2027-01-02",
+   "id": "2027-liuying-dutch-village-new-year-festival"
   },
   {
    "category": "market",
@@ -1784,8 +1411,40 @@
    "ticket": "unknown",
    "tips": "資料來自媒體搜尋摘要，時間未公布，出發前請再確認。",
    "title": "屏花漾市集 櫻花主題場",
-   "verified_on": "2026-12-25",
+   "verified_on": "2027-01-02",
    "id": "2027-market-pinghuayang-sakura"
+  },
+  {
+   "category": "market",
+   "end_date": "2027-02-04",
+   "highlights": [
+    "南北貨、乾貨、糖果餅乾",
+    "近高雄火車站"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "高雄市三民區三鳳中街",
+     "county": "高雄市",
+     "town": "三民區",
+     "venue": "三鳳中街"
+    }
+   ],
+   "source_name": "遠見城市學（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://city.gvm.com.tw/article/140284",
+   "start_date": "2027-01-23",
+   "subtype": "年貨大街",
+   "summary": "高雄老牌年貨街，南北貨、乾果糖果一次買齊。",
+   "tags": [
+    "美食",
+    "免費"
+   ],
+   "ticket": "free",
+   "tips": "日期來自媒體懶人包，官方尚未正式公告，出發前請再確認；人潮多建議搭捷運至高雄車站步行。",
+   "title": "2027三鳳中街年貨大街",
+   "verified_on": "2027-01-02",
+   "id": "2027-market-sanfeng-new-year"
   },
   {
    "category": "market",
@@ -1860,6 +1519,38 @@
   },
   {
    "category": "market",
+   "end_date": "2027-02-08",
+   "highlights": [
+    "年貨攤商與特色品牌",
+    "公益與街頭演出"
+   ],
+   "indoor": false,
+   "locations": [
+    {
+     "address": "高雄市鹽埕區新樂街",
+     "county": "高雄市",
+     "town": "鹽埕區",
+     "venue": "新樂街"
+    }
+   ],
+   "source_name": "遠見城市學（搜尋摘要）",
+   "source_type": "aggregator",
+   "source_url": "https://city.gvm.com.tw/article/140284",
+   "start_date": "2027-02-05",
+   "subtype": "年貨大街",
+   "summary": "鹽埕新樂街年貨市集，有攤商、特色品牌、公益與街頭演出。",
+   "tags": [
+    "美食",
+    "免費"
+   ],
+   "ticket": "free",
+   "tips": "日期來自媒體懶人包，官方尚未正式公告，出發前請再確認。",
+   "title": "2027新樂街年貨市集",
+   "verified_on": "2027-01-02",
+   "id": "2027-market-xinle-new-year"
+  },
+  {
+   "category": "market",
    "end_date": "2027-01-25",
    "highlights": [
     "麒麟踩街",
@@ -1892,76 +1583,6 @@
    "title": "左營眷村年貨大街",
    "verified_on": "2027-01-01",
    "id": "2027-market-zuoying-military-village-new-year"
-  },
-  {
-   "category": "outdoor",
-   "end_date": "2027-01-01",
-   "highlights": [
-    "離島第一高峰壁山看日出",
-    "微光馬祖系列活動壓軸"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "連江縣北竿鄉壁山",
-     "county": "連江縣",
-     "town": "北竿鄉",
-     "venue": "壁山觀景台"
-    }
-   ],
-   "organizer": "交通部觀光署馬祖國家風景區管理處",
-   "source_name": "1111 新聞（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://www.1111.com.tw/news/jobns/165307",
-   "start_date": "2027-01-01",
-   "subtype": "迎曙光",
-   "summary": "馬祖國家風景區管理處規劃元旦帶旅客登上離島第一高峰北竿壁山迎接新年第一道晨曦，為微光馬祖系列活動收尾。",
-   "tags": [
-    "免費",
-    "拍照",
-    "戶外"
-   ],
-   "ticket": "unknown",
-   "tips": "目前尚未公布集合時間與報名方式，請留意馬管處公告；出發前請再確認。",
-   "title": "2027 微光馬祖 北竿壁山元旦迎晨曦",
-   "verified_on": "2026-12-26",
-   "id": "2027-matsu-beigan-new-year-sunrise"
-  },
-  {
-   "category": "exhibit",
-   "end_date": "2027-01-01",
-   "highlights": [
-    "元旦免門票",
-    "翠玉白菜在南院展出",
-    "大師新春開筆揮毫"
-   ],
-   "indoor": true,
-   "locations": [
-    {
-     "address": "嘉義縣太保市故宮大道888號",
-     "county": "嘉義縣",
-     "town": "太保市",
-     "venue": "國立故宮博物院南部院區"
-    }
-   ],
-   "organizer": "國立故宮博物院",
-   "source_name": "民報",
-   "source_type": "aggregator",
-   "source_url": "https://www.peoplenews.tw/articles/lifestyle/73994",
-   "start_date": "2027-01-01",
-   "subtype": "藝術展",
-   "summary": "元旦當天故宮南院免費開放，可看翠玉白菜，還有書法大師新春揮毫。",
-   "tags": [
-    "免費",
-    "親子",
-    "文化"
-   ],
-   "ticket": "free",
-   "time_text": "揮毫活動 1/1 10:50 起（博物館2樓大廳）",
-   "tips": "資料來自媒體搜尋摘要；元旦人潮多，出發前請再確認。",
-   "title": "故宮南院 2027 元旦免費參觀・大師新春開筆",
-   "verified_on": "2026-12-31",
-   "id": "2027-npm-southern-branch-new-year-day"
   },
   {
    "category": "outdoor",
@@ -2043,39 +1664,41 @@
    "id": "2027-pokemon-go-tour-kaohsiung"
   },
   {
-   "category": "festival",
-   "end_date": "2027-01-01",
+   "booking_required": true,
+   "category": "mall",
+   "end_date": "2027-02-06",
    "highlights": [
-    "演出：草屯囝仔、王艷薇、李杰明",
-    "伊斯昂原住民文化藝術團"
+    "首獎 SUZUKI Jimny GLX（價值 84.9 萬元）",
+    "長榮航空 20 萬元電子交換機票額",
+    "Samsung Galaxy S26 Ultra",
+    "福袋商品價值至少為售價 3 倍"
    ],
-   "indoor": false,
+   "indoor": true,
    "locations": [
     {
-     "address": "",
-     "county": "南投縣",
-     "town": "仁愛鄉",
-     "venue": "清境農場遊客休閒中心"
+     "address": "臺北市大安區復興南路一段39號",
+     "county": "臺北市",
+     "town": "大安區",
+     "venue": "微風廣場"
     }
    ],
-   "organizer": "清境農場",
-   "source_name": "微笑台灣（搜尋摘要）",
+   "organizer": "微風集團",
+   "price": "每份 1,000 元，限量 500 份，每人限購 1 份，僅收現金",
+   "source_name": "鏡週刊（搜尋摘要）",
    "source_type": "aggregator",
-   "source_url": "https://smiletaiwan.cw.com.tw/article/9692",
-   "start_date": "2026-12-31",
-   "subtype": "跨年晚會",
-   "summary": "清境農場遊客中心的山上跨年晚會，有歌手與原住民文化表演。",
+   "source_url": "https://www.mirrormedia.mg/external/mnews_20261221nm044",
+   "start_date": "2027-02-06",
+   "subtype": "福袋",
+   "summary": "微風農曆初一開賣千元福袋，首獎 SUZUKI Jimny，需先取得年度消費滿萬元的購買資格。",
    "tags": [
-    "跨年",
-    "音樂",
-    "夜景"
+    "購物"
    ],
-   "ticket": "unknown",
-   "time_text": "12/31 18:00-01/01 00:10",
-   "tips": "只看到媒體整理的搜尋摘要，未見官方公告；山區夜間低溫、交通管制以官方公告為準，出發前請再確認。",
-   "title": "2027清境銀河跨年祭",
-   "verified_on": "2026-12-30",
-   "id": "2027-qingjing-galaxy-new-year"
+   "ticket": "paid",
+   "time_text": "09:00 起 1 樓維多利亞廣場整隊，09:30-13:00 開放微風會員購買",
+   "tips": "需 2026 年度累積消費滿 1 萬元的微風會員，事先在活動網站驗證並領取資格憑證；憑證不保證買到，仍依現場排隊；購買後到 8 樓抽號兌領。資料來自媒體搜尋摘要，出發前請再確認。",
+   "title": "微風 2027「豐羊開運福袋」",
+   "verified_on": "2027-01-02",
+   "id": "2027-sale-breeze-lucky-bag"
   },
   {
    "booking_required": false,
@@ -2114,47 +1737,6 @@
    "title": "妹島和世+西沢立衛/SANAA展「環境與建築」",
    "verified_on": "2026-12-29",
    "id": "2027-sanaa-taichung-art-museum"
-  },
-  {
-   "category": "festival",
-   "end_date": "2027-01-01",
-   "highlights": [
-    "水社、伊達邵雙潭面同步施放",
-    "報導提及可預約夜間跨年花火船"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "南投縣魚池鄉",
-     "county": "南投縣",
-     "town": "魚池鄉",
-     "venue": "水社碼頭"
-    },
-    {
-     "address": "南投縣魚池鄉",
-     "county": "南投縣",
-     "town": "魚池鄉",
-     "venue": "伊達邵碼頭"
-    }
-   ],
-   "organizer": "南投縣魚池鄉公所",
-   "source_name": "蕃新聞（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://n.yam.com/Article/20261223507633",
-   "start_date": "2027-01-01",
-   "subtype": "煙火",
-   "summary": "日月潭水社與伊達邵兩側湖面同步施放跨年水上煙火，報導指今年由魚池鄉公所規劃。",
-   "tags": [
-    "煙火",
-    "夜景",
-    "跨年"
-   ],
-   "ticket": "unknown",
-   "time_text": "1/1 00:00",
-   "tips": "各來源施放秒數不一（180 秒或 4 分鐘），尚未見正式公告；環潭公路可能有停車管制。資料來自搜尋摘要，出發前請再確認。",
-   "title": "2027日月潭跨年煙火",
-   "verified_on": "2026-12-28",
-   "id": "2027-sun-moon-lake-new-year-fireworks"
   },
   {
    "category": "market",
@@ -2261,46 +1843,6 @@
    "id": "2027-taipei-twtc-new-year-goods-expo"
   },
   {
-   "booking_required": false,
-   "category": "festival",
-   "end_date": "2027-01-01",
-   "highlights": [
-    "蔡健雅、徐佳瑩、彭佳慧、韋禮安、告五人",
-    "部分來源另列滅火器、圭賢",
-    "每組演出 40 分鐘以上",
-    "跨年煙火 600 秒"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "臺東縣臺東市海濱公園（國際地標）",
-     "county": "臺東縣",
-     "town": "臺東市",
-     "venue": "臺東海濱公園"
-    }
-   ],
-   "organizer": "臺東縣政府",
-   "source_name": "遠見城市（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://city.gvm.com.tw/article/135089",
-   "start_date": "2026-12-31",
-   "subtype": "跨年晚會",
-   "summary": "臺東縣政府主辦的跨年晚會，在海濱公園國際地標舉行，金曲級歌手以 Full Band 長時段演出，免費入場。",
-   "tags": [
-    "跨年",
-    "免費",
-    "音樂",
-    "煙火",
-    "夜景"
-   ],
-   "ticket": "free",
-   "time_text": "12/31 17:30-1/1 01:00",
-   "tips": "卡司各來源更新程度不一；交通管制與接駁尚未查到。資料來自搜尋摘要，出發前請再確認。",
-   "title": "2027台東跨年晚會「東漂去旅行」",
-   "verified_on": "2026-12-26",
-   "id": "2027-taitung-new-year-party"
-  },
-  {
    "category": "festival",
    "end_date": "2027-01-03",
    "highlights": [
@@ -2338,49 +1880,6 @@
    "title": "田中斑馬熊讚!購物節",
    "verified_on": "2026-12-30",
    "id": "2027-tianzhong-shopping-festival"
-  },
-  {
-   "booking_required": false,
-   "category": "outdoor",
-   "end_date": "2027-01-01",
-   "highlights": [
-    "遊客中心、冷水坑服務站 08:00 起發兌換券，每人限 1 張",
-    "在山頂或鞍部與兌換券合影即可換限定紀念品",
-    "兌換券可抽陽明山吉祥物玩偶",
-    "苗圃或冷水坑登山口皆可出發，上下山方向不限"
-   ],
-   "indoor": false,
-   "locations": [
-    {
-     "address": "臺北市北投區竹子湖路1之20號",
-     "county": "臺北市",
-     "town": "北投區",
-     "venue": "陽明山國家公園遊客中心"
-    },
-    {
-     "county": "臺北市",
-     "town": "北投區",
-     "venue": "冷水坑遊客服務站"
-    }
-   ],
-   "organizer": "陽明山國家公園管理處",
-   "source_name": "TVBS 健康2.0（搜尋摘要）",
-   "source_type": "aggregator",
-   "source_url": "https://health.tvbs.com.tw/nutrition/367854",
-   "start_date": "2027-01-01",
-   "subtype": "登山健行",
-   "summary": "陽明山國家公園管理處元旦活動，登七星山主峰或東峰，在山頂或鞍部與兌換券合照，下山可換限定紀念品並參加抽獎。",
-   "tags": [
-    "免費",
-    "登山",
-    "親子"
-   ],
-   "ticket": "free",
-   "time_text": "1/1 08:00 起領兌換券；冷水坑服務站兌換至 14:00、遊客中心兌換至 16:00",
-   "tips": "今年小油坑服務站因步道施工不發券也不兌換；紀念品限量。建議搭小15到冷水坑或 111、109 到遊客中心。資料來自媒體搜尋摘要，出發前請再確認。",
-   "title": "2027元旦登七星山",
-   "verified_on": "2026-12-27",
-   "id": "2027-yangmingshan-new-year-qixingshan"
   }
  ]
 }
